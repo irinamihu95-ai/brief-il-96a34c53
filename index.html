@@ -219,52 +219,60 @@ function render(d){
 
 /* BRIEFING_DATA_START — rulările automate înlocuiesc blocul dintre marcaje */
 const DATA = {
-  "generatedAt": "2026-11-10T11:17:00+02:00",
-  "runType": "Briefing automat de marti. Niciun trigger de Nivel 2 in ultimele 12 ore. Dominanta zilei: Knesset-ul al 26-lea este investit astazi (10 noiembrie), iar Gadi Eisenkot dispune de 28 de zile pentru a forma guvernul (cheia ramane blocul ultraortodox). Pe plan extern, pivotul de dezescaladare Iran-SUA (mediere qatariana) este contrabalansat de presiunea premierului Netanyahu pentru reluarea razboiului; petrolul Brent se mentine in jurul a 94 USD, minim de la 31 august. Memoria dintre rulari era actualizata (gap ~18 ore, sub pragul de 36h).",
-  "nextRun": "2026-11-11T07:30:00+02:00",
+  "generatedAt": "2026-12-06T18:31:00+02:00",
+  "runType": "Briefing automat de duminica (rulare declansata la ora 18:31 IL). Niciun trigger de Nivel 2 in ultimele 12 ore. Dominanta zilei: termenul de 28 de zile al lui Gadi Eisenkot de a forma guvernul expira la miezul noptii de 6 decembrie; blocul ultraortodox (Yahadut HaTora) ramane cheia. AVERTISMENT: memoria interna a briefingului dateaza din 10 noiembrie (gap de 26 de zile) - prudenta sporita.",
+  "nextRun": "2026-12-07T07:30:00+02:00",
   "streaks": [
     {
       "label": "zile fara lovitura iraniana directa pe teritoriul israelian",
-      "value": 61,
-      "asOf": "10 nov"
+      "value": 87,
+      "asOf": "6 dec (de la armistitiul din 8 apr 2026)"
     },
     {
-      "label": "zile de la drona Hezbollah (26 sep), fara o a doua lansare cu pagube",
-      "value": 45,
-      "asOf": "10 nov"
+      "label": "zile fara o a doua lansare Hezbollah cu pagube in Israel",
+      "value": 71,
+      "asOf": "6 dec - axa a trecut insa in escaladare dinspre loviturile israeliene in sudul Libanului"
     },
     {
       "label": "zi fara intrerupere a fluxului prin stramtoarea Hormuz",
       "value": 0,
-      "asOf": "10 nov - flux continuu; presiune in scadere pe fondul diplomatiei"
+      "asOf": "6 dec - flux continuu; prima de risc energetica in scadere (Brent ~92 USD)"
     }
   ],
   "nivel2": [],
   "sections": [
     {
       "id": "coalitie",
-      "title": "Israel - Knesset-ul al 26-lea, investit astazi",
+      "title": "Israel - termenul lui Eisenkot de a forma guvernul expira azi",
       "items": [
         {
-          "title": "Sesiunea inaugurala a Knesset-ului al 26-lea; Eisenkot in termenul de formare a guvernului",
-          "date": "10 nov",
-          "body": "Plenul Knesset-ului al 26-lea se intruneste astazi (10 noiembrie) in sesiune inaugurala: cei 120 de deputati depun juramantul de alegenta, cu alocutiune a presedintelui Isaac Herzog, sesiunea fiind condusa de presedintele in functie al Knesset-ului, Amir Ohana (Likud). Potrivit Times of Israel, blocul condus de Gadi Eisenkot ar fi convenit asupra lui Matan Kahana drept candidat la presedintia Knesset-ului (o singura sursa); inlocuirea lui Ohana necesita insa cel putin 61 de deputati si nu are loc astazi. Eisenkot dispune de 28 de zile de la desemnare (aproximativ 6 decembrie) pentru a forma guvernul, cu o posibila prelungire de 14 zile. Cheia ramane blocul ultraortodox: Iudaismul Unit al Torei conditioneaza orice miscare de garantii privind recrutarea studentilor din yeshiva; Shas (Deri) ar intra daca UTJ actioneaza primul; Liberman a renuntat la opozitia de principiu fata de o guvernare cu partidele ultraortodoxe, dar exclude dependenta de partidele arabe. Netanyahu afirma ca nu elimina pe nimeni.",
+          "title": "Eisenkot urmeaza sa anunte ca poate forma guvern, chiar fara ultraortodocsi; conducerea spirituala a Yahadut HaTora nu a decis",
+          "date": "6 dec",
+          "body": "Termenul de 28 de zile al lui Gadi Eisenkot (Yashar) de a forma guvernul expira la miezul noptii de 6 decembrie. Potrivit presei israeliene, Eisenkot intentioneaza sa anunte ca a reusit sa constituie o coalitie - in mai multe scenarii (cu ultraortodocsii, guvern minoritar de 47 de mandate, sau unitate), urmand sa continue negocierile cu Yahadut HaTora dupa investire. Conducerea spirituala a Yahadut HaTora (rabinii Dov Lando si Moshe Hillel Hirsch, Degel HaTora) a dezbatut sambata seara, la Bnei Brak, proiectul de lege privind recrutarea ultraortodocsilor, fara o decizie imediata; rabinul Lando i-ar fi cerut presedintelui UTJ, Yaakov Asher, sa continue negocierile. Daca UTJ respinge sau nu raspunde pana duminica, Eisenkot va declara ca poate forma un guvern de 47 de mandate. Sase deputati desprinsi din partidul B'Yachad al lui Naftali Bennett s-au alaturat Yashar; una dintre ei, Liran Avisar Ben Horin, ar urma sa fie ministru al finantelor - prima femeie in aceasta functie in Israel. Netanyahu, premier interimar, a repetat apelul la unitate si s-ar fi declarat dispus la o comisie de ancheta de stat cu un judecator agreat.",
           "sources": [
             {
-              "name": "JNS",
-              "url": "https://www.jns.org/news/israel-news/israels-26th-knesset-set-to-be-inaugurated-nov-10"
-            },
-            {
-              "name": "The Jerusalem Post",
-              "url": "https://www.jpost.com/israel-election-2026/2026-11-10/live-updates-914399"
+              "name": "The Times of Israel (liveblog 6 dec)",
+              "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
             },
             {
               "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog-november-10-2026/"
+              "url": "https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces/"
+            },
+            {
+              "name": "Haaretz (ebraica)",
+              "url": "https://www.haaretz.co.il/news/elections/2026-12-06/ty-article/.premium/000001a2-4bac-d276-abae-dbff29900000"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://aljazeera.com/news/2026/11/8/will-eisenkot-be-able-to-form-israels-next-govt-amid-divided-opposition"
+              "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+            },
+            {
+              "name": "Israel Hayom (ebraica)",
+              "url": "https://www.israelhayom.co.il/news/politics/article/21995599"
             }
           ]
         }
@@ -272,41 +280,93 @@ const DATA = {
     },
     {
       "id": "iran-sua",
-      "title": "Iran-SUA - mediere qatariana vs. presiune pentru reluare",
+      "title": "Iran-SUA - Trump exclude un acord",
       "items": [
         {
-          "title": "Trump invoca un \"impuls pozitiv\"; Netanyahu ar presa pentru reluarea razboiului",
-          "date": "9 nov",
-          "body": "Presedintele Donald Trump a declarat, dupa intalnirea de luni (9 noiembrie) cu premierul qatarian Mohammed bin Abdulrahman Al Thani, ca SUA nu vor lansa o noua ofensiva impotriva Iranului \"deocamdata\", invocand un \"impuls pozitiv\", si ca exista o \"sansa buna\" de acord, Iranul \"vorbind foarte politicos\"; a enumerat Qatarul, Arabia Saudita, EAU, Bahrain si Kuwait drept state care ar prefera statu-quo-ul. In sens opus, o relatare Financial Times preluata de Times of Israel afirma ca premierul Netanyahu l-ar suna \"zilnic\" pe Trump pentru a-l impinge spre reluarea campaniei militare (o a doua sursa sustine ca Netanyahu doreste reluarea, dar ca nu exista un efort activ in acest sens). Din partea Teheranului, Mohsen Rezaei (Consiliul Suprem de Securitate) a cerut SUA sa inceteze \"fabricarea de stiri false despre negocieri imaginare\" si a reiterat cele sapte conditii iraniene. Nu a fost raportata nicio actiune cinetica noua.",
+          "title": "Trump: SUA \"nu cauta un acord\" cu Iranul; avertisment privind lovirea programului nuclear daca este reconstituit",
+          "date": "1 dec",
+          "body": "Presedintele Donald Trump a declarat (circa 1 decembrie) ca SUA \"nu cauta un acord\" cu Iranul, punand la indoiala utilitatea negocierilor nucleare si avertizand ca ar lovi din nou programul nuclear iranian daca acesta este reconstituit. Pozitia inaspreste nuanta de de-escaladare diplomatica observata imediat dupa alegerile de la jumatatea mandatului din SUA (inceputul lui noiembrie). In Congres sunt in curs demersuri pentru restrangerea finantarii militare in raport cu Iranul. Teheranul nu a comunicat o repozitionare majora in intervalul monitorizat.",
           "sources": [
             {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog-november-10-2026/"
+              "name": "Associated Press (via BOE Report)",
+              "url": "https://boereport.com/2026/12/01/trump-says-us-is-not-looking-for-an-agreement-with-iran/amp/"
+            },
+            {
+              "name": "U.S. News & World Report",
+              "url": "https://www.usnews.com/news/top-news/articles/2026-12-01/trump-says-us-is-not-looking-for-an-agreement-with-iran"
+            },
+            {
+              "name": "Arms Control Association",
+              "url": "https://www.armscontrol.org/act/2026-12/news/trump-casts-doubt-iran-talks"
+            },
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/international/article-917072"
             }
           ]
         }
       ]
     },
     {
-      "id": "energie",
-      "title": "Energie si piete",
+      "id": "liban",
+      "title": "Israel-Liban-Hezbollah - escaladare spre termenul de dezarmare",
       "items": [
         {
-          "title": "Brent in jurul a 94 USD - minim de la 31 august",
-          "date": "9-10 nov",
-          "body": "Petrolul Brent cota in jurul a 94 USD/baril la 9 noiembrie, cel mai scazut nivel de la 31 august, dupa corectia saptamanii precedente (de la circa 118 USD pe 30 octombrie la sub 95 USD pe 4 noiembrie). Marti (10 noiembrie), piata s-a stabilizat in jurul minimelor de aproape patru saptamani, cu miscari mixte; driverii raman perspectiva de dezescaladare SUA-Iran, revenirea exporturilor din Golf peste cererea pe termen scurt si acumularea de stocuri la nivel global. WTI cota in jurul a 87 USD. Pragul de alerta de 115 USD ramane infirmat. Pe piata valutara, cursul USD/ILS se situa in jurul a 3,17 (o singura sursa, de reconfirmat prin fixingul Bancii Israelului), in slabire fata de circa 3,09 la sfarsitul lui octombrie, pe fondul incertitudinii politice.",
+          "title": "Lovituri israeliene susttinute in sudul Libanului; Hezbollah avertizeaza guvernul de la Beirut",
+          "date": "1-5 dec",
+          "body": "Armata israeliana a continuat lovituri susttinute asupra unor tinte Hezbollah in sudul Libanului in ultimele zile, inclusiv la 5 decembrie - potrivit presei arabe, concomitent cu o vizita a regelui Belgiei la Beirut - vizand depozite de arme si infrastructura, pe fondul termenului informal de dezarmare a Hezbollah de la finele anului. Hezbollah (prin secretarul general Naim Qassem) a avertizat guvernul libanez impotriva extinderii campaniei de dezarmare. Canalul diplomatic gazduit de CENTCOM ramane activ in paralel cu loviturile.",
           "sources": [
             {
-              "name": "Trading Economics",
-              "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+              "name": "Al Jazeera (araba)",
+              "url": "https://www.aljazeera.net/news/2026/12/5/%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D8%A7-%D9%85%D8%B9-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D9%84%D9%83-%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4"
             },
             {
-              "name": "JournalArta",
-              "url": "https://journalarta.com/en/2026/11/09/oil-price-today-brent-falls-4-96-to-93-44-on-iran-peace-hopes-as-gold-climbs/"
+              "name": "Fox News",
+              "url": "https://www.foxnews.com/world/israel-hits-hezbollah-targets-lebanon-ahead-deadline-disarm-terror-group"
             },
             {
-              "name": "Khaleej Times (Reuters)",
-              "url": "https://www.khaleejtimes.com/business/oil-prices-ease-to-nearly-four-week-low-amid-peace-talks"
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/israel-launches-airstrikes-in-lebanon-as-deadline-to-disarm-hezbollah-looms"
+            },
+            {
+              "name": "Sky News Arabia (araba)",
+              "url": "https://www.skynewsarabia.com/middle-east/1850323"
+            }
+          ]
+        },
+        {
+          "title": "Mandatul UNIFIL expira la 31 decembrie; drawdown din 2027",
+          "date": "context",
+          "body": "Mandatul UNIFIL (prelungit prin Rezolutia 2790/2025 pentru un ultim an) expira la 31 decembrie 2026, cu retragerea esalonata a trupelor pe parcursul anului 2027 (pana spre mijlocul lui 2027). Termenul coincide cu termenul informal de dezarmare a Hezbollah si cu presiunea israeliana in sud.",
+          "sources": [
+            {
+              "name": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/un-security-council-renews-unifil-mission-for-one-final-year-before-shutdown/"
+            },
+            {
+              "name": "Stimson Center",
+              "url": "https://www.stimson.org/2026/unifils-drawdown-and-the-future-of-security-in-southern-lebanon/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaza",
+      "title": "Gaza - armistitiu mentinut, lovituri tintite continua",
+      "items": [
+        {
+          "title": "Lovitura IDF la Khan Younis asupra unui comandant al fortei aeriene (drone) a Hamas",
+          "date": "6 dec",
+          "body": "Armata israeliana a anuntat ca o lovitura la Khan Younis a ucis un comandant superior al fortei aeriene (drone) a Hamas, in cadrul armistitiului care se mentine de peste un an pe baza \"Liniei Galbene\". Loviturile tintite israeliene asupra unor operativi Hamas continua periodic, invocandu-se incalcari ale armistitiului.",
+          "sources": [
+            {
+              "name": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/idf-says-khan-younis-strike-killed-senior-commander-in-hamas-aerial-force/"
+            },
+            {
+              "name": "The Washington Post",
+              "url": "https://www.washingtonpost.com/world/2026/12/06/israel-hamas-gaza-militants-ceasefire-sobaih/"
             }
           ]
         }
@@ -314,88 +374,168 @@ const DATA = {
     },
     {
       "id": "marea-rosie",
-      "title": "Marea Rosie - securitate maritima",
+      "title": "Marea Rosie - control contestat la Bab al-Mandab",
       "items": [
         {
-          "title": "Houthii mentin un regim de permise electronice pentru tranzit; tensiune cu Egiptul",
-          "date": "7-9 nov",
-          "body": "Presa egipteana relateaza mentinerea de catre miscarea houthi a unui sistem de permise electronice pentru tranzitul navelor prin Marea Rosie, cu potentiale efecte asupra Egiptului si a traficului prin Canalul Suez. Guvernul yemenit recunoscut international a avertizat (9 noiembrie) ca ingerinta Iranului submineaza securitatea regiunii. Pe acest fond, relatarile privind pregatirea unei operatiuni saudite pentru spargerea blocadei din Marea Rosie se mentin. Angajarea efectiva a fortelor egiptene de partea Riadului ramane de confirmat prin surse suplimentare.",
+          "title": "Bab al-Mandab, intre controlul houthi si temerile pentru navigatie; semnale mixte privind revenirea traficului",
+          "date": "5-6 dec",
+          "body": "La circa doua luni de la operatiunea \"Fajr al-Yemen\", controlul asupra stramtorii Bab al-Mandab ramane contestat, cu temeri persistente pentru navigatia internationala (Al Jazeera, 5 dec). Houthii mentin un regim de \"permise electronice\" pentru tranzitul navelor (relatat de Wall Street Journal, 7 nov), iar Consiliul de conducere yemenit acuza miscarea ca ameninta rutele comerciale. In paralel, relatari (presa yemenita, 6 dec) indica o revenire a traficului spre niveluri ridicate - semnal mixt.",
           "sources": [
             {
-              "name": "Masrawy (in araba)",
-              "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/11/7/3074862"
+              "name": "Al Jazeera (araba)",
+              "url": "https://www.aljazeera.net/news/2026/12/5/%D8%B4%D9%87%D8%B1%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D8%A7-%D9%88%D8%A7%D9%82%D8%B9-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D8%A8"
             },
             {
-              "name": "Youm7 (in araba)",
-              "url": "https://www.youm7.com/story/2026/11/9/7611252"
+              "name": "Al Jazeera / WSJ (araba)",
+              "url": "https://www.aljazeera.net/news/2026/11/7/%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D8%AF%D9%8A%D8%B1%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9-%D9%81%D9%8A-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D8%A8"
+            },
+            {
+              "name": "Al-Watan (araba)",
+              "url": "https://www.elwatannews.com/news/details/8403166"
             }
           ]
         }
       ]
     },
     {
-      "id": "gaza-cisiordania",
-      "title": "Gaza - Cisiordania",
+      "id": "multilateral",
+      "title": "Multilateral - UE si un posibil nou guvern israelian",
       "items": [
         {
-          "title": "Armistitiu la peste un an; fara eveniment armat nou izolabil in 24h",
-          "date": "context (ultimul incident 8 nov)",
-          "body": "Armistitiul din Gaza se mentine la peste un an, cu \"Linia Galbena\" operativa; operatiunile IDF in Cisiordania continua in prelungirea valului de dupa atacul de la Judea Junction (23 octombrie). Ultimul incident izolabil ramane focul IDF asupra unui suspect la Zababdeh (8 noiembrie; agentia palestiniana WAFA a afirmat ca persoana impuscata era un adolescent de 13 ani). Fara eveniment armat nou, distinct si confirmat, in fereastra stricta de 24 de ore.",
+          "title": "Kallas spera la relatii mai bune cu o noua conducere israeliana",
+          "date": "dec",
+          "body": "Inalta Reprezentanta a UE, Kaja Kallas - boicotata de guvernul Netanyahu dupa disputa pe initiativa de blocare a comertului cu coloniile - a semnalat ca spera la relatii mai bune cu o potentiala noua conducere israeliana. Consiliul Afaceri Externe (Dezvoltare) s-a reunit la 1 decembrie; agenda institutionala a UE pentru 7-20 decembrie a fost publicata la 4 decembrie.",
           "sources": [
             {
               "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog-november-9-2026/"
+              "url": "https://www.timesofisrael.com/liveblog_entry/eus-kallas-boycotted-by-netanyahu-government-hopes-for-better-ties-with-potential-new-israeli-leadership/"
+            },
+            {
+              "name": "Consiliul UE (Forward look 7-20 dec)",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/forward-look-2026/"
             }
           ]
         }
       ]
     },
     {
-      "id": "israel-liban",
-      "title": "Israel-Liban",
+      "id": "economie",
+      "title": "Economie si piete",
       "items": [
         {
-          "title": "Dezescaladare fragila; fara lovitura noua izolabila in 24h",
-          "date": "context (ultima lovitura 4 nov)",
-          "body": "Axa ramane intr-o dezescaladare fragila, mentinuta prin canalul diplomatic gazduit de CENTCOM (Tampa). Ultima lovitura israeliana izolabila dateaza din 4 noiembrie (drona la Qabrikha, 1 mort/1 ranit - primul deces din septembrie, potrivit AFP). Surse libaneze invoca un termen de la sfarsitul anului pentru prima faza a dezarmarii Hezbollah, fara data calendaristica ferma. Fara lovitura noua confirmata si fara lansare atribuita Hezbollah in fereastra de 24 de ore.",
+          "title": "Brent in jurul a 92 USD; shekelul s-a slabit spre ~3,25/USD, aproape de maximul anului",
+          "date": "3-4 dec",
+          "body": "Petrolul Brent a inchis la circa 92 USD/baril la 4 decembrie (interval ~91,6-92,9 USD intre surse), in scadere pe fondul productiei record din SUA si al stocurilor in crestere; luna noiembrie a adus o corectie de aproape 19%. Cursul USD/ILS a urcat spre ~3,25-3,27 (3 decembrie), aproape de maximul anului, pe fondul incertitudinii politice - o slabire a shekelului favorabila veniturilor denominate in dolari. Cursul EUR/ILS ramane de verificat manual (seria BCE intrerupta din septembrie).",
           "sources": [
             {
-              "name": "Arab News (AFP)",
-              "url": "https://www.arabnews.pk/middle-east/lebanon-says-israeli-strike-kills-one-in-south-3006101"
+              "name": "WAM (Reuters)",
+              "url": "https://www.wam.ae/en/article/17k3in1-oil-prices-fall-brent-settles-9294-per-barrel"
+            },
+            {
+              "name": "EnergyNow",
+              "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+            },
+            {
+              "name": "TheMarker (ebraica)",
+              "url": "https://www.themarker.com/markets/2026-12-03/ty-article-live/000001a2-3a86-d763-a5aa-7abed32e0000"
+            },
+            {
+              "name": "Maariv (ebraica)",
+              "url": "https://www.maariv.co.il/economy/israel/article-1389202"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cisiordania-securitate",
+      "title": "Cisiordania si securitate interna",
+      "items": [
+        {
+          "title": "Omor investigat la a-Sawahreh (E Ierusalim); arestari suspectate de spionaj pentru Iran",
+          "date": "6 dec",
+          "body": "Politia israeliana si cea palestiniana investigheaza uciderea unui barbat palestinian (35 de ani, potrivit politiei AP) la a-Sawahreh, est de Ierusalim; trei rezidenti palestinieni din Ierusalimul de Est au fost arestati. Separat, presa israeliana relateaza arestarea a sase israelieni, intre care un soldat IDF, suspectati de spionaj pentru Iran (o singura sursa izolabila dedicata - de verificat).",
+          "sources": [
+            {
+              "name": "The Times of Israel (liveblog 6 dec)",
+              "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
+            },
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/israel-news/crime-in-israel/article-917227"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comunitate",
+      "title": "Comunitate evreiasca / antisemitism",
+      "items": [
+        {
+          "title": "Comemorare la Bondi Beach, la un an de la atacul din 14 decembrie 2025",
+          "date": "6 dec",
+          "body": "La Sydney se desfasoara in acest weekend o comemorare la Bondi Beach, la aproape un an de la atacul armat de la un eveniment de Hanuka (14 decembrie 2025, soldat cu 15 morti). Premierul australian Anthony Albanese a vorbit despre un weekend \"foarte dificil\" pentru familiile indoliate si pentru comunitatea evreiasca; organizatorii (Chabad Bondi) asteapta circa 15.000 de participanti, sub masuri de securitate intarite.",
+          "sources": [
+            {
+              "name": "The Times of Israel (liveblog 6 dec)",
+              "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-il",
+      "title": "Romania-Israel",
+      "items": [
+        {
+          "title": "Ziua Nationala a Romaniei (1 dec) - mesaj israelian; relatia bilaterala fara element nou major",
+          "date": "1 dec",
+          "body": "Cu ocazia Zilei Nationale a Romaniei (1 decembrie), Israelul a transmis un mesaj de felicitare, alaturi de alti parteneri. Nu exista un element bilateral nou major datat in ultimele 24 de ore pe dosarele economic, energetic sau de aparare. Ambasador al Israelului la Bucuresti ramane Reuven Azar.",
+          "sources": [
+            {
+              "name": "Newsminimalist",
+              "url": "https://www.newsminimalist.com/articles/romanias-national-day-us-uk-nato-ukraine-russia-and-israel-send-messages-1a064fdb"
+            },
+            {
+              "name": "MAE Romania - relatii bilaterale",
+              "url": "https://www.mae.ro/bilateral-relations/1831"
             }
           ]
         }
       ]
     }
   ],
-  "vector": "Vectorul zilei ramane de dezescaladare pe axa Iran-SUA (Trump si statele CCG mediatoare), cu o nuanta de inasprire dinspre premierul Netanyahu si Teheran; energia se misca in consecinta, Brent mentinandu-se la minimul de la 31 august (circa 94 USD). In Israel, impasul de coalitie intra in faza procedurala: Knesset-ul al 26-lea este investit la 10 noiembrie, iar Gadi Eisenkot dispune de 28 de zile pentru a forma guvernul. Marea Rosie intra intr-o faza de institutionalizare a controlului houthi asupra rutei (permise electronice de tranzit), cu tensiune in crestere fata de Egipt. Gaza si Libanul se mentin in armistitiu, respectiv dezescaladare fragila, fara eveniment armat nou izolabil in 24 de ore.",
+  "vector": "Pe axa Iran-SUA, vectorul s-a mutat de la medierea qatariana (noiembrie) la respingerea americana a unui acord: presedintele Trump afirma ca SUA \"nu cauta un acord\" cu Iranul. Pe axa Israel-Liban, vectorul este de escaladare: lovituri israeliene susttinute in sudul Libanului pe fondul termenului de dezarmare a Hezbollah de la finele anului si al expirarii mandatului UNIFIL (31 dec). Energia ramane jos (Brent ~92 USD), iar shekelul s-a slabit (~3,25/USD). Dosarul intern israelian se decide la miezul noptii de 6 decembrie, cand expira termenul lui Eisenkot de a forma guvernul.",
   "delta": [
-    "Coalitie: se inchide etapa desemnarii - Knesset-ul al 26-lea este investit astazi (10 nov); Eisenkot dispune de 28 de zile pentru formarea guvernului (aproximativ 6 decembrie).",
-    "Presedintia Knesset: blocul Eisenkot ar fi convenit pe Matan Kahana drept candidat (o singura sursa); votul de inlocuire a presedintelui in functie Ohana ar urma ulterior (necesita 61 de voturi).",
-    "Iran-SUA: element nou de nuanta - premierul Netanyahu l-ar suna zilnic pe Trump pentru reluarea razboiului (Financial Times), contrabalansat de impulsul pozitiv invocat de Trump dupa intalnirea cu premierul qatarian (9 nov).",
-    "Energie: fara deplasare mare - Brent se consolideaza la minimul de la 31 august (circa 94 USD).",
-    "Liban/Gaza: fara deplasare - nicio lovitura noua izolabila in 24 de ore."
+    "Coalitie: termenul de 28 de zile al lui Eisenkot expira AZI (6 dec); a semnat un acord cu sase deputati desprinsi din B'Yachad (Bennett), intrati la Yashar; Yahadut HaTora nu a decis inca pe legea recrutarii; Liran Avisar Ben Horin ar fi prima femeie ministru al finantelor.",
+    "Iran-SUA: de la medierea qatariana (noiembrie) la pozitia lui Trump ca SUA \"nu cauta un acord\" cu Iranul (~1 dec).",
+    "Israel-Liban: de la absenta loviturilor noi (10 nov) la lovituri israeliene susttinute in sudul Libanului (inclusiv 5 dec), spre termenul de dezarmare de final de an.",
+    "Economic: USD/ILS a urcat la ~3,25-3,27 (de la ~3,17), aproape de maximul anului; Brent ~92 USD (de la ~94), dupa o corectie de ~19% in noiembrie.",
+    "UE: Kallas semnaleaza speranta unor relatii mai bune cu un nou guvern israelian - element nou fata de boicotul anterior.",
+    "UNIFIL: termenul de expirare a mandatului (31 dec) se apropie (25 de zile)."
   ],
   "calendar": [
     {
-      "date": "10 nov",
-      "event": "Investirea Knesset-ului al 26-lea (in curs)."
+      "date": "6 dec (azi)",
+      "event": "Expira la miezul noptii termenul de 28 de zile al lui Eisenkot de a forma guvernul; posibila prelungire de 14 zile."
     },
     {
-      "date": "16-22 nov",
-      "event": "Vot posibil de inlocuire a presedintelui Knesset (Ohana), conditionat de strangerea a 61 de semnaturi."
+      "date": "~20 dec",
+      "event": "Posibila expirare a prelungirii de 14 zile a mandatului Eisenkot (daca este ceruta)."
     },
     {
-      "date": "~6 dec",
-      "event": "Termenul initial de 28 de zile al lui Eisenkot pentru formarea guvernului (de la desemnarea din ~8 nov); posibila prelungire de 14 zile (~20 dec)."
+      "date": "7-20 dec",
+      "event": "Agenda institutionala a UE (Forward look publicat de Consiliu la 4 dec); reuniuni ministeriale si eventual Consiliu European."
     },
     {
       "date": "31 dec",
-      "event": "Expirarea mandatului UNIFIL (Rez. 2790/2025), drawdown din ianuarie 2027."
+      "event": "Expirarea mandatului UNIFIL (Rez. 2790/2025) + termenul informal de dezarmare a Hezbollah; drawdown din 2027."
     }
   ],
-  "demnitari": "Israel: tranzitie in proces - Gadi Eisenkot a fost desemnat (~8 nov) sa formeze guvernul; Benjamin Netanyahu ramane premier interimar; Knesset-ul al 26-lea este investit astazi, dar guvernul nu este inca format (nicio schimbare efectiva de demnitar instalat). SUA: relatarea privind inlocuirea sefei de cabinet a Casei Albe (Susie Wiles cu Stephen Miller) ramane de confirmat prin comunicat oficial. In rest, nicio schimbare confirmata de demnitar in statele monitorizate in ultimele 24h.",
-  "sourceCount": 10
+  "demnitari": "Israel: tranzitie in curs - Gadi Eisenkot (desemnat ~7 nov) are termen pana la miezul noptii de 6 decembrie sa formeze guvernul; Benjamin Netanyahu ramane premier interimar; nu exista inca un nou guvern investit. In rest, nicio schimbare de demnitar confirmata in statele monitorizate in ultimele 24 de ore.",
+  "sourceCount": 23
 };
 /* BRIEFING_DATA_END */
 render(DATA);

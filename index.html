@@ -985,9 +985,9 @@ const INDICATORS = [
   /* fundal fără etichete + strat separat de denumiri, sub marcatori — aspect cartografic curat */
   const lblPane = map.createPane('labels');
   lblPane.style.zIndex = 350; lblPane.style.pointerEvents = 'none';
-  L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark?'dark_nolabels':'light_nolabels'}/{z}/{x}/{y}{r}.png`,
-    {attribution:'&copy; OpenStreetMap &copy; CARTO', maxZoom:12}).addTo(map);
-  L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark?'dark_only_labels':'light_only_labels'}/{z}/{x}/{y}{r}.png`,
+  L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${dark?'Dark':'Light'}_Gray_Base/MapServer/tile/{z}/{y}/{x}`,
+    {attribution:'&copy; Esri, HERE, Garmin, FAO, NOAA, USGS', maxZoom:12}).addTo(map);
+  L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${dark?'Dark':'Light'}_Gray_Reference/MapServer/tile/{z}/{y}/{x}`,
     {pane:'labels', maxZoom:12}).addTo(map);
   L.control.scale({imperial:false, position:'bottomright'}).addTo(map);
   /* timbru de generare + mini-legendă, pe hartă */

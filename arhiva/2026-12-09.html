@@ -119,7 +119,7 @@
     </div>
   </header>
 
-  <div style="background:var(--card2);border:1px solid var(--gold);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.85rem">📁 Snapshot de arhivă — starea paginii la 2026-12-09T08:00:00+02:00. <a href="../" style="color:var(--accent)">Versiunea curentă</a> · <a href="./" style="color:var(--accent)">Toată arhiva</a></div>
+  <div style="background:var(--card2);border:1px solid var(--gold);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.85rem">📁 Snapshot de arhivă — starea paginii la 2026-12-09T19:10:00+02:00. <a href="../" style="color:var(--accent)">Versiunea curentă</a> · <a href="./" style="color:var(--accent)">Toată arhiva</a></div>
   <div id="err">Datele briefingului nu au putut fi încărcate. Reîncearcă mai târziu.</div>
   <div id="streaks" class="streaks"></div>
   <div id="n2"></div>
@@ -220,8 +220,8 @@ function render(d){
 
 /* BRIEFING_DATA_START — rulările automate înlocuiesc blocul dintre marcaje */
 const DATA = {
-  "generatedAt": "2026-12-09T08:00:00+02:00",
-  "runType": "Briefing automat de miercuri (rulare la ~08:00 IL). Niciun trigger de Nivel 2 confirmat in ultimele 12 ore. Dominanta: tranzitia de guvern la Ierusalim - votul de investitura al guvernului Eisenkot a fost confirmat formal de presedintele Knessetului in cel mult 7 zile (nu inainte de joi 10 dec; termen-limita luni 14 dec), insa acordul cu Iudaismul Unit al Torei (UTJ) nu era finalizat la ora rularii, iar Shas s-a retras.",
+  "generatedAt": "2026-12-09T19:10:00+02:00",
+  "runType": "Briefing automat de seara (miercuri, rulare la ~19:10 IL). Niciun trigger de Nivel 2 confirmat in ultimele 12 ore. Dominanta: tranzitia de guvern la Ierusalim intra in faza finala - acordul de coalitie dintre Yashar si Iudaismul Unit al Torei (UTJ) a fost semnat, iar votul de investitura al guvernului Eisenkot a fost fixat pentru joi 10 decembrie dupa-amiaza.",
   "nextRun": "2026-12-10T07:30:00+02:00",
   "streaks": [
     {
@@ -237,50 +237,50 @@ const DATA = {
     {
       "label": "zi fara intrerupere a fluxului prin stramtoarea Hormuz",
       "value": 0,
-      "asOf": "9 dec - flux continuu, dar incidente maritime noi: doua tancuri raporteaza incidente in Hormuz; IRGC revendica lovirea a doua tancuri cu mine (neconfirmat)"
+      "asOf": "9 dec - flux continuu, dar incidente maritime noi: tanker LNG Umm Slal lovit 7 dec; IRGC revendica trei tancuri cu mine (neconfirmat)"
     }
   ],
   "nivel2": [],
   "sections": [
     {
       "id": "coalitie",
-      "title": "Israel - tranzitie de guvern: vot de investitura pana luni 14 dec; acordul cu UTJ nefinalizat, Shas se retrage",
+      "title": "Israel - tranzitie de guvern: acord UTJ semnat; vot de investitura fixat pentru joi 10 dec",
       "items": [
         {
-          "title": "Votul de investitura, confirmat formal in cel mult 7 zile; nu inainte de joi 10 dec, termen-limita luni 14 dec",
+          "title": "Acord de coalitie Yashar-UTJ semnat; votul de investitura, programat joi 10 decembrie",
           "date": "9 dec",
-          "body": "Presedintele Knessetului, Matan Kahana, a confirmat formal ca votul de investitura a guvernului lui Gadi Eisenkot se va tine in cel mult 7 zile - deci cel tarziu luni 14 decembrie, data exacta urmand a fi anuntata. Investirea nu are loc inainte de joi 10 decembrie si se va face prin majoritatea deputatilor prezenti si votanti, nu prin pragul de 61. Netanyahu ramane premier in exercitiu pana la vot.",
+          "body": "Yashar (Gadi Eisenkot) si Iudaismul Unit al Torei (UTJ, 7 mandate) au semnat un acord de coalitie, inversand impasul de dimineata (negocierile se incheiasera peste noapte fara semnatura). Acordul garanteaza UTJ reglementarea statutului studentilor de yeshiva, independenta educatiei haredi si mentinerea status quo-ului pe religie-stat; Eisenkot renunta practic la angajamentul de recrutare a barbatilor haredi. Knessetul se reuneste joi 10 decembrie dupa-amiaza (ora vehiculata ~14:00) pentru votul de investitura, iar Eisenkot ar urma sa depuna juramantul imediat dupa, ca al 15-lea premier al Israelului. Netanyahu ramane premier in exercitiu pana la vot.",
           "sources": [
             {
-              "name": "The Times of Israel (liveblog 9 dec)",
-              "url": "https://www.timesofisrael.com/liveblog-december-09-2026"
-            },
-            {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+              "name": "Jewish Telegraphic Agency (JTA)",
+              "url": "https://www.jta.org/2026/12/09/israel/eisenkot-likely-to-be-sworn-in-as-prime-minister-thursday-following-deal-with-utj"
             },
             {
               "name": "ynet (ebraica)",
-              "url": "https://www.ynet.co.il/news/article/rylfo0qemg"
+              "url": "https://www.ynet.co.il/news/article/hjmd9pieqx"
+            },
+            {
+              "name": "davar1 (ebraica)",
+              "url": "https://www.davar1.co.il/711528/"
+            },
+            {
+              "name": "Al-Monitor",
+              "url": "https://www.al-monitor.com/originals/2026/12/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday"
             }
           ]
         },
         {
-          "title": "Acordul Yashar-UTJ nefinalizat la ora rularii; Shas anunta ca nu se alatura",
-          "date": "8-9 dec",
-          "body": "Negocierile dintre Yashar (Eisenkot) si Iudaismul Unit al Torei (UTJ) continua, cu o posibila semnare peste noapte, dupa sosirea liderului UTJ Yaakov Asher la hotelul din Herzliya unde s-au purtat discutiile; liderii rabinici amana in continuare decizia. Fara acord, UTJ voteaza impotriva, iar blocul Netanyahu plus UTJ ajunge la 53 de mandate, caz in care Eisenkot ar avea nevoie de voturi active din partea unor deputati ai Listei Comune. Shas a criticat dur demersul si a cerut membrilor blocului Schimbarii sa nu-l sustina, semnaland ca nu se va alatura guvernului.",
+          "title": "Aritmetica fragila a votului; defectiuni in blocul Yashar; Shas ramane in afara",
+          "date": "9 dec",
+          "body": "Eisenkot anticipeaza circa 54 de voturi pentru: blocul Schimbarii are 46 fara Bennett si Peretz, plus 8 deputati Ra'am (care sustin si fara acord de coalitie); daca cei 7 deputati UTJ voteaza pentru, se ajunge la 61. Scenariul cel mai strans raportat este 55 contra si 54 pentru, cu Lista Comuna abtinandu-se - caz in care o abtinere produce egalitate, iar doua permit trecerea, intrucat abtinerile nu se numara. Chili Tropper a demisionat din Knesset pentru a nu vota impotriva (inlocuit de Nir Hagbi, favorabil guvernului); Eliasaf Peretz ramane incert; Bennett a anuntat ca se opune unui guvern minoritar sprijinit de partidele arabe. Shas ramane in opozitie si indeamna blocul Schimbarii sa nu sustina guvernul.",
           "sources": [
             {
-              "name": "The Times of Israel (liveblog 9 dec)",
-              "url": "https://www.timesofisrael.com/liveblog-december-09-2026"
+              "name": "ynet (ebraica)",
+              "url": "https://www.ynet.co.il/news/article/hjmd9pieqx"
             },
             {
               "name": "Haaretz (ebraica)",
               "url": "https://www.haaretz.co.il/news/politi/2026-12-08/ty-article/000001a2-547d-dfde-abb7-d77df9cb0000"
-            },
-            {
-              "name": "ynet (ebraica)",
-              "url": "https://www.ynet.co.il/news/article/rylfo0qemg"
             }
           ]
         }
@@ -291,21 +291,17 @@ const DATA = {
       "title": "Iran - SUA: impas diplomatic mentinut; incidente maritime in Hormuz",
       "items": [
         {
-          "title": "Liderul suprem nu a autorizat negocierile nucleare; Qatar duce la CSONU atacul pe un tanker atribuit Iranului",
-          "date": "7-8 dec",
-          "body": "Seful Organizatiei iraniene pentru Energie Atomica, Mohammad Eslami, afirma ca liderul suprem nu a autorizat negocieri nucleare cu SUA. Qatar a dus la Consiliul de Securitate al ONU atacul asupra unui tanker atribuit Iranului, in timp ce IRGC revendica lovirea a doua tancuri cu mine - afirmatie neconfirmata, de verificat. Doua tancuri au raportat incidente in stramtoarea Hormuz. Secretarul Trezoreriei SUA, Bessent, sustine ca Iranul nu mai poate exporta petrol, pe fondul intensificarii sanctiunilor.",
+          "title": "Liderul suprem nu a autorizat negocierile nucleare; SUA intensifica presiunea economica",
+          "date": "7-9 dec",
+          "body": "Liderul suprem (Mojtaba Khamenei) nu a autorizat negocieri nucleare (declaratie a sefului agentiei atomice, Eslami, 7 dec), iar SUA mentin blocada navala asupra porturilor iraniene din Golf si Golful Oman. Secretarul Trezoreriei SUA, Bessent, a calificat 'Operation Economic Outcast' (din 25 august) drept un succes deplin si a anuntat ca 'faza urmatoare' a presiunii economice se va desfasura 'in afara vederii publice'. Pe stramtoarea Hormuz, UKMTO a confirmat lovirea unui tanker LNG (Umm Slal) de un proiectil neidentificat (7 dec), condamnata de Qatar drept 'escaladare grava'; IRGC revendica trei tancuri avariate de mine - afirmatie neconfirmata independent. Fluxul prin stramtoare nu este intrerupt.",
           "sources": [
             {
-              "name": "Iran International",
-              "url": "https://www.iranintl.com/en/202612077185"
+              "name": "ABC News (live updates, 9 dec)",
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
             },
             {
               "name": "Gulf News",
               "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
-            },
-            {
-              "name": "nation.com.pk",
-              "url": "https://www.nation.com.pk/08-Dec-2026/iran-nuclear-chief-says-supreme-leader-doesn-t-allow-nuclear-talks"
             }
           ]
         }
@@ -313,24 +309,24 @@ const DATA = {
     },
     {
       "id": "marea-rosie",
-      "title": "Marea Rosie - escaladare: turnul Kingdom din Riyadh lovit; lovituri saudite in Yemen",
+      "title": "Marea Rosie - escaladare: bilant actualizat la turnul din Riyadh",
       "items": [
         {
-          "title": "Houthii lovesc turnul Kingdom din Riyadh dupa avertisment de evacuare; coalitia saudita revendica interceptarea a doua rachete balistice",
-          "date": "8 dec",
-          "body": "Dupa un avertisment de evacuare, un proiectil houthi a lovit partea inferioara a turnului Kingdom (Burj al-Mamlaka) din Riyadh. Coalitia saudita (purtatorul de cuvant al-Malki) afirma ca a interceptat cel putin doua rachete balistice spre capitala si ca unul dintre turnuri a suferit daune materiale, plus distrugerea unei platforme de lansare a houthilor. Un atac cu drona a provocat un incendiu la o statie de gaze saudita, cu patru muncitori raniti. Houthii afirma ca loviturile saudite in Yemen au ucis opt persoane - cifra avansata de o singura parte, fara comentariu de la Riyadh.",
+          "title": "Cel putin 13 raniti in urma loviturii houthi asupra unui turn din Riyadh (bilant firmat)",
+          "date": "8 dec (bilant actualizat 9 dec)",
+          "body": "Apararea Civila saudita a comunicat cel putin 13 raniti si pagube materiale in urma loviturii cu proiectil houthi asupra unui turn din Riyadh (turnul Kingdom, 8 decembrie, dupa un avertisment de evacuare) - bilant firmat in cursul zilei de 9 decembrie. Coalitia saudita anunta interceptarea a cel putin doua rachete balistice spre capitala, iar houthii revendica vizarea porturilor Jeddah si Jazan. Secretarul General al ONU, Guterres, a calificat atacurile houthi asupra Arabiei Saudite drept 'inacceptabile'.",
           "sources": [
             {
-              "name": "The Manila Times",
-              "url": "https://www.manilatimes.net/2026/12/08/world/americas-emea/houthis-hit-saudi-tower-red-sea-power-plant/2484975"
+              "name": "ABC News (live updates, 9 dec)",
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
             },
             {
-              "name": "Al Jazeera (araba, liveblog 9 dec)",
-              "url": "https://www.aljazeera.net/news/liveblog/2026/12/9/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
             },
             {
-              "name": "The National",
-              "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/four-workers-injured-as-houthi-drone-attack-causes-fire-at-saudi-gas-station/"
+              "name": "France 24 (araba)",
+              "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261207-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%AA%D8%B3%D8%B9%D8%A9-%D9%82%D8%AA%D9%84%D9%89"
             }
           ]
         }
@@ -341,21 +337,21 @@ const DATA = {
       "title": "Economic - energie si piete",
       "items": [
         {
-          "title": "Brent in jurul a 90-91 USD; sekelul aproape de maximul anului",
+          "title": "Brent in jurul a 91-92 USD; TA-35 usor in scadere; sekelul aproape de maximul anului",
           "date": "7-9 dec",
-          "body": "Pretul petrolului Brent se situeaza in jurul a 90-91 USD (9 dec): o sursa indica o scadere de 0,3% la circa 90,5 USD pe cresterea stocurilor americane, alta o usoara urcare spre 91 USD pe atacul houthi asupra statiei de gaze saudite; WTI circa 82 USD - a patra-cincea sesiune sub 92. Cursul USD/ILS se situeaza in jurul a 3,27-3,30, aproape de maximul anului, dolarul slabind cu 0,7% la circa 3,27 dupa anuntul lui Eisenkot. EUR/ILS circa 3,56 (reper Banca Israelului, 4 dec). Rata de dobanda a Bancii Israelului: 3,25% (mentinuta la 23 nov; urmatoarea decizie 4 ian).",
+          "body": "Pretul petrolului Brent se situeaza in jurul a 91-92 USD (Gulf News cita 91,60-93,73 USD pe 7 dec), sub tensiunea dintre prima de risc generata de incidentele din Hormuz si supraoferta de baza; WTI circa 82 USD. La Tel Aviv, indicele TA-35 era in jurul a 4.136 puncte (circa -0,4%), iar cursul USD/ILS s-a intarit spre circa 3,28 (de reconfirmat prin fixing-ul Bancii Israelului; reper 3,29 pe 4 dec), aproape de maximul anului. EUR/ILS circa 3,56 (reper Banca Israelului, 4 dec). Rata de dobanda a Bancii Israelului: 3,25% (urmatoarea decizie 4 ian).",
           "sources": [
             {
-              "name": "hdfcsky",
-              "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+              "name": "Investing.com (ebraica, intraday 9 dec)",
+              "url": "https://il.investing.com/news/stock-market-news/article-1053490"
             },
             {
-              "name": "wisevoter",
-              "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
             },
             {
-              "name": "TheMarker (ebraica)",
-              "url": "https://www.themarker.com/markets/2026-12-07/ty-article-live/000001a2-4f53-dee8-a5be-efff058b0000"
+              "name": "Maariv (ebraica)",
+              "url": "https://www.maariv.co.il/economy/israel/article-1396691"
             }
           ]
         }
@@ -368,7 +364,7 @@ const DATA = {
         {
           "title": "Fara lovitura noua izolabila datata 8-9 dec; axa ramane in escaladare spre termenul de dezarmare 31 dec",
           "date": "context",
-          "body": "Nu exista o lovitura noua izolabila, datata 8-9 decembrie, in sudul Libanului (rezultatele regasite in presa ebraica si araba sunt din septembrie-iunie 2026). Axa ramane in escaladare dinspre loviturile israeliene sustinute, pe fondul termenului informal de dezarmare a Hezbollah si al expirarii mandatului UNIFIL la 31 decembrie.",
+          "body": "Nu exista o lovitura noua izolabila, datata 8-9 decembrie, in sudul Libanului (rezultatele regasite in presa ebraica sunt reciclate din decembrie 2025). Axa ramane in escaladare dinspre loviturile israeliene sustinute, pe fondul termenului informal de dezarmare a Hezbollah si al expirarii mandatului UNIFIL la 31 decembrie.",
           "sources": [
             {
               "name": "The Times of Israel (liveblog 9 dec)",
@@ -379,18 +375,18 @@ const DATA = {
       ]
     }
   ],
-  "vector": "Pe ansamblu: mentinerea unei escaladari latente pe Marea Rosie (turnul Kingdom din Riyadh lovit 8 dec) si a inasprii Iran-SUA (impas diplomatic plus sanctiuni petroliere), cu dezescaladare pe pretul petrolului (Brent sub 92 USD). Dosarul politic israelian ramane in suspensie activa pana la votul de investitura al guvernului Eisenkot (10-14 dec).",
+  "vector": "Pe ansamblu: dosarul politic israelian trece de la impas la consolidare rapida - acordul UTJ a fost semnat, iar votul de investitura al guvernului Eisenkot este fixat pentru joi 10 decembrie. Pe Marea Rosie escaladarea se mentine (bilant firmat de cel putin 13 raniti la turnul din Riyadh), axa Iran-SUA ramane in impas necinetic, iar pretul petrolului ramane relativ temperat (Brent sub 92 USD).",
   "delta": [
-    "Votul de investitura, incadrat mai strans: confirmat formal 'in cel mult 7 zile', termen-limita luni 14 dec (presedintele Knessetului, Kahana).",
-    "Shas - pozitie noua, explicita: nu se alatura si cere activ blocului Schimbarii sa nu sustina guvernul Eisenkot.",
-    "UTJ - acordul inca nefinalizat la ora rularii; semnarea 'peste noapte' semnalata, dar fara confirmare.",
-    "Marea Rosie - tinta noua: turnul Kingdom (Riyadh) lovit 8 dec, dupa turnul Al Faisaliah (6 dec).",
-    "Fara deplasare pe axele Iran-SUA (impas mentinut) si Liban (fara lovitura noua izolabila)."
+    "Acord UTJ: de la nefinalizat (dimineata) la semnat - UTJ (7 mandate) intra in coalitie.",
+    "Votul de investitura: de la 'data neanuntata' la fixat joi 10 decembrie dupa-amiaza (~14:00) - mai devreme decat termenul-limita de luni 14 dec.",
+    "Chili Tropper - demisie confirmata din Knesset (inlocuit de Nir Hagbi, favorabil guvernului).",
+    "Marea Rosie: bilantul loviturii asupra turnului Kingdom din Riyadh (8 dec) a fost firmat la cel putin 13 raniti.",
+    "Fara deplasare noua pe axele Iran-SUA (impas mentinut), Gaza si Liban fata de rularea de dimineata."
   ],
   "calendar": [
     {
-      "date": "10-14 dec",
-      "event": "Vot de investitura in Knesset pentru guvernul Eisenkot - nu inainte de joi 10 dec; termen-limita luni 14 dec; prin majoritatea deputatilor prezenti."
+      "date": "10 dec",
+      "event": "Vot de investitura in Knesset pentru guvernul Eisenkot (joi dupa-amiaza, ora vehiculata ~14:00) + eventuala depunere a juramantului de premier."
     },
     {
       "date": "9 dec",
@@ -409,7 +405,7 @@ const DATA = {
       "event": "Urmatoarea decizie de rata a Bancii Israelului (rata actuala 3,25%)."
     }
   ],
-  "demnitari": "Nicio schimbare confirmata de demnitar in statele monitorizate in ultimele 24 de ore. De urmarit: investirea guvernului Eisenkot (10-14 dec) ar consfinti schimbarea premierului israelian.",
+  "demnitari": "Nicio schimbare de demnitar confirmata in statele monitorizate in ultimele 24 de ore. De urmarit iminent: depunerea juramantului de premier de catre Gadi Eisenkot (al 15-lea premier al Israelului), conditionata de votul de joi 10 decembrie.",
   "sourceCount": 12
 };
 /* BRIEFING_DATA_END */

@@ -219,152 +219,132 @@ function render(d){
 
 /* BRIEFING_DATA_START — rulările automate înlocuiesc blocul dintre marcaje */
 const DATA = {
-  "generatedAt": "2026-12-10T07:45:00+02:00",
-  "runType": "Raport de dimineata (joi, ~07:45 IL). Niciun trigger de Nivel 2 confirmat in ultimele 12 ore. Dominanta zilei: votul de investitura al guvernului Eisenkot este programat AZI, in cursul dupa-amiezii, iar premierul desemnat ar urma sa depuna juramantul imediat dupa vot. Acordul de coalitie cu Iudaismul Unit al Torei (UTJ) este semnat; deputatul Tropper a demisionat, deputatul Peretz voteaza impotriva, iar Shas ramane in afara coalitiei.",
-  "nextRun": "2026-12-10T19:00:00+02:00",
+  "generatedAt": "2026-12-11T10:25:00+02:00",
+  "runType": "Raport de dimineata (joi, ~10:25 IL). Niciun trigger nou de Nivel 2 in ultimele 12 ore. Dominanta zilei: Knessetul a acordat increderea guvernului condus de Gadi Eisenkot (58 pentru, 50 contra), care a devenit al 15-lea prim-ministru al Israelului, incheind era Netanyahu. Primele lovituri israeliene sub noul guvern au vizat Gaza si sudul Libanului.",
+  "nextRun": "2026-12-11T19:00:00+02:00",
   "streaks": [
     {
       "label": "zile fara lovitura iraniana directa pe teritoriul israelian",
-      "value": 91,
-      "asOf": "10 dec (de la armistitiul din 8 apr 2026)"
+      "value": 92,
+      "asOf": "11 dec (de la armistitiul din 8 apr 2026)"
     },
     {
       "label": "zile fara o a doua lansare Hezbollah cu pagube in Israel",
-      "value": 75,
-      "asOf": "10 dec - axa ramane in escaladare dinspre loviturile israeliene in sudul Libanului"
+      "value": 76,
+      "asOf": "11 dec - axa ramane in escaladare dinspre loviturile israeliene in sudul Libanului"
     },
     {
       "label": "zi fara intrerupere a fluxului prin stramtoarea Hormuz",
       "value": 0,
-      "asOf": "10 dec - flux continuu (Brent sub 92), dar incidente maritime nerezolvate in Hormuz"
+      "asOf": "11 dec - flux continuu (Brent sub 88 USD), incident maritim nou nerezolvat (mina, revendicare iraniana neconfirmata)"
     }
   ],
   "nivel2": [],
   "sections": [
     {
       "id": "coalitie",
-      "title": "Israel - tranzitie de guvern: vot de investitura AZI; Eisenkot ar deveni al 15-lea premier",
+      "title": "Israel - schimbare de guvern: Eisenkot invsetit premier, Netanyahu in opozitie",
       "items": [
         {
-          "title": "Votul de investitura al guvernului Eisenkot - programat azi dupa-amiaza; juramant imediat dupa vot",
+          "title": "Eisenkot a fost invsetit al 15-lea premier al Israelului; era Netanyahu s-a incheiat",
           "date": "10 dec",
-          "body": "Knessetul se reuneste azi, joi 10 decembrie, in sesiune speciala pentru votul de investitura al guvernului minoritar condus de Gadi Eisenkot; daca guvernul obtine increderea, Eisenkot depune juramantul imediat dupa vot, ca al 15-lea premier al Israelului. Notificarea Knessetului indica ora 14:00 (termen de depunere a acordurilor de coalitie), in timp ce unele relatari de seara din 9 decembrie indicau o ora mai tarzie (~17:30) - ora exacta ramane de reconfirmat la deschiderea sesiunii. Investirea se face prin majoritatea deputatilor prezenti si votanti, nu prin pragul de 61. Netanyahu ramane premier in exercitiu pana la vot.",
+          "body": "Knessetul a acordat increderea guvernului condus de Gadi Eisenkot cu 58 de voturi pentru si 50 impotriva (o sursa - Emess - da 59 pentru, 50 contra si 11 abtineri). Eisenkot a depus juramantul imediat dupa vot, ca al 15-lea prim-ministru al Israelului, iar cabinetul sau este al 38-lea guvern. Benjamin Netanyahu a iesit din functie. Guvernul a trecut fara majoritate evreiasca - s-a bazat pe voturile sau abtinerile partidelor arabe. Printre cei care au votat impotriva figureaza, potrivit presei ebraice, deputatul UTJ Meir Porush si Elyakim Shtark.",
           "sources": [
-            {
-              "name": "The Media Line",
-              "url": "https://themedialine.org/news/knesset-sets-thursday-confidence-vote-and-swearing-in-ceremony-for-eisenkot-government/"
-            },
-            {
-              "name": "JTA",
-              "url": "https://www.jta.org/2026/12/09/israel/eisenkot-likely-to-be-sworn-in-as-prime-minister-thursday-following-deal-with-utj"
-            },
-            {
-              "name": "Saudi Gazette",
-              "url": "https://saudigazette.com.sa/article/666830/world/israel-to-hold-confidence-vote-on-eisenkot-government-on-thursday"
-            }
+            { "name": "The Marker", "url": "https://www.themarker.com/news/politics/2026-12-10/ty-article-live/000001a2-5ee9-d619-adb3-7ffb33900000" },
+            { "name": "Globes", "url": "https://www.globes.co.il/news/article.aspx?did=1001567003" },
+            { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm" },
+            { "name": "UPI", "url": "https://www.upi.com/Top_News/World-News/2026/12/10/knesset-vote-for-new-coaltion-government/2701796894290" }
           ]
         },
         {
-          "title": "Aritmetica: UTJ (7) a semnat; bloc ~51-54 plus sprijin arab extern contra blocului Netanyahu de 46",
-          "date": "9-10 dec",
-          "body": "Dupa semnarea acordului de coalitie cu Iudaismul Unit al Torei (7 mandate), sprijinul asteptat pentru Eisenkot urca la 51-54 de deputati evrei, fata de 46 pentru blocul Netanyahu. Partidele arabe (Ra'am si Lista Comuna, ~18-19 mandate) si-au facut din inlocuirea lui Netanyahu prioritatea principala si sunt asteptate fie sa voteze pentru, fie sa se abtina. Deputatul Chili Tropper (Yashar) a demisionat din Knesset (inlocuit de Nir Hagbi, favorabil guvernului); deputatul Eliasaf Peretz a anuntat ca voteaza impotriva, cu rezerve fata de o coalitie minoritara sprijinita din exterior de partide arabe; Shas ramane in afara coalitiei si indeamna blocul Schimbarii sa nu sustina guvernul. Pe majoritatea prezentilor, aceste defectiuni nu rastoarna marja.",
+          "title": "Cabinetul Eisenkot: Lapid la Externe, Liberman la Aparare, Avisar Ben Horin la Finante",
+          "date": "10-11 dec",
+          "body": "Noul cabinet de securitate, cu 8 membri, include pe Yair Lapid ministru de Externe, Avigdor Liberman ministru al Apararii si Liran Avisar Ben Horin ministru de Finante. La prima sedinta de guvern, Eisenkot a vorbit despre o perioada foarte incarcata si despre un guvern pentru toti cetatenii. Primul apel al ministrului Lapid dupa investire a fost cu secretarul de stat american Marco Rubio, care a reafirmat un angajament de neclintit fata de securitatea Israelului.",
           "sources": [
-            {
-              "name": "JTA",
-              "url": "https://www.jta.org/2026/12/09/israel/eisenkot-likely-to-be-sworn-in-as-prime-minister-thursday-following-deal-with-utj"
-            },
-            {
-              "name": "NBC News",
-              "url": "https://nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646"
-            },
-            {
-              "name": "i24NEWS",
-              "url": "https://www.i24news.tv/en/news/israel/politics/artc-explainer-how-can-a-47-seat-coalition-win-in-a-120-seat-knesset"
-            }
+            { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel" },
+            { "name": "The Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-11-2026/" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaza-liban",
+      "title": "Gaza - Liban: primele lovituri israeliene sub noul guvern",
+      "items": [
+        {
+          "title": "Primele lovituri IDF sub Eisenkot: Gaza (2 morti) si sudul Libanului",
+          "date": "11 dec",
+          "body": "In prima noapte sub noul guvern, aviatia israeliana a lovit in Gaza si in Liban. In Gaza, surse medicale palestiniene raporteaza 2 morti intr-o lovitura asupra unui cort de pe strada al-Nadim, in cartierul al-Zeitoun, la sud de orasul Gaza. In sudul Libanului, media libaneza raporteaza lovituri pe Wadi al-Hujeir, in zona Tallat al-Dabsha si pe inaltimea Ali al-Taher (periferia estica a localitatii Nabatieh al-Fawqa), fara bilant comunicat. Eisenkot a declarat ca razboiul din Gaza nu s-a incheiat, ca Hamas inca guverneaza si se reinarmeaza, si ca ramane angajat fata de planul de armistitiu al presedintelui Trump, aflat in impas.",
+          "sources": [
+            { "name": "Vetogate", "url": "https://www.vetogate.com/5788929" },
+            { "name": "Al Jazeera arabic", "url": "https://www.aljazeera.net/news/2026/12/11" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reactii",
+      "title": "Reactii oficiale la schimbarea de guvern",
+      "items": [
+        {
+          "title": "SUA, UE, Regatul Unit, state europene, Ucraina - felicitari; Iran, Hamas, Autoritatea Palestiniana - rezerve",
+          "date": "10-11 dec",
+          "body": "SUA: presedintele Trump l-a felicitat pe Eisenkot si a afirmat ca l-a invitat la Casa Alba (readout-ul israelian nu mentioneaza invitatia); ambasada SUA asteapta implementarea planului Trump pentru Gaza. UE: Kaja Kallas a felicitat un guvern care ofera o sansa de schimbare si a discutat cu Lapid. Regatul Unit: premierul Andy Burnham - speranta de reinviorare a solutiei cu doua state. Olanda (premier Jetten) si Danemarca (ministrul Lokke Rasmussen) au felicitat. Ucraina: Zelenski a laudat un militar si un tata. Iran: Mohsen Rezaei (CSSN) - infrangerea lui Netanyahu marcheaza sfarsitul viselor expansioniste. Hamas cere respectarea integrala a armistitiului; Autoritatea Palestiniana spera intr-un partener autentic. EAU nu a recunoscut public schimbarea, dar Lapid afirma ca a acceptat o invitatie de a vizita tara.",
+          "sources": [
+            { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel" },
+            { "name": "The Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-11-2026/" }
           ]
         }
       ]
     },
     {
       "id": "iran-hormuz",
-      "title": "Iran - SUA: impas mentinut; blocada navala; incidente in Hormuz",
+      "title": "Iran - SUA - Hormuz: impas mentinut; incident maritim nou",
       "items": [
         {
-          "title": "Liderul suprem nu autorizeaza negocieri; SUA mentin presiunea pe exporturi; incidente maritime neinchise",
-          "date": "8-9 dec",
-          "body": "Fara deplasare cinetica noua peste noapte. Liderul suprem iranian nu a autorizat negocieri nucleare (seful Organizatiei pentru Energie Atomica, Eslami); SUA mentin presiunea pe exporturile petroliere iraniene, iar secretarul Trezoreriei Bessent descrie 'faza urmatoare' ca fiind 'in afara vederii publice'. In Hormuz, un tanker LNG a fost lovit de un proiectil (7 dec), Qatar vorbind de 'escaladare grava'; IRGC revendica lovirea unor tancuri cu mine - afirmatie neconfirmata, de inchis cu sursa maritima (UKMTO). Fluxul ramane neintrerupt (Brent sub 92 USD).",
+          "title": "Hormuz: tanker lovit de mina, revendicare a Marinei iraniene (neconfirmat)",
+          "date": "11 dec",
+          "body": "Marina iraniana a anuntat, via agentia semi-statala Fars, ca un petrolier a lovit o mina navala la est de stramtoarea Hormuz si a luat foc, nemaiputand inainta; Marina sustine ca nava isi oprise sistemele de pozitionare pentru a-si ascunde ruta inainte de a intra intr-o zona restrictionata. Neconfirmat - de verificat: nava nu este numita, nu exista bilant, iar sursele independente nu confirmasera incidentul. Separat, comandantul CENTCOM, amiralul Brad Cooper, a discutat public blocada navala a porturilor iraniene (10 dec).",
           "sources": [
-            {
-              "name": "Iran International",
-              "url": "https://www.iranintl.com/en/202612077185"
-            },
-            {
-              "name": "Gulf News",
-              "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
-            }
+            { "name": "tafs.uz", "url": "https://tafs.uz/en/2026/12/11/iran-says-tanker-caught-fire-after-striking-a-naval-mine-east-of-the-strait-of-hormuz" }
+          ]
+        },
+        {
+          "title": "Camera Reprezentantilor a adoptat o rezolutie care cere incheierea razboiului cu Iranul",
+          "date": "11 dec",
+          "body": "Camera Reprezentantilor a adoptat, cu 213 voturi pentru si 208 impotriva, o rezolutie concurenta (sponsorizata de Thomas Massie si Ro Khanna) care cere incetarea razboiului cu Iranul. Casa Alba o considera neconstitutionala, iar forta ei juridica este disputata.",
+          "sources": [
+            { "name": "The Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-11-2026/" },
+            { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel" }
           ]
         }
       ]
     },
     {
       "id": "marea-rosie",
-      "title": "Marea Rosie - escaladare saudi-houthi (turnul Kingdom din Riyadh; lovituri in Yemen)",
+      "title": "Marea Rosie - escaladare saudi-houthi",
       "items": [
         {
-          "title": "Bilant firmat la turnul Kingdom din Riyadh (cel putin 13 raniti); lovituri saudite in Yemen",
-          "date": "8-9 dec",
-          "body": "Un proiectil houthi a lovit turnul Kingdom (Burj al-Mamlaka) din Riyadh (8 dec, dupa avertisment de evacuare) - cel putin 13 raniti, confirmat de Apararea Civila saudita; coalitia saudita a interceptat cel putin doua rachete balistice si a lovit tinte in Yemen (bilant revendicat de partea houthi, Riyadh fara confirmare). Secretarul general ONU Guterres a calificat atacurile houthi asupra Arabiei Saudite drept 'inacceptabile'. Fara impact pe fluxul energetic. Element anterior: drona houthi a lovit turnul Al Faisaliah (6 dec, fara victime) + centrala de pe insula Farasan.",
+          "title": "Printul mostenitor saudit renunta la summitul G20 din Florida; lovituri saudite in Yemen",
+          "date": "10 dec",
+          "body": "Mohammed bin Salman nu va participa la summitul G20 din Florida, pe fondul intensificarii atacurilor houthi asupra regatului. Coalitia condusa de Arabia Saudita a lansat lovituri largi in Yemen la o zi dupa lovirea turnului Kingdom din Riyadh (8 dec). Fara impact pe fluxul energetic deocamdata.",
           "sources": [
-            {
-              "name": "Al-Monitor",
-              "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
-            },
-            {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/houthis-threaten-to-hit-riyadh-towers-after-saudis-urge-evacuation-of-sanaa-fuel-depot/amp/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gaza",
-      "title": "Gaza - Cisiordania",
-      "items": [
-        {
-          "title": "Lovitura IDF cu drona in Jabalia; o fetita de 8 ani si un barbat ucisi",
-          "date": "9 dec",
-          "body": "Presa si medicii palestinieni au raportat o lovitura IDF cu drona pe tabara de corturi Halawa (Jabalia, nordul Fasiei), soldata cu moartea unei fetite de 8 ani (Sanaa al-Najjar) si a unui barbat de 35 de ani (Mohammed Nabhan); IDF a calificat incidentul drept 'neclar in acest stadiu'. Armistitiul (Linia Galbena) este in vigoare de peste un an, cu lovituri tintite recurente. In Cisiordania, continua violenta colonistilor la recolta de masline. Fara element cinetic nou izolabil peste noapte.",
-          "sources": [
-            {
-              "name": "The Times of Israel (liveblog 9 dec)",
-              "url": "https://www.timesofisrael.com/liveblog-december-09-2026"
-            }
+            { "name": "AP via ClickOnDetroit", "url": "https://www.clickondetroit.com/news/world/2026/12/10/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-on-kingdom-escalate/" },
+            { "name": "Africanews", "url": "https://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/" }
           ]
         }
       ]
     },
     {
       "id": "liban",
-      "title": "Israel - Liban (context)",
+      "title": "Israel - Liban - Hezbollah",
       "items": [
         {
-          "title": "Fara lovitura noua izolabila datata 9-10 dec; axa ramane in escaladare dinspre IDF spre 31 dec",
-          "date": "context",
-          "body": "Nu exista o lovitura cinetica noua izolabila, datata 9-10 decembrie, in sudul Libanului (relatarile servite la cautari pentru aceasta perioada apartin unor evenimente mai vechi). Axa ramane in escaladare dinspre loviturile israeliene sustinute, spre termenul informal de dezarmare a Hezbollah si expirarea mandatului UNIFIL la 31 decembrie.",
+          "title": "Premierul libanez Nawaf Salam atribuie Hezbollahului responsabilitatea razboiului",
+          "date": "11 dec",
+          "body": "Premierul libanez Nawaf Salam a declarat ca Hezbollah poarta responsabilitatea razboiului si a respins ideea de a ceda sub presiune. Contextul: loviturile israeliene continua in sudul Libanului spre termenul de dezarmare din 31 decembrie; axa ramane in escaladare dinspre partea israeliana.",
           "sources": [
-            {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/idf-says-it-hit-hezbollah-targets-including-training-site-for-elite-radwan-force/"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
-            }
+            { "name": "Youm7", "url": "https://www.youm7.com/story/2026/12/11/7651093" }
           ]
         }
       ]
@@ -374,45 +354,40 @@ const DATA = {
       "title": "Economic - energie si piete",
       "items": [
         {
-          "title": "Brent in jurul a 89-92 USD (trend de scadere); sekelul aproape de maximul anului; TASE la nivel inalt",
-          "date": "8-9 dec",
-          "body": "Pretul petrolului Brent se situeaza in jurul a 89-92 USD, intr-un trend de scadere pe supraoferta (productie record SUA, cresterea stocurilor), chiar si cu primele de risc din atacurile maritime; WTI circa 82 USD. Cursul USD/ILS se situeaza in jurul a 3,28-3,29, aproape de maximul anului (reper Banca Israelului); EUR/ILS circa 3,56. Bursa de la Tel Aviv a tarifat formarea guvernului (TA-35 in jurul a 4.136 puncte, de reconfirmat la inchidere). Rata de dobanda a Bancii Israelului: 3,25% (urmatoarea decizie 4 ian).",
+          "title": "Brent a scazut cu circa 5% sub 88 USD; sekelul aproape de maximul anului; TASE aproape neschimbat",
+          "date": "10-11 dec",
+          "body": "Pretul petrolului Brent a scazut cu circa 5% la aproximativ 85,7-88 USD (11 dec), sub 88 USD pentru prima data de la 25 noiembrie, pe supraoferta, acumularea stocurilor in SUA si un dolar mai puternic; WTI in jurul a 82 USD. Scadere confirmata multi-sursa. La inchiderea din 10 dec, pe fondul investiturii, Bursa de la Tel Aviv a terminat aproape neschimbat (TA-35 minus 0,13%, circa 4.130 puncte; asigurarile in urcare, tehnologia in scadere). Cursul USD/ILS in jurul a 3,28-3,30, cu dolarul in usoara intarire, aproape de maximul anului (fixing Banca Israelului de reconfirmat); EUR/ILS reper BoI circa 3,56. Rata de dobanda a Bancii Israelului: 3,25% (urmatoarea decizie 4 ian).",
           "sources": [
-            {
-              "name": "funder.co.il",
-              "url": "https://www.funder.co.il/article/216679"
-            },
-            {
-              "name": "Nation Thailand",
-              "url": "https://www.nationthailand.com/news/world/40074290"
-            }
+            { "name": "TradingEconomics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil" },
+            { "name": "tafs.uz", "url": "https://tafs.uz/en/2026/12/11/brent-falls-below-88-per-barrel-for-the-first-time-since-november-25" },
+            { "name": "Investing.com", "url": "https://il.investing.com/news/stock-market-news/article-1055444" },
+            { "name": "Globes", "url": "https://www.globes.co.il/news/article.aspx?did=1001566930" }
           ]
         }
       ]
     }
   ],
-  "vector": "Dosarul politic israelian atinge azi deznodamantul: votul de investitura al guvernului Eisenkot este programat in aceasta dupa-amiaza, cu inclinare spre investire (UTJ a semnat, sprijin arab extern), dar cu incertitudine reziduala (Peretz voteaza impotriva, Shas se opune). Pe Marea Rosie - escaladare sustinuta saudi-houthi (turnul Kingdom din Riyadh). Iran - impas mentinut plus inasprire americana, fara actiune cinetica. Energie - dezescaladare pe pretul petrolului (Brent sub 92 USD).",
+  "vector": "Dosarul de coalitie s-a inchis: Eisenkot a fost investit premier (58-50), Netanyahu a trecut in opozitie, iar cabinetul (Externe - Lapid, Aparare - Liberman, Finante - Avisar Ben Horin) este operational. Se deschide o faza de recalibrare a politicii externe israeliene. Pe Iran - impas mentinut, fara cinetic nou confirmat, cu presiune interna in SUA pentru incheierea razboiului. Marea Rosie - escaladare saudi-houthi sustinuta (MBS evita G20). Energie - dezescaladare accentuata pe pret (Brent sub 88 USD). Liban si Gaza - escaladare controlata continua, cu primele lovituri israeliene sub noul guvern.",
   "delta": [
-    "Ziua votului de investitura a sosit: AZI, joi 10 decembrie, in cursul dupa-amiezii; ora exacta inca de reconfirmat (notificarea Knessetului ~14:00 vs relatari de seara ~17:30).",
-    "Partidele arabe (Ra'am, Lista Comuna) sunt asteptate sa voteze pentru sau sa se abtina, ceea ce consolideaza marja pentru investire.",
-    "Fara deplasare cinetica majora peste noapte pe axele Iran-Hormuz, Marea Rosie, Liban si Gaza (starea se mentine fata de 9 decembrie seara)."
+    "Dosarul de coalitie s-a inchis: Eisenkot a fost investit (58-50), al 15-lea premier; Netanyahu a trecut in opozitie.",
+    "Cabinet format si operational: Lapid la Externe, Liberman la Aparare, Avisar Ben Horin la Finante.",
+    "Val international de reactii la schimbarea de guvern (SUA, UE, Regatul Unit, Olanda, Danemarca, Ucraina, Iran, Hamas, Autoritatea Palestiniana).",
+    "Brent a rupt in jos pragul de 88 USD (circa minus 5% la aproximativ 85,7), de la 89-92 USD pe 10 dec - miscare reala, multi-sursa.",
+    "Hormuz: incident maritim nou (mina, revendicare iraniana, neconfirmat), care mentine coridorul sub tensiune.",
+    "Marea Rosie: printul mostenitor saudit renunta la summitul G20 + lovituri saudite in Yemen."
   ],
   "calendar": [
     {
-      "date": "JOI 10 dec (AZI)",
-      "event": "Vot de investitura in Knesset pentru guvernul Eisenkot - dupa-amiaza (ora de reconfirmat: ~14:00 notificare Knesset / ~17:30 relatari de seara); juramant premier imediat dupa vot, prin majoritatea deputatilor prezenti."
-    },
-    {
       "date": "31 dec",
-      "event": "Expirarea mandatului UNIFIL (Rez. 2790/2025) + termenul informal de dezarmare a Hezbollah; drawdown din 2027. IndiGo suspenda zborurile spre Riyadh/Dammam pana la aceasta data."
+      "event": "Expirarea mandatului UNIFIL (Rez. 2790/2025) + termenul informal de dezarmare a Hezbollah; drawdown din 2027. IndiGo suspenda zborurile spre Riyadh si Dammam pana la aceasta data."
     },
     {
       "date": "4 ian",
       "event": "Urmatoarea decizie de rata a Bancii Israelului (rata actuala 3,25%)."
     }
   ],
-  "demnitari": "Nicio schimbare confirmata inca. Iminent: votul de investitura de azi, joi 10 decembrie, ar schimba premierul israelian (de la Netanyahu la Gadi Eisenkot, al 15-lea premier), cu juramant imediat dupa vot.",
-  "sourceCount": 13
+  "demnitari": "SCHIMBARE CONFIRMATA - Israel (10 dec): Gadi Eisenkot a devenit al 15-lea prim-ministru al Israelului, inlocuindu-l pe Benjamin Netanyahu. Cabinet-cheie: Yair Lapid (Externe), Avigdor Liberman (Aparare), Liran Avisar Ben Horin (Finante). In rest, nicio alta schimbare confirmata in statele monitorizate in ultimele 24h.",
+  "sourceCount": 20
 };
 /* BRIEFING_DATA_END */
 render(DATA);

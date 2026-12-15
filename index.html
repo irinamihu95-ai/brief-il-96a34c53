@@ -219,144 +219,97 @@ function render(d){
 
 /* BRIEFING_DATA_START — rulările automate înlocuiesc blocul dintre marcaje */
 const DATA = {
-  "generatedAt": "2026-12-14T07:32:00+02:00",
-  "runType": "Raport de dimineata (luni, ~07:32 IL). Niciun trigger nou de Nivel 2 in ultimele 12 ore. Dominanta zilei: Consiliul Afaceri Externe al UE (14 decembrie), cu Orientul Mijlociu pe agenda si accent pe reangajarea cu noul guvern israelian, alaturi de summitul G20 gazduit de SUA (14-15 decembrie). Presedintele Trump a declarat ca decizia unor noi lovituri pe Iran apartine Israelului si si-a exprimat speranta aderarii Arabiei Saudite la Acordurile Abraham. Garda Revolutionara iraniana a revendicat lovirea a cinci petroliere de mine in stramtoarea Hormuz (neconfirmat, SUA infirma). Rebelii houthi au revendicat cinci atacuri in Arabia Saudita, inclusiv asupra unei statii de pompare de pe conducta petroliera est-vest si a portului Jeddah, fara impact fizic confirmat. Cabinetul Eisenkot se completeaza.",
-  "nextRun": "2026-12-15T07:32:00+02:00",
+  "generatedAt": "2026-12-15T07:32:00+02:00",
+  "runType": "Raport de dimineata (marti, ~07:32 IL). Niciun trigger nou de Nivel 2 in ultimele 12 ore. Dominanta zilei: lovitura aeriana israeliana in adancimea Libanului (zona Bekaa, circa 70 km de granita) asupra unor situri subterane de arme Hezbollah, peste noapte - prima in acea zona de la investirea premierului Eisenkot, fara victime raportate. Pe plan multilateral, Consiliul Afaceri Externe al UE (14 dec) a cerut reangajarea cu noul guvern israelian, dar conditionat (acces umanitar in Gaza, incetarea coloniilor si a violentei colonistilor, eliberarea veniturilor fiscale palestiniene, angajarea Israelului cu Libanul si Siria); Inaltul Reprezentant Kaja Kallas se deplaseaza in Israel. Un nou petrolier a fost lovit de un proiectil langa Limah (Oman), la iesirea din stramtoarea Hormuz. Brent ~84,4 USD.",
+  "nextRun": "2026-12-16T07:32:00+02:00",
   "streaks": [
-    {
-      "label": "zile fara lovitura iraniana directa pe teritoriul israelian",
-      "value": 95,
-      "asOf": "14 dec (de la armistitiul din 8 apr 2026)"
-    },
-    {
-      "label": "zile fara o a doua lansare Hezbollah cu pagube in Israel",
-      "value": 79,
-      "asOf": "14 dec - axa ramane in escaladare dinspre loviturile israeliene in sudul Libanului"
-    },
-    {
-      "label": "zi fara intrerupere formala a fluxului prin stramtoarea Hormuz",
-      "value": 0,
-      "asOf": "14 dec - flux neintrerupt formal, dar trafic cu ~80% sub nivelul pre-conflict pe blocada navala SUA"
-    }
+    { "label": "zile fara lovitura iraniana directa pe teritoriul israelian", "value": 96, "asOf": "15 dec (de la armistitiul din 8 apr 2026)" },
+    { "label": "zile fara o a doua lansare Hezbollah cu pagube in Israel", "value": 80, "asOf": "15 dec - axa ramane in escaladare dinspre loviturile israeliene, acum si in adancimea Libanului" },
+    { "label": "zi fara intrerupere formala a fluxului prin stramtoarea Hormuz", "value": 0, "asOf": "15 dec - flux neintrerupt formal, dar trafic cu ~80% sub nivelul pre-conflict pe blocada navala SUA" }
   ],
   "nivel2": [],
   "sections": [
     {
-      "id": "multilateral",
-      "title": "Multilateral - UE / normalizare: FAC pe 14 decembrie, reangajare cu guvernul Eisenkot",
+      "id": "liban",
+      "title": "Israel - Liban: lovitura israeliana in adancimea Libanului (Bekaa)",
       "items": [
         {
-          "title": "Consiliul Afaceri Externe al UE discuta azi reangajarea cu noul guvern israelian; summit G20 gazduit de SUA (14-15 dec)",
-          "date": "14 dec",
-          "body": "Ministrii de externe ai UE se reunesc astazi in Consiliul Afaceri Externe, prezidat de Inaltul Reprezentant Kaja Kallas, cu Orientul Mijlociu pe agenda si accentul pe reangajarea cu noul guvern israelian, alaturi de Gaza si chestiunea palestiniana, Ucraina si amenintarile hibride. Pe 11 decembrie, dupa o convorbire cu ministrul israelian de externe Yair Lapid, Kallas a declarat ca noul guvern are 'datoria si ocazia' de a reconfigura dinamica regionala. In paralel, SUA gazduiesc summitul G20 (14-15 decembrie). Concluziile reuniunii privind Israelul urmeaza sa fie comunicate in cursul zilei.",
+          "title": "Aviatia israeliana a lovit situri subterane Hezbollah la circa 70 km de granita (zona Bekaa), peste noapte",
+          "date": "15 dec",
+          "body": "Aviatia israeliana a lovit peste noapte situri subterane ale Hezbollahului in adancimea Libanului, la circa 70 de kilometri de granita, in zona Vaii Bekaa - depozite de armament, dintre care unul folosit anterior la productia de rachete; armata israeliana afirma ca unul dintre situri se afla intr-o zona civila. Nu au fost raportate victime. Este prima lovitura in acea zona de la investirea premierului Gadi Eisenkot. Nu s-a inregistrat nicio riposta a Hezbollahului; axa ramane in escaladare dinspre loviturile israeliene, cu termenul de iesire a UNIFIL (31 decembrie) in apropiere.",
           "sources": [
-            {
-              "name": "Consiliul UE",
-              "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/"
-            },
-            {
-              "name": "EEAS",
-              "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-6_en"
-            }
+            { "name": "Haaretz", "url": "https://www.haaretz.co.il/news/dailynews/2026-12-15/ty-article-live/000001a2-7694-d28b-abf3-76d46fd10000" },
+            { "name": "Maariv", "url": "https://www.maariv.co.il/breaking-news/article-1398760" }
           ]
         },
         {
-          "title": "Trump: decizia unor noi lovituri pe Iran 'apartine Israelului'; speranta aderarii saudite la Acordurile Abraham",
+          "title": "Franta cauta un vot CSONU pana joi 17 decembrie pe un proiect revizuit care ar pastra un rol redus al UNIFIL",
           "date": "14 dec",
-          "body": "La o reuniune in Florida cu ministrul saudit al apararii, printul Khalid bin Salman, presedintele Trump a declarat ca o eventuala reluare a loviturilor asupra Iranului 'depinde de ei [israelieni]', Iranul fiind 'intr-o conditie foarte slabita'; el a mentionat o intrevedere planificata cu premierul Gadi Eisenkot 'la sfarsitul lunii'. Separat, Trump a spus ca 'crede' ca Arabia Saudita va adera la Acordurile Abraham 'curand' si conditioneaza etapa finala a acordului nuclear civil saudit de aderare; o sursa saudita a precizat ca normalizarea 'nu face parte din acordul semnat'.",
+          "body": "Potrivit diplomatilor, Franta urmareste un vot in Consiliul de Securitate al ONU pana joi 17 decembrie pe un proiect revizuit de rezolutie privind UNIFIL, care ar pastra un rol redus al fortei de mentinere a pacii din Libanul de sud, amanand o decizie privind sprijinul viitor. Proiectul confirma incheierea misiunii in forma actuala la finalul anului.",
           "sources": [
-            {
-              "name": "The Jerusalem Post",
-              "url": "https://www.jpost.com/international/article-918082"
-            },
-            {
-              "name": "Haaretz",
-              "url": "https://www.haaretz.com/us-news/2026-12-14/ty-article/.premium/trump-says-saudi-arabia-might-join-the-abraham-accords-pretty-soon/000001a2-720f-d313-adbb-7baf4a310000"
-            }
+            { "name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/france-seeks-un-vote-week-reduced-lebanon-peacekeeper-role-diplomats-say" },
+            { "name": "The Washington Post", "url": "https://www.washingtonpost.com/world/2026/12/10/un-lebanon-peacekeeping-force-hezbollah-disarm-us/82cc287e-f4d6-11f1-86fa-1c77a3d526b5_story.html" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multilateral",
+      "title": "Multilateral - UE: reangajare conditionata cu guvernul Eisenkot; Kallas in Israel",
+      "items": [
+        {
+          "title": "Consiliul Afaceri Externe al UE cere reangajarea cu noul guvern israelian, dar sub conditii; Kallas se deplaseaza in Israel",
+          "date": "14 dec",
+          "body": "La Consiliul Afaceri Externe (14 decembrie), ministrii de externe ai UE au semnalat o ocazie de resetare a relatiilor cu noul guvern israelian, dar au conditionat reangajarea de imbunatatirea situatiei palestinienilor. Inaltul Reprezentant Kaja Kallas a enumerat prioritatile: accesul umanitar urgent in Gaza, progresul planului de pace pentru Gaza, incetarea coloniilor ilegale si a violentei colonistilor, eliberarea veniturilor fiscale palestiniene si angajarea Israelului cu Libanul si Siria. Premierul Eisenkot a cerut UE sa renunte la propunerile de sanctiuni; ministrul irlandez Helen McEntee a afirmat ca masurile privind coloniile raman pe masa. Nu a fost o decizie formala de Consiliu. Kallas s-a deplasat in Israel, dupa reuniune, pentru intrevederi cu ministrul de externe Yair Lapid si cu oficiali palestinieni.",
+          "sources": [
+            { "name": "Agence Europe", "url": "https://agenceurope.eu/en/bulletin/article/14003/1/european-ministers-call-for-renewed-relations-but-set-conditions" },
+            { "name": "European Jewish Press", "url": "https://ejpress.org/kaja-kallas-travels-to-israel-for-meeting-with-new-israeli-fm/" },
+            { "name": "U.S. News", "url": "https://www.usnews.com/news/world/articles/2026-12-14/eus-kallas-to-visit-israel-suggests-priorities-for-engagement" }
           ]
         }
       ]
     },
     {
       "id": "iran-hormuz",
-      "title": "Iran - SUA - Hormuz: revendicare de cinci tancuri lovite de mine",
+      "title": "Iran - SUA - Hormuz: nou petrolier lovit langa Oman",
       "items": [
         {
-          "title": "Garda Revolutionara iraniana revendica lovirea a cinci petroliere de mine in Hormuz; SUA infirma, fara confirmare independenta",
-          "date": "13 dec (neconfirmat)",
-          "body": "Garda Revolutionara iraniana (IRGC) a sustinut ca cinci petroliere au fost lovite de mine in stramtoarea Hormuz (initial trei, apoi inca doua), pe 'rute neautorizate'. SUA afirma ca rutele sunt libere, iar nicio autoritate maritima nu a coroborat relatarea; atribuirea ramane neconfirmata. Organizatia Maritima Internationala contabilizeaza cel putin 66 de nave lovite din octombrie. Blocada navala americana se mentine (circa 170 de nave redirectionate, trafic cu aproximativ 80% sub nivelul de dinaintea conflictului). Fluxul nu este intrerupt formal.",
+          "title": "Petrolier lovit de un proiectil langa Limah (Oman) la iesirea din Hormuz; Trump lasa decizia unor lovituri pe Iran Israelului",
+          "date": "14 dec",
+          "body": "Un petrolier a fost lovit de un proiectil neidentificat la circa 11 mile marine nord-est de Limah (Oman), la iesirea din stramtoarea Hormuz, si a luat foc; nu au fost raportate victime, potrivit organizatiei britanice de coordonare maritima (UKMTO). Incidentul este distinct de cel de langa Khasab (12 dec) si se inscrie in continuarea campaniei maritime. In paralel, la summitul G20 de la Miami, presedintele Trump a declarat ca decizia unor noi lovituri asupra Iranului 'apartine Israelului', ca Iranul este 'intr-o conditie foarte slabita' si ca spera ca Arabia Saudita sa adere la Acordurile Abraham 'curand'; o intrevedere cu premierul Eisenkot este asteptata 'la sfarsitul lunii'. Blocada navala americana se mentine.",
           "sources": [
-            {
-              "name": "Al Arabiya",
-              "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
-            },
-            {
-              "name": "Energy News Beat",
-              "url": "https://energynewsbeat.co/crude-oil/iran-says-mines-hit-five-tankers-in-hormuz-and-israels-new-prime-minister-faces-his-first-test/"
-            }
+            { "name": "Gulf News", "url": "https://gulfnews.com/world/mena/unknown-projectile-strikes-tanker-near-oman-as-hormuz-tensions-persist-1.500782692" },
+            { "name": "The Jerusalem Post", "url": "https://www.jpost.com/international/article-918082" }
           ]
         }
       ]
     },
     {
       "id": "marea-rosie",
-      "title": "Marea Rosie - Yemen: houthii revendica atacuri pe infrastructura saudita",
+      "title": "Marea Rosie - Yemen: drona houthi doborata la Riyadh, noua amenintare pe Jeddah",
       "items": [
         {
-          "title": "Houthii revendica cinci atacuri in Arabia Saudita - statie de pompare pe conducta est-vest, portul Jeddah, Riyadh; impact fizic neconfirmat",
-          "date": "13 dec",
-          "body": "Printr-un comunicat militar pe Telegram (neverificat independent), rebelii houthi au revendicat cinci atacuri in Arabia Saudita: o statie de pompare de pe conducta petroliera est-vest, portul Jeddah, o uzina de gaz care ar alimenta Riyadhul, Districtul Financiar King Abdullah din Riyadh si sediul pazei de coasta de pe insula Ramin. Nu exista confirmarea vreunui impact fizic asupra conductei sau a fluxului de titei. Coalitia condusa de Arabia Saudita a anuntat doborarea unei drone langa Riyadh (13 dec). Anterior, pe 12 decembrie, surse houthi au revendicat cel putin 55 de morti intr-o lovitura saudita asupra unui centru de detentie din Saada (nordul Yemenului), bilant neconfirmat.",
+          "title": "Coalitia saudita a doborat o drona houthi care viza o cladire civila la Riyadh; houthii ameninta portul Jeddah",
+          "date": "14 dec",
+          "body": "Coalitia condusa de Arabia Saudita a anuntat doborarea unei drone houthi care viza o cladire civila la Riyadh (14 decembrie), in timp ce rebelii houthi au formulat o noua amenintare asupra portului Jeddah. Houthii si guvernul yemenit recunoscut international s-au acuzat reciproc de tintirea unor spitale, pe fondul loviturii saudite asupra unui centru de detentie din Saada (nordul Yemenului) de la inceputul saptamanii. Nu a fost confirmat niciun impact fizic asupra infrastructurii energetice saudite sau asupra fluxului de titei.",
           "sources": [
-            {
-              "name": "The Defense Post",
-              "url": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
-            }
+            { "name": "Shafaq News", "url": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%A8%D8%B7-%D9%87%D8%AC%D9%88%D9%85%D8%A7-%D8%AD%D9%88%D8%AB%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D9%8A%D9%86%D8%A7-%D8%AC%D8%AF%D8%A9" },
+            { "name": "Xinhua (arabic)", "url": "http://arabic.news.cn/20261214/63a58cf9b3a94f3b9f17f86c34e7748c/c.html" }
           ]
         }
       ]
     },
     {
       "id": "gaza",
-      "title": "Gaza - Cisiordania: lovituri duminica, bilant in interval",
+      "title": "Gaza: lovituri israeliene, bilant in interval",
       "items": [
         {
-          "title": "Serie de lovituri israeliene asupra Fasiei Gaza duminica, bilant divergent intre 5 si 10 morti; cel putin 61 de arestari in Cisiordania",
-          "date": "13 dec",
-          "body": "Lovituri israeliene asupra Fasiei Gaza duminica au produs un bilant raportat divergent - de la cinci morti, potrivit Asharq, la sapte (inclusiv o fetita), potrivit The New Arab, pana la circa zece potrivit altor relatari palestiniene; cifrele provin de la surse medicale si de urgenta palestiniene si nu sunt confirmate oficial. In Cisiordania, cel putin 61 de palestinieni au fost arestati. Pentru context, CNN a raportat cel putin 21 de morti in Gaza in primele 48 de ore ale noului guvern (10-12 decembrie). Ministrul de externe Lapid a declarat ca niciun stat palestinian nu va fi infiintat in anii urmatori.",
+          "title": "Lovituri israeliene in Gaza, bilant divergent intre 2 si 7 morti, inclusiv o fetita",
+          "date": "14 dec",
+          "body": "Lovituri israeliene asupra Fasiei Gaza au produs un bilant raportat divergent - de la cel putin doi morti pana la sapte, inclusiv o fetita de sapte ani, potrivit Apararii Civile din Gaza si relatarilor palestiniene; agentia WAFA a raportat un mort si cinci raniti in sudul Fasiei. Cifrele provin de la surse de urgenta palestiniene si nu sunt confirmate oficial. Loviturile continua sub armistitiu. Ministrul de externe Lapid a declarat ca niciun stat palestinian nu va fi infiintat in anii urmatori.",
           "sources": [
-            {
-              "name": "Asharq",
-              "url": "https://asharq.com/politics/206148/"
-            },
-            {
-              "name": "The New Arab",
-              "url": "https://www.alaraby.co.uk/politics/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liban",
-      "title": "Israel - Liban: lovituri si demolari israeliene in sud",
-      "items": [
-        {
-          "title": "IDF continua loviturile si demolarile in sudul Libanului - Wadi Zabqin, Zawtar al-Sharqiyah, Majdal Zoun",
-          "date": "13 dec",
-          "body": "Armata israeliana a continuat operatiunile in sudul Libanului: foc, tir de artilerie si materiale explozive aruncate dintr-o drona asupra zonei Wadi Zabqin; demolari de locuinte in Zawtar al-Sharqiyah; bombardament asupra localitatii Majdal Zoun (presa regionala, 13 dec). Nu a fost raportata nicio riposta a Hezbollahului; axa ramane in escaladare dinspre loviturile israeliene, in apropierea termenului de iesire a UNIFIL (31 decembrie) si a votului CSONU asteptat pe 17 decembrie.",
-          "sources": [
-            {
-              "name": "Maspero",
-              "url": "https://www.maspero.eg/arab-and-world/2026/12/13/1013683/"
-            },
-            {
-              "name": "Khlaasa",
-              "url": "https://www.khlaasa.net/1552430"
-            }
+            { "name": "Al Arabiya", "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/gaza-civil-defense-says-israeli-strikes-kill-seven-including-young-girl" },
+            { "name": "WAFA", "url": "https://english.wafa.ps/Pages/Details/177832" }
           ]
         }
       ]
@@ -366,55 +319,33 @@ const DATA = {
       "title": "Israel - politica interna: cabinetul Eisenkot se completeaza",
       "items": [
         {
-          "title": "Ron Prosor numit ambasador la Washington; prima sedinta a cabinetului de securitate, dominata de Iran; proteste pro-Netanyahu continua",
-          "date": "12-13 dec",
-          "body": "Guvernul minoritar condus de Gadi Eisenkot isi completeaza echipa: diplomatul Ron Prosor a fost numit ambasador al Israelului la Washington (12 dec). Prima sedinta a cabinetului de securitate, de circa patru ore (13 dec), a fost dominata de dosarul iranian. Serviciul de securitate interna (Shin Bet) a anuntat destructurarea unei retele de contrabanda cu arme care implica soldati israelieni si cetateni sirieni. Protestele pro-Netanyahu la Tel Aviv au continuat, Likud acuzand politia de violenta; guvernul nu a trecut inca printr-un vot-test parlamentar.",
+          "title": "Lapid s-a intalnit cu consilierul juridic al Consiliului pentru Pace pe Gaza; guvernul minoritar inca fara vot-test",
+          "date": "14 dec",
+          "body": "Ministrul de externe Yair Lapid s-a intalnit la Ierusalim cu consilierul juridic al Consiliului pentru Pace pe Gaza, intrevedere descrisa drept 'calda si constructiva'. Guvernul minoritar condus de Gadi Eisenkot isi completeaza echipa (Ron Prosor a fost numit ambasador la Washington) si nu a trecut inca printr-un vot-test parlamentar. Un incendiu la o cladire de pe strada Ben Yehuda din Ierusalim a provocat ranirea a opt persoane.",
           "sources": [
-            {
-              "name": "The Jerusalem Post",
-              "url": "https://www.jpost.com/israel-election-2026/2026-12-12/live-updates-917907"
-            }
+            { "name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-14-2026/" }
           ]
         }
       ]
     }
   ],
-  "vector": "Multilateral: reuniunea FAC de astazi marcheaza o fereastra de reangajare UE-Israel. Iran-SUA: impas cinetic mentinut, revendicarile din Hormuz raman neconfirmate, iar Washingtonul lasa decizia unor noi lovituri la latitudinea Israelului. Marea Rosie: escaladare prin revendicari houthi de tintire a infrastructurii energetice saudite, fara impact confirmat. Israel-Liban: escaladare dinspre loviturile israeliene, in apropierea termenului de 31 decembrie. Gaza: lovituri punctuale, cu bilant in interval.",
+  "vector": "Israel-Liban: escaladare calitativa - lovitura israeliana a trecut de la sudul de frontiera la adancimea Libanului (zona Bekaa, ~70 km), fara riposta Hezbollah. Multilateral: fereastra de reangajare UE-Israel deschisa la nivel ministerial, dar conditionata; Kallas se deplaseaza in Israel. Iran-SUA: impas cinetic mentinut, incidente maritime recurente langa Hormuz, Washingtonul lasa decizia unor lovituri Israelului. Marea Rosie: escaladare prin tintirea houthi a unor obiective in Arabia Saudita, fara impact energetic confirmat. Gaza: lovituri punctuale, bilant in interval.",
   "delta": [
-    "FAC trece de la agenda la ziua reuniunii (14 dec): reangajarea UE cu guvernul Eisenkot se discuta astazi.",
-    "Trump (14 dec): decizia unor noi lovituri pe Iran 'apartine Israelului'; speranta aderarii saudite la Acordurile Abraham, cu acordul nuclear civil saudit conditionat de aderare.",
-    "Hormuz: revendicarea iraniana urca la cinci petroliere lovite de mine (de la un supertanc pe 11-12 dec); atribuirea ramane neconfirmata, SUA o infirma.",
-    "Marea Rosie: houthii revendica explicit tintirea unei statii de pompare de pe conducta est-vest si a portului Jeddah; niciun impact fizic confirmat.",
-    "Cabinetul Eisenkot se completeaza: Ron Prosor numit ambasador la Washington."
+    "Israel-Liban: salt calitativ - aviatia israeliana a lovit situri subterane Hezbollah in adancimea Libanului (zona Bekaa, ~70 km de granita), peste noapte, prima in acea zona sub premierul Eisenkot; fara riposta.",
+    "Multilateral: Consiliul Afaceri Externe (14 dec) a cerut reangajarea cu guvernul Eisenkot, dar conditionat (Gaza, colonii, venituri fiscale palestiniene, Liban/Siria); nu o decizie formala de Consiliu. Kallas s-a deplasat in Israel.",
+    "Hormuz: nou petrolier lovit de un proiectil langa Limah (Oman), la iesirea din stramtoare (14 dec), distinct de incidentul de langa Khasab (12 dec).",
+    "UNIFIL: proiectul francez revizuit ar pastra un rol redus al fortei; Franta cauta un vot CSONU pana joi 17 decembrie.",
+    "Curs valutar: cursul de referinta al Bancii Israelului pentru dolar a urcat la 3,3140 lei israelieni (14 dec), un sekel usor mai slab."
   ],
   "calendar": [
-    {
-      "date": "14 dec",
-      "event": "Consiliul Afaceri Externe al UE (reangajare cu guvernul Eisenkot, Gaza/Palestina) + summit G20 gazduit de SUA (14-15 dec)"
-    },
-    {
-      "date": "15 dec",
-      "event": "Consiliul Afaceri Generale (CAG) al UE - pregatirea Consiliului European"
-    },
-    {
-      "date": "16 dec",
-      "event": "Consiliul European (Bruxelles)"
-    },
-    {
-      "date": "17 dec",
-      "event": "Vot CSONU pe proiectul francez de rezolutie privind UNIFIL (lichidare) + al 11-lea tur de scrutin pentru Secretarul General ONU"
-    },
-    {
-      "date": "31 dec",
-      "event": "Expirarea mandatului UNIFIL si inceputul lichidarii fortei"
-    },
-    {
-      "date": "4 ian",
-      "event": "Decizia de politica monetara a Bancii Israelului"
-    }
+    { "date": "15 dec", "event": "Consiliul Afaceri Generale (CAG) al UE - pregatirea Consiliului European, prioritati legislative 2027, UE-Regatul Unit; incheierea summitului G20 gazduit de SUA" },
+    { "date": "16 dec", "event": "Consiliul European (Bruxelles)" },
+    { "date": "17 dec", "event": "Vot CSONU pe proiectul francez de rezolutie privind UNIFIL (rol redus) + al 11-lea tur de scrutin pentru Secretarul General ONU" },
+    { "date": "31 dec", "event": "Expirarea mandatului UNIFIL si inceputul lichidarii fortei" },
+    { "date": "4 ian", "event": "Decizia de politica monetara a Bancii Israelului" }
   ],
-  "demnitari": "Nicio schimbare de demnitar de stat confirmata in ultimele 24 de ore in statele monitorizate. Cabinetul Eisenkot continua completarea (Ron Prosor numit ambasador al Israelului la Washington, 12 dec).",
-  "sourceCount": 12
+  "demnitari": "Nicio schimbare de demnitar de stat confirmata in ultimele 24 de ore in statele monitorizate. Cabinetul Eisenkot continua completarea (Ron Prosor, ambasador al Israelului la Washington, 12 dec).",
+  "sourceCount": 14
 };
 /* BRIEFING_DATA_END */
 render(DATA);

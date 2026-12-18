@@ -219,84 +219,139 @@ function render(d){
 
 /* BRIEFING_DATA_START — rulările automate înlocuiesc blocul dintre marcaje */
 const DATA = {
-  "generatedAt": "2026-12-17T07:32:00+02:00",
-  "runType": "Raport de dimineata (joi, ~07:32 IL). Niciun trigger nou de Nivel 2 in ultimele 12 ore. Dominanta zilei: votul programat in Consiliul de Securitate al ONU pe proiectul francez de rezolutie privind UNIFIL, asteptat joi 17 decembrie la New York; proiectul confirma incheierea misiunii la 31 decembrie si lichidarea fortei in cursul anului, amanand pentru 31 martie 2027 decizia privind sprijinul viitor. Pe plan multilateral, vizita Inaltului Reprezentant Kaja Kallas la Ierusalim (15 decembrie) a incheiat un boicot de circa sase luni si a relansat relatiile UE-Israel, pe fondul unei dispute privind restrictiile la programul Horizon. Pe plan intern, guvernul Eisenkot a finalizat abrogarea celor trei legi centrale ale reformei judiciare contestate. Brent ~84 USD; cursul de referinta al Bancii Israelului: 3,3790 lei israelieni/dolar.",
-  "nextRun": "2026-12-18T07:32:00+02:00",
+  "generatedAt": "2026-12-18T07:32:00+02:00",
+  "runType": "Raport de dimineata (vineri, ~07:32 IL). Niciun trigger nou de Nivel 2 in ultimele 12 ore. Dominanta zilei: votul din Consiliul de Securitate al ONU pe proiectul francez de rezolutie privind UNIFIL a fost amanat de joi pentru vineri dimineata la New York (Franta a exclus ziua de joi), dupa ce proiectul revizuit pastreaza un rol redus pentru misiune, cu iesirea confirmata la 31 decembrie si decizia privind sprijinul viitor amanata pentru 31 martie 2027. In Marea Rosie, un proiectil houthi a lovit o centrala electrica in regiunea Jazan (Arabia Saudita), fara victime - prima confirmare a unui impact fizic pe infrastructura energetica saudita. Intalnirea premierului Eisenkot cu presedintele Trump a fost fixata pentru 22 decembrie, la Mar-a-Lago. Garda Revolutionara iraniana a anuntat o noua faza de control asupra navigatiei prin Hormuz, revendicari respinse de CENTCOM. Brent ~84 USD; cursul de referinta al Bancii Israelului 3,3790 lei/dolar (16 dec), cu sekelul intarit la ~3,36 in cursul zilei de 17 decembrie.",
+  "nextRun": "2026-12-19T07:32:00+02:00",
   "streaks": [
-    { "label": "zile fara lovitura iraniana directa pe teritoriul israelian", "value": 98, "asOf": "17 dec (de la armistitiul din 8 apr 2026)" },
-    { "label": "zile fara o a doua lansare Hezbollah cu pagube in Israel", "value": 82, "asOf": "17 dec - axa ramane in escaladare dinspre loviturile israeliene, acum si in adancimea Libanului" },
-    { "label": "zi fara intrerupere formala a fluxului prin stramtoarea Hormuz", "value": 0, "asOf": "17 dec - flux neintrerupt formal, dar trafic cu ~80% sub nivelul pre-conflict pe blocada navala SUA" }
+    {
+      "label": "zile fara lovitura iraniana directa pe teritoriul israelian",
+      "value": 99,
+      "asOf": "18 dec (de la armistitiul din 8 apr 2026)"
+    },
+    {
+      "label": "zile fara o a doua lansare Hezbollah cu pagube in Israel",
+      "value": 83,
+      "asOf": "18 dec - axa ramane in escaladare dinspre loviturile israeliene"
+    },
+    {
+      "label": "zi fara intrerupere formala a fluxului prin stramtoarea Hormuz",
+      "value": 0,
+      "asOf": "18 dec - flux neintrerupt formal, dar trafic ~80% sub nivelul pre-conflict pe blocada navala SUA"
+    }
   ],
   "nivel2": [],
   "sections": [
     {
       "id": "liban-unifil",
-      "title": "Israel - Liban - UNIFIL: vot CSONU programat astazi; mesaj israelian catre Hezbollah",
+      "title": "Israel - Liban - UNIFIL: votul CSONU, amanat pentru vineri",
       "items": [
         {
-          "title": "Vot in Consiliul de Securitate al ONU, asteptat astazi, pe proiectul francez privind retragerea UNIFIL",
-          "date": "17 dec",
-          "body": "Franta a trecut proiectul revizuit de rezolutie privind UNIFIL prin procedura de silence (expirata miercuri 16 decembrie, ora 15:00 GMT), iar votul in Consiliul de Securitate al ONU este asteptat astazi, joi 17 decembrie, la New York. Proiectul confirma incheierea mandatului UNIFIL la 31 decembrie 2026 si lichidarea fortei (circa 7.500 de militari) in cursul anului, cu sarcini interimare (deminare, geniu, sprijin maritim, monitorizarea incetarii focului) care nu constituie o prelungire; decizia privind sprijinul multilateral viitor este amanata pentru 31 martie 2027. Textul cere dezarmarea Hezbollahului si interzice fortele straine. Presa libaneza anticipeaza adoptarea, insa rezultatul formal nu era confirmat la ora acestui raport.",
+          "title": "Votul din Consiliul de Securitate al ONU pe proiectul francez privind UNIFIL a fost amanat de joi pentru vineri dimineata",
+          "date": "17-18 dec",
+          "body": "Contrar asteptarii initiale (vot joi, 17 decembrie), Ministerul francez de Externe a exclus ziua de joi, iar votul in Consiliul de Securitate al ONU este anticipat vineri dimineata (18 decembrie) la New York. Proiectul revizuit pastreaza un rol redus pentru UNIFIL - raportare doar asupra evolutiilor majore la sud de raul Litani, cu activitatile de deminare, componenta navala si cea anti-contrabanda conditionate de securitate si posibil suspendate; textul cere o incetare permanenta a focului, fara o cerere explicita de retragere israeliana, iar decizia privind sprijinul multilateral viitor este amanata pentru cel tarziu 31 martie 2027. Iesirea UNIFIL ramane fixata la 31 decembrie. La ora acestui raport, votul nu fusese inca tinut.",
           "sources": [
-            { "name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote" },
-            { "name": "Arab News", "url": "https://www.arabnews.pk/middle-east/un-proposal-confirms-exit-of-lebanon-peacekeepers-puts-off-decision-on-future-support-3009645" },
-            { "name": "Beirut24", "url": "https://www.beirut24.org/2026/12/17/" }
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/europe/2026/12/17/france-seeks-to-slow-unifil-withdrawal-and-buy-time-for-new-south-lebanon-security-force/"
+            },
+            {
+              "name": "Al-Monitor",
+              "url": "https://www.al-monitor.com/originals/2026/12/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote"
+            }
           ]
         },
         {
-          "title": "Israelul transmite Hezbollahului ca nu va permite reconstructia, dupa lovitura in adancimea Libanului",
-          "date": "15-16 dec",
-          "body": "Dupa lovitura aviatiei israeliene asupra unor situri subterane de arme ale Hezbollahului in adancimea Libanului (zona Vaii Bekaa, circa 70 km de granita; o tinta fortificata descrisa drept aflata la circa 1,4 km in interiorul muntelui), Israelul a transmis ca nu va permite refacerea capacitatilor gruparii. Nu s-a inregistrat nicio riposta. Hezbollahul respinge incheierea misiunii UNIFIL si orice forta internationala succesoare, pe care o califica drept acoperire pentru o tutela straina asupra Libanului.",
+          "title": "Fara lovitura israeliana noua izolabila in ultimele 24 de ore; mesajul catre Hezbollah dupa lovitura in adancimea Libanului",
+          "date": "15-18 dec",
+          "body": "Nu s-a inregistrat o lovitura israeliana noua izolabila in ultimele 24 de ore; ultima a fost cea din Valea Bekaa (14-15 decembrie). Israelul mentine mesajul ca nu va permite refacerea capacitatilor Hezbollahului, fara riposta din partea gruparii. Hezbollahul respinge incheierea misiunii UNIFIL si orice forta internationala succesoare.",
           "sources": [
-            { "name": "Ynet", "url": "https://www.ynet.co.il/news/article/bksofyybxg" },
-            { "name": "Maariv", "url": "https://www.maariv.co.il/news/military/article-1398956" },
-            { "name": "Arabi21", "url": "https://arabi21.com/story/1809200/" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "multilateral",
-      "title": "Multilateral - UE: vizita Kallas relanseaza relatiile cu Israelul",
-      "items": [
-        {
-          "title": "Kallas s-a intalnit cu Lapid la Ierusalim, incheind un boicot de circa sase luni; disputa pe restrictiile Horizon",
-          "date": "15-16 dec",
-          "body": "Inaltul Reprezentant al UE, Kaja Kallas, s-a intalnit la Ierusalim cu ministrul de externe Yair Lapid (15 decembrie), incheind un boicot de circa sase luni si relansand relatiile UE-Israel. Potrivit unor surse citate de presa israeliana, UE ar incepe sa ridice restrictiile la programul de cercetare si inovare Horizon, Kallas declarand ca va revizui masurile; fostul ministru de externe Gideon Saar a contestat insa relatarea, afirmand ca nu exista astfel de sanctiuni. Guvernul israelian a promis masuri impotriva violentei colonistilor, in timp ce Irlanda si Danemarca mentin o linie ferma pe expansiunea coloniilor. Nu exista consens pentru suspendarea Acordului de Asociere UE-Israel.",
-          "sources": [
-            { "name": "The Jerusalem Post", "url": "https://www.jpost.com/international/article-918302" },
-            { "name": "The Irish Times", "url": "https://www.irishtimes.com/world/middle-east/2026/12/15/israels-new-government-promises-crackdown-on-violent-settlers-in-bid-to-reset-eu-relations/" },
-            { "name": "France 24", "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west" },
-            { "name": "EUobserver", "url": "https://euobserver.com/259374/" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "iran-hormuz",
-      "title": "Iran - SUA - Hormuz: impas cinetic, campanie maritima continua",
-      "items": [
-        {
-          "title": "Impas cinetic mentinut; blocada navala americana si incidentele maritime langa Hormuz continua",
-          "date": "17 dec",
-          "body": "Nu s-a inregistrat nicio actiune cinetica noua intre SUA/Israel si Iran. Blocada navala americana si perturbarea traficului prin stramtoarea Hormuz se mentin, iar campania de incidente maritime continua (ultimul izolabil: un petrolier lovit langa Limah, Oman, pe 14 decembrie). Cadrul politic ramane cel anuntat de presedintele Trump la summitul G20: decizia unor eventuale lovituri asupra Iranului apartine Israelului, iar o intrevedere cu premierul Eisenkot este asteptata la sfarsitul lunii.",
-          "sources": [
-            { "name": "Gulf News", "url": "https://gulfnews.com/world/mena/unknown-projectile-strikes-tanker-near-oman-as-hormuz-tensions-persist-1.500782692" },
-            { "name": "The Jerusalem Post", "url": "https://www.jpost.com/international/article-918082" }
+            {
+              "name": "Ynet",
+              "url": "https://www.ynet.co.il/news/article/bksofyybxg"
+            },
+            {
+              "name": "Maariv",
+              "url": "https://www.maariv.co.il/news/military/article-1398956"
+            }
           ]
         }
       ]
     },
     {
       "id": "marea-rosie",
-      "title": "Marea Rosie - Yemen: escaladare pe intentie, fara impact energetic confirmat",
+      "title": "Marea Rosie - Yemen: lovitura asupra unei centrale electrice saudite",
       "items": [
         {
-          "title": "Escaladare houthi declarativa asupra Arabiei Saudite, fara impact confirmat pe fluxul de titei",
-          "date": "15-16 dec",
-          "body": "Axa ramane in escaladare declarativa - doborari de drone houthi deasupra Riyadhului, amenintari asupra portului Jeddah si acuzatii reciproce privind tintirea unor spitale in nordul Yemenului. Nu a fost confirmat niciun impact fizic asupra infrastructurii energetice saudite sau asupra fluxului comercial si nu s-a inregistrat niciun eveniment nou izolabil in ultimele 24 de ore.",
+          "title": "Un proiectil houthi a lovit o centrala electrica in regiunea Jazan - prima confirmare a unui impact fizic pe infrastructura energetica saudita",
+          "date": "17 dec",
+          "body": "Un proiectil houthi a lovit o centrala electrica in regiunea Jazan (sud-vestul Arabiei Saudite), fara victime, intrerupand alimentarea cu electricitate a unor abonati; curentul a fost ulterior restabilit pentru majoritatea acestora, potrivit unei surse din Ministerul saudit al Energiei. Coalitia condusa de Arabia Saudita a avertizat ca va raspunde atacurilor sistematice si a anuntat interceptari. Este prima confirmare, din surse multiple, a unui impact fizic asupra infrastructurii energetice saudite; fluxul de export de titei nu a fost afectat.",
           "sources": [
-            { "name": "Shafaq News", "url": "https://shafaq.com/en/Middle-East/Saudi-led-Coalition-foils-Houthi-drone-attack-on-Riyadh" }
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/"
+            },
+            {
+              "name": "Asharq Al-Awsat",
+              "url": "https://english.aawsat.com/gulf/5353660-houthi-projectile-strikes-power-plant-saudi-arabia%E2%80%99s-jazan-region"
+            },
+            {
+              "name": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/17/saudi-arabia-says-houthi-projectile-hit-jazan-power-plant-cutting-electricity/"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/world/west-asia/saudi-arabia-says-houthi-attack-on-jazan-power-plant-caused-no-casualties-4257445"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iran-hormuz",
+      "title": "Iran - SUA - Hormuz: impas cinetic, campanie maritima de uzura",
+      "items": [
+        {
+          "title": "Garda Revolutionara iraniana anunta o noua faza de control asupra navigatiei prin Hormuz; CENTCOM mentine ca rutele sunt libere",
+          "date": "16-17 dec",
+          "body": "Garda Revolutionara iraniana a anuntat o noua faza de control asupra navigatiei prin stramtoarea Hormuz, revendicand ca patru petroliere care i-au incalcat regulile au explodat sau au luat foc, revendicari neverificate independent; un general iranian a amenintat cu o operatiune preemptiva asupra navelor americane daca blocada continua. CENTCOM a respins revendicari similare, afirmand ca nicio nava nu a lovit mine pe rutele recunoscute international, care raman libere. Fluxul prin stramtoare ramane neintrerupt formal, iar blocada navala americana a porturilor iraniene este mentinuta.",
+          "sources": [
+            {
+              "name": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz/"
+            },
+            {
+              "name": "Iran International",
+              "url": "https://www.iranintl.com/en/202612174919"
+            },
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sua-israel",
+      "title": "SUA - Israel: intalnirea Eisenkot-Trump, fixata pentru 22 decembrie",
+      "items": [
+        {
+          "title": "Premierul Eisenkot il va intalni pe presedintele Trump la 22 decembrie, la Mar-a-Lago",
+          "date": "17 dec",
+          "body": "Biroul premierului israelian a confirmat ca Gadi Eisenkot il va intalni pe presedintele Donald Trump luni, 22 decembrie, la resedinta Mar-a-Lago, deplasandu-se cu aeronava prezidentiala israeliana. Intalnirea survine pe fondul eforturilor celor doua parti de a reconfigura relatia bilaterala, cu dosarele Iran si Gaza pe agenda.",
+          "sources": [
+            {
+              "name": "Israel Hayom",
+              "url": "https://www.israelhayom.com/2026/12/17/trump-eisenkot-meeting-december-22"
+            },
+            {
+              "name": "US News",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-17/israeli-pm-eisenkot-to-meet-trump-on-december-22-his-office-says"
+            },
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918055"
+            }
           ]
         }
       ]
@@ -306,50 +361,81 @@ const DATA = {
       "title": "Gaza: lovituri punctuale sub armistitiu",
       "items": [
         {
-          "title": "Lovituri israeliene punctuale sub armistitiu, bilanturi divergente raportate de surse palestiniene",
+          "title": "Lovituri israeliene punctuale sub armistitiu, cu bilanturi divergente raportate de surse palestiniene",
           "date": "16-17 dec",
-          "body": "Loviturile israeliene punctuale continua sub armistitiul de peste un an (Linia Galbena), cu bilanturi divergente raportate de surse de urgenta palestiniene; oficiali din Gaza vorbesc de sute de morti de la instituirea incetarii focului. Nu s-a inregistrat niciun eveniment cinetic major nou izolabil in ultimele 24 de ore.",
+          "body": "Loviturile israeliene punctuale continua sub armistitiul de peste un an, cu bilanturi divergente raportate de surse de urgenta palestiniene - de la unul la sapte morti, inclusiv o fetita. Oficiali din Gaza invoca un bilant cumulat de peste 74.900 de la instituirea incetarii focului. Nu s-a inregistrat un eveniment cinetic major nou izolabil in ultimele 24 de ore.",
           "sources": [
-            { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza" },
-            { "name": "ABC News", "url": "https://www.yahoo.com/news/articles/israel-gaza-live-updates-idf-091248877.html" }
+            {
+              "name": "Human Rights Watch",
+              "url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children"
+            },
+            {
+              "name": "Kuwait Times",
+              "url": "https://kuwaittimes.com/article/55511/world/israeli-strikes-kill-7-in-gaza-including-girl-despite-ceasefire/"
+            },
+            {
+              "name": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-74908-israel-continues-attacks-despite-ceasefire"
+            }
           ]
         }
       ]
     },
     {
       "id": "politica-interna",
-      "title": "Israel - politica interna: abrogarea legilor reformei judiciare, finalizata",
+      "title": "Israel - politica interna: reforma judiciara demontata; proteste de dreapta",
       "items": [
         {
-          "title": "Knessetul a abrogat legea radiodifuziunii (58-42); guvernul Eisenkot incheie demontarea celor trei legi centrale ale reformei judiciare",
+          "title": "Abrogarea celor trei legi centrale ale reformei judiciare, finalizata; proteste de dreapta la nivel national",
           "date": "16-17 dec",
-          "body": "In noaptea de 16 decembrie, Knessetul a abrogat, cu 58 de voturi pentru si 42 impotriva, legea radiodifuziunii adoptata in iulie sub fostul ministru Shlomo Karhi, dupa un filibuster al opozitiei; proiectul a fost initiat de deputatul Eitan Ginzburg (Yashar), iar ministrul comunicatiilor Efrat Rayten a anuntat o reforma de intarire a radiodifuziunii publice. Cu acest vot, guvernul condus de Gadi Eisenkot a finalizat abrogarea celor trei legi centrale ale reformei judiciare contestate, dupa legea privind Comitetul de selectie a judecatorilor (9 decembrie) si restrangerea puterilor Procurorului General. Guvernul minoritar nu a trecut inca printr-un vot-test. Politia a retinut 18 persoane in urma unor incidente la proteste (Nahariya, nodul Kiryat Ata).",
+          "body": "Dupa abrogarea legii radiodifuziunii (58-42, in noaptea de 16 decembrie), guvernul condus de Gadi Eisenkot a finalizat demontarea celor trei legi centrale ale reformei judiciare contestate; deputatul Vladimir Beliak (Yesh Atid) a depus juramantul prin Legea norvegiana. Au avut loc proteste de dreapta si pro-Netanyahu la nivel national, soldate cu arestari (cifre divergente, de la cel putin 15 la peste 20), inclusiv incidente la metroul usor din Ierusalim (strada Bar-Ilan), fara raniti. Guvernul minoritar nu a pierdut inca un vot-test.",
           "sources": [
-            { "name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-17-2026" },
-            { "name": "Zman", "url": "https://www.zman.co.il/750801/" },
-            { "name": "Walla", "url": "https://www.walla.co.il/news/politics/383966411" },
-            { "name": "Haaretz", "url": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-59b4-d619-adb3-7dbe3e620000" }
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog-december-17-2026/"
+            },
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/israel-news/2026-12-18/live-updates-918623"
+            }
           ]
         }
       ]
     }
   ],
-  "vector": "Israel-Liban: escaladare dinspre loviturile israeliene (de la frontiera la adancimea Libanului), cu testul decisiv la votul UNIFIL de astazi. Multilateral: relatiile UE-Israel in reangajare dupa vizita Kallas, cu dispute pe perimetrul sanctiunilor. Iran-SUA: impas cinetic mentinut, campanie maritima de uzura langa Hormuz. Marea Rosie: escaladare pe intentie, fara impact energetic confirmat. Gaza: lovituri punctuale sub armistitiu. Intern: guvernul Eisenkot finalizeaza demontarea reformei judiciare.",
+  "vector": "Israel-Liban: escaladare dinspre loviturile israeliene, cu testul decisiv la votul UNIFIL, acum amanat pentru vineri. Marea Rosie: prima confirmare a unui impact fizic pe infrastructura energetica saudita (centrala Jazan). Iran-SUA: impas cinetic mentinut, campanie maritima de uzura langa Hormuz, cu o noua faza declarativa anuntata de Teheran. SUA-Israel: intalnirea Eisenkot-Trump fixata pentru 22 decembrie. UE-Israel: reangajare dupa vizita Kallas, cu dispute nerezolvate. Gaza: lovituri punctuale sub armistitiu. Intern: reforma judiciara demontata, pe fondul protestelor de dreapta.",
   "delta": [
-    "UNIFIL: proiectul francez revizuit a intrat in procedura de silence (expirata 16 decembrie); votul in Consiliul de Securitate al ONU este asteptat astazi, 17 decembrie, cu decizia privind sprijinul viitor amanata pentru 31 martie 2027.",
-    "Multilateral: vizita Inaltului Reprezentant Kaja Kallas la Ierusalim (15 decembrie) a incheiat un boicot de circa sase luni si a relansat relatiile UE-Israel; disputa privind restrictiile la programul Horizon.",
-    "Politica interna: Knessetul a abrogat legea radiodifuziunii (58-42, noaptea de 16 decembrie), finalizand demontarea celor trei legi centrale ale reformei judiciare.",
-    "Curs valutar: cursul de referinta al Bancii Israelului a urcat la 3,3790 lei israelieni/dolar si 3,6173 lei/euro (16 decembrie); indicele TA-35 a inchis la un nivel-record de 4.219,41 puncte (+0,43%).",
-    "Israel-Liban: Israelul a transmis Hezbollahului ca nu va permite reconstructia capacitatilor, dupa lovitura in adancimea Libanului; fara riposta."
+    "UNIFIL: votul in Consiliul de Securitate al ONU a fost amanat de joi (17 decembrie) pentru vineri dimineata la New York, Franta excluzand ziua de joi; proiectul revizuit pastreaza un rol redus pentru misiune, cu decizia privind sprijinul viitor amanata pentru cel tarziu 31 martie 2027.",
+    "Marea Rosie: un proiectil houthi a lovit o centrala electrica in regiunea Jazan (17 decembrie), fara victime, cu intrerupere temporara a alimentarii - prima confirmare, din surse multiple, a unui impact fizic pe infrastructura energetica saudita.",
+    "SUA-Israel: intalnirea premierului Eisenkot cu presedintele Trump a fost fixata pentru 22 decembrie, la Mar-a-Lago.",
+    "Iran-Hormuz: Garda Revolutionara a anuntat o noua faza de control asupra navigatiei prin stramtoare, cu revendicari respinse de CENTCOM, care mentine ca rutele recunoscute raman libere.",
+    "Curs si piete: Brent ~84 USD (aproape de minimul ultimelor patru luni); indicele TA-35 ~+0,7% (17 decembrie, aproape de nivelul-record); cursul de referinta al Bancii Israelului 3,3790 lei/dolar (16 decembrie), cu sekelul intarit la ~3,36 in cursul zilei.",
+    "Politica interna: guvernul Eisenkot a finalizat abrogarea celor trei legi centrale ale reformei judiciare, pe fondul protestelor de dreapta la nivel national."
   ],
   "calendar": [
-    { "date": "17 dec", "event": "Vot CSONU pe proiectul francez de rezolutie privind UNIFIL + al 11-lea tur de scrutin pentru Secretarul General ONU" },
-    { "date": "31 dec", "event": "Expirarea mandatului UNIFIL si inceputul lichidarii fortei" },
-    { "date": "31 mar 2027", "event": "Termen de decizie al CSONU privind sprijinul multilateral viitor pentru Liban" },
-    { "date": "4 ian", "event": "Decizia de politica monetara a Bancii Israelului" }
+    {
+      "date": "18 dec",
+      "event": "Vot CSONU pe proiectul francez de rezolutie privind UNIFIL (amanat de joi) + al 11-lea tur de scrutin pentru Secretarul General ONU"
+    },
+    {
+      "date": "22 dec",
+      "event": "Intalnirea premierului Eisenkot cu presedintele Trump, la Mar-a-Lago"
+    },
+    {
+      "date": "31 dec",
+      "event": "Expirarea mandatului UNIFIL si inceputul lichidarii fortei"
+    },
+    {
+      "date": "31 mar 2027",
+      "event": "Termen de decizie al CSONU privind sprijinul multilateral viitor pentru Liban"
+    },
+    {
+      "date": "4 ian",
+      "event": "Decizia de politica monetara a Bancii Israelului"
+    }
   ],
   "demnitari": "Nicio schimbare de demnitar de stat confirmata in ultimele 24 de ore in statele monitorizate.",
-  "sourceCount": 18
+  "sourceCount": 16
 };
 /* BRIEFING_DATA_END */
 render(DATA);

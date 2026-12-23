@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Israel în lume - relații externe și economie</title>
+<style>
+  :root{
+    --bg:#0f1420; --card:#171e2e; --card2:#1c2438; --text:#e8ecf4; --muted:#8fa0bd;
+    --accent:#4f8cff; --gold:#d4a94e; --red:#e05252; --green:#4ec98a; --border:#26314a;
+    --flag-bg:#3a2f1a; --flag-tx:#e3c37a;
+  }
+  @media (prefers-color-scheme: light){
+    :root{--bg:#f4f6fa; --card:#ffffff; --card2:#eef2f8; --text:#1a2233; --muted:#5c6b85;
+    --border:#dde4ef; --flag-bg:#fdf3dc; --flag-tx:#8a6d1f;}
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{background:var(--bg); color:var(--text); font-family:-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.55; padding-bottom:60px}
+  .wrap{max-width:860px; margin:0 auto; padding:0 18px}
+  header{padding:34px 0 18px; border-bottom:1px solid var(--border); margin-bottom:22px}
+  header h1{font-size:1.45rem; font-weight:700; letter-spacing:.2px}
+  header h1 span{color:var(--gold)}
+  .meta{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; font-size:.85rem; color:var(--muted)}
+  .badge{background:var(--card2); border:1px solid var(--border); border-radius:20px; padding:3px 12px}
+  .badge.run{color:var(--accent); border-color:var(--accent)}
+  #n2{margin-bottom:20px}
+  .n2-ok{background:var(--card); border:1px solid var(--green); border-left:4px solid var(--green); border-radius:10px; padding:12px 16px; font-size:.92rem}
+  .n2-alert{background:var(--card); border:1px solid var(--red); border-left:4px solid var(--red); border-radius:10px; padding:14px 16px; margin-bottom:10px}
+  .n2-alert h3{color:var(--red); font-size:1rem; margin-bottom:6px}
+  details{background:var(--card); border:1px solid var(--border); border-radius:12px; margin-bottom:12px; overflow:hidden}
+  summary{cursor:pointer; padding:15px 18px; font-weight:650; font-size:1.02rem; list-style:none; display:flex; justify-content:space-between; align-items:center; user-select:none}
+  summary::-webkit-details-marker{display:none}
+  summary .count{font-size:.78rem; color:var(--muted); background:var(--card2); border-radius:14px; padding:2px 10px}
+  summary::after{content:"▾"; color:var(--muted); margin-left:10px; transition:transform .2s}
+  details[open] summary::after{transform:rotate(180deg)}
+  .item{padding:14px 18px; border-top:1px solid var(--border)}
+  .item h4{font-size:.98rem; margin-bottom:5px}
+  .item .date{color:var(--gold); font-size:.8rem; font-weight:600; text-transform:uppercase; letter-spacing:.4px}
+  .flag{display:inline-block; background:var(--flag-bg); color:var(--flag-tx); font-size:.74rem; border-radius:5px; padding:1px 8px; margin-left:8px; vertical-align:middle}
+  .item p{font-size:.92rem; color:var(--text); opacity:.92; margin-top:6px}
+  .srcs{margin-top:8px; font-size:.82rem}
+  .srcs a{color:var(--accent); text-decoration:none; margin-right:12px}
+  .srcs a:hover{text-decoration:underline}
+  .block{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin-bottom:12px}
+  .block h3{font-size:.85rem; text-transform:uppercase; letter-spacing:.8px; color:var(--muted); margin-bottom:10px}
+  .delta li{margin:0 0 8px 18px; font-size:.92rem}
+  .delta li::marker{color:var(--accent)}
+  .cal{display:grid; gap:0}
+  .cal-row{display:flex; gap:14px; padding:8px 0; border-bottom:1px dashed var(--border); font-size:.9rem}
+  .cal-row:last-child{border-bottom:none}
+  .cal-date{min-width:105px; color:var(--gold); font-weight:650; font-size:.84rem}
+  footer{margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:.78rem; color:var(--muted)}
+  #err{display:none; background:var(--card); border:1px solid var(--red); border-radius:10px; padding:14px; margin:20px 0}
+  #map{height:500px; border-radius:10px; border:1px solid var(--border); background:var(--bg)}
+  .leaflet-container{font-family:inherit; background:var(--bg)}
+  .leaflet-popup-content-wrapper, .leaflet-popup-tip{background:var(--card2); color:var(--text); border:1px solid var(--border); box-shadow:0 6px 22px rgba(0,0,0,.45)}
+  .leaflet-popup-content{margin:12px 14px; font-size:.84rem; line-height:1.55}
+  .leaflet-popup-content a{color:var(--accent)}
+  .leaflet-popup-close-button{color:var(--muted) !important}
+  .leaflet-tooltip{background:var(--card2); color:var(--text); border:1px solid var(--border); box-shadow:none; font-size:.75rem; padding:2px 8px; border-radius:6px}
+  .leaflet-tooltip-top:before{border-top-color:var(--border)}
+  .leaflet-bar a{background:var(--card2); color:var(--text); border-color:var(--border)}
+  .leaflet-control-scale-line{background:rgba(23,30,46,.7); color:var(--text); border-color:var(--muted)}
+  .map-chip{background:var(--card); border:1px solid var(--border); border-radius:8px; padding:6px 10px; font-size:.7rem; line-height:1.45; color:var(--muted); box-shadow:0 2px 10px rgba(0,0,0,.3)}
+  .map-chip b{color:var(--text); font-size:.72rem; letter-spacing:.5px}
+  .map-chip .lrow{display:flex; align-items:center; gap:6px; margin-top:2px}
+  .map-chip .dot{width:9px; height:9px; border-radius:50%; border:1.5px solid #fff; flex:none}
+  .map-chip .ring{width:11px; height:11px; border-radius:50%; border:1.5px dashed var(--muted); flex:none}
+  .ev-glow{filter:drop-shadow(0 0 5px rgba(232,236,244,.55))}
+  .map-legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:10px; font-size:.8rem; color:var(--muted)}
+  .map-legend span::before{content:"●"; margin-right:5px}
+  .lg-sua::before{color:#4f8cff} .lg-iran::before{color:#e05252} .lg-disp::before{color:#d4a94e}
+  .map-note{margin-top:6px; font-size:.75rem; color:var(--muted)}
+  .map-ctrl{display:flex; align-items:center; gap:12px; margin-top:12px; flex-wrap:wrap}
+  .map-ctrl input[type=range]{flex:1; min-width:180px; accent-color:var(--accent)}
+  .map-ctrl button{background:var(--card2); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:4px 14px; cursor:pointer; font-size:.85rem}
+  .map-ctrl button:hover{border-color:var(--accent)}
+  #tl-label{font-size:.82rem; color:var(--gold); font-weight:600; min-width:150px}
+  .map-toggle{display:flex; align-items:center; gap:6px; font-size:.82rem; color:var(--muted); cursor:pointer; user-select:none}
+  .map-toggle input{accent-color:var(--green)}
+  .lg-en::before{color:#4ec98a; content:"◆"; margin-right:5px}
+  .en-ico{color:#4ec98a; font-size:15px; line-height:16px; text-align:center; text-shadow:0 0 3px rgba(0,0,0,.5)}
+  .map-filters{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+  .map-filters label{display:flex; align-items:center; gap:5px; font-size:.8rem; color:var(--text); background:var(--card2); border:1px solid var(--border); border-radius:16px; padding:3px 12px; cursor:pointer; user-select:none}
+  .map-filters label:has(input:not(:checked)){opacity:.45}
+  .map-filters input{accent-color:var(--accent)}
+  .cat-chip{display:inline-block; background:var(--card2); border:1px solid var(--border); border-radius:4px; padding:0 6px; font-size:.7rem; margin-right:4px; color:var(--muted)}
+  #intensity{display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:12px; padding:0 2px}
+  #intensity .ibar{flex:1; display:flex; flex-direction:column-reverse; min-height:2px; cursor:pointer; opacity:.95; position:relative; border-radius:2px 2px 0 0; overflow:visible}
+  #intensity .ibar .iseg{width:100%; flex:none}
+  #intensity .ibar .iseg:last-child{border-radius:2px 2px 0 0}
+  #intensity .ibar.future{opacity:.18}
+  #intensity .ibar.today{outline:2px solid var(--gold); outline-offset:1px}
+  #intensity .ibar:hover::after{content:attr(data-tip); position:absolute; bottom:calc(100% + 4px); left:50%; transform:translateX(-50%); background:var(--card2); border:1px solid var(--border); border-radius:6px; padding:2px 8px; font-size:.7rem; white-space:nowrap; z-index:1000; color:var(--text)}
+  .ind-row{display:flex; gap:14px; padding:6px 0; border-bottom:1px dashed var(--border); font-size:.88rem; align-items:baseline}
+  .ind-row:last-child{border-bottom:none}
+  .ind-name{min-width:150px; color:var(--muted); font-size:.82rem}
+  .ind-val{font-weight:650; color:var(--gold)}
+  .ind-delta{font-size:.78rem; color:var(--muted)}
+  .spark{margin-left:auto}
+  .streaks{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px}
+  .streak{background:var(--card); border:1px solid var(--border); border-left:3px solid var(--gold); border-radius:10px; padding:8px 14px; min-width:120px}
+  .streak b{display:block; font-size:1.5rem; font-weight:700; color:var(--gold); line-height:1}
+  .streak span{font-size:.76rem; color:var(--muted); display:block; margin-top:3px}
+  .streak .asof{color:var(--accent); opacity:.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Israel în lume <span>relații externe și economie</span></h1>
+    <div class="meta">
+      <span class="badge run" id="m-run">…</span>
+      <span class="badge" id="m-time">…</span>
+      <span class="badge" id="m-src">…</span>
+      <span class="badge" id="m-next">…</span>
+    </div>
+  </header>
+
+  <div style="background:var(--card2);border:1px solid var(--gold);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.85rem">Snapshot de arhivă - starea paginii la 2026-12-23T09:20:00+02:00. <a href="../" style="color:var(--accent)">Versiunea curentă</a> · <a href="./" style="color:var(--accent)">Toată arhiva</a></div>
+  <div id="err">Datele nu au putut fi încărcate. Reîncearcă mai târziu.</div>
+  <div class="block"><h3>Pe scurt</h3><p id="summary" style="font-size:.93rem"></p></div>
+  <div id="sections"></div>
+
+  <div class="block"><h3>Ce s-a schimbat față de ziua anterioară</h3><ul class="delta" id="delta"></ul></div>
+  <div class="block"><h3>Calendar - următoarele termene</h3><div class="cal" id="calendar"></div></div>
+
+  <div class="block">
+    <h3>Metodologie și limite</h3>
+    <div style="font-size:.85rem; color:var(--muted); line-height:1.6">
+      <p style="margin-bottom:8px"><b style="color:var(--text)">Ce este.</b> Monitorizare compilată exclusiv din surse deschise despre relațiile externe ale Israelului (Uniunea Europeană și statele membre, Europa din afara UE, Iordania, Egipt și procesul de normalizare, America Latină, formatul Grecia-Cipru-Israel) și despre economia israeliană și proiectele economice regionale. Nu conține informații nepublice și nu reprezintă poziția vreunei instituții.</p>
+      <p style="margin-bottom:8px"><b style="color:var(--text)">Cum se verifică.</b> Fiecare item are sursa cu link. Cifrele importante cer două surse independente sau marcajul „o singură sursă”. Declarațiile oficiale sunt redate ca poziții ale celor care le fac.</p>
+      <p><b style="color:var(--text)">Ritm și limite.</b> O actualizare pe zi, dimineața (ora Israelului). Antetul arată momentul generării. Compilația este generată automat și poate conține erori; pentru decizii, consultați sursele din linkuri. Arhiva păstrează un snapshot pe zi.</p>
+    </div>
+  </div>
+
+  <footer>
+    Compilat exclusiv din surse publice. Nu reprezintă o poziție oficială a vreunei instituții. Actualizat zilnic.
+    · <a href="arhiva/" style="color:var(--accent); text-decoration:none">Arhivă zilnică</a>
+  </footer>
+</div>
+
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(d){
+  try{
+  const fmt = new Intl.DateTimeFormat('ro-RO',{dateStyle:'long',timeStyle:'short',timeZone:'Asia/Jerusalem'});
+  document.getElementById('m-run').textContent = 'Actualizare zilnică';
+  document.getElementById('m-time').textContent = 'Generat: ' + fmt.format(new Date(d.generatedAt));
+  document.getElementById('m-src').textContent = 'Surse: ' + (d.sourceCount ?? '-');
+  document.getElementById('m-next').textContent = d.nextRun ? 'Următoarea actualizare: ' + fmt.format(new Date(d.nextRun)) : '';
+  document.getElementById('summary').textContent = d.runType || '-';
+  document.getElementById('sections').innerHTML = (d.sections||[]).map((sec,i) =>
+    `<details ${i<3?'open':''}><summary>${esc(sec.title)}<span class="count">${(sec.items||[]).length}</span></summary>
+     ${(sec.items||[]).map(it => `
+       <div class="item">
+         <span class="date">${esc(it.date)}</span>${it.flag?`<span class="flag">${esc(it.flag)}</span>`:''}
+         <h4>${esc(it.title)}</h4>
+         <p>${esc(it.body)}</p>
+         <div class="srcs">${(it.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</div>
+       </div>`).join('') || '<div class="item"><p>Fără evoluții noi.</p></div>'}
+    </details>`).join('');
+  document.getElementById('delta').innerHTML = (d.delta||[]).map(x=>`<li>${esc(x)}</li>`).join('') || '<li>Fără schimbări semnificative.</li>';
+  document.getElementById('calendar').innerHTML = (d.calendar||[]).map(c=>
+    `<div class="cal-row"><span class="cal-date">${esc(c.date)}</span><span>${esc(c.event)}</span></div>`).join('') || '<div class="cal-row">-</div>';
+  }catch(e){ document.getElementById('err').style.display='block'; }
+}
+/* BRIEFING_DATA_START - rulările automate înlocuiesc blocul dintre marcaje */
+const DATA = {
+  "generatedAt": "2026-12-23T09:20:00+02:00",
+  "runType": "Întâlnirea Eisenkot-Trump de la Mar-a-Lago (22 decembrie, miezul nopții ora Israelului) a produs declarații ale președintelui american despre apropierea Arabiei Saudite de Acordurile Abraham și despre ajutorul militar american pentru Israel. Ministerul israelian de Finanțe a publicat prognoza oficială de creștere pentru 2026-2028. Ministrul de externe Yair Lapid a renunțat la numirea fostului președinte al Knessetului Mickey Levy ca ambasador la Londra.",
+  "nextRun": "2026-12-24T08:44:00+02:00",
+  "sections": [
+    {
+      "id": "ue",
+      "title": "Uniunea Europeană și statele membre",
+      "items": [
+        {
+          "title": "Spania: noile Cortes Generales se constituie la 23 decembrie; investitura lui Alberto Núñez Feijóo, după 6 ianuarie",
+          "date": "23.12.2026",
+          "body": "Congresul și Senatul rezultate din alegerile din 29 noiembrie se reunesc în ședința constitutivă la 23 decembrie, ora 10:00 la Madrid, potrivit decretului de convocare a alegerilor. Liderul PP a declarat că vede foarte dificilă organizarea dezbaterii de investitură înainte de 6 ianuarie. Israelul a anunțat la 13 decembrie revenirea ambasadorului său la Madrid.",
+          "sources": [
+            {
+              "name": "Artículo 14",
+              "url": "https://www.articulo14.es/politica/elecciones-generales/cuando-se-forma-el-nuevo-gobierno-tras-las-elecciones-generales-20261130.html"
+            },
+            {
+              "name": "Demócrata",
+              "url": "https://www.democrata.es/en/politics/feijoo-finds-it-very-complicated-to-hold-his-investiture-before-three-kings-due-to-the-christmas-calendar/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "title": "Europa din afara UE",
+      "items": [
+        {
+          "title": "Regatul Unit: Lapid renunță la numirea lui Mickey Levy ca ambasador la Londra",
+          "date": "21.12.2026 (relatat seara; preluat 22.12)",
+          "body": "Potrivit Canalului 13, preluat de JFeed, Israel National News și Zman, ministrul de externe Yair Lapid a renunțat, după critici publice și politice, la planul de a-l numi pe fostul președinte al Knessetului Mickey Levy (Yesh Atid) ambasador în Regatul Unit. Aceleași surse relatează că lui Tzachi Braverman, desemnat de guvernul anterior și aprobat de cabinet, i s-a cerut să renunțe la post. Israelul nu are ambasador la Londra din septembrie 2025, potrivit Ynet.",
+          "sources": [
+            {
+              "name": "JFeed",
+              "url": "https://www.jfeed.com/news-israel/lapid-mickey-levy-london-ambassador"
+            },
+            {
+              "name": "Israel National News",
+              "url": "https://www.israelnationalnews.com/news/439231"
+            },
+            {
+              "name": "Zman",
+              "url": "https://www.zman.co.il/live/752277/"
+            },
+            {
+              "name": "Ynet",
+              "url": "https://www.ynetnews.com/article/skdxheogql"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "normalizare",
+      "title": "Iordania, Egipt și normalizarea",
+      "items": [
+        {
+          "title": "Trump: Arabia Saudită este foarte aproape de aderarea la Acordurile Abraham; o sursă saudită separă normalizarea de acordul nuclear civil",
+          "date": "22.12.2026 (ora Floridei); publicat 23.12",
+          "body": "După întâlnirea cu prim-ministrul Gadi Eisenkot la Mar-a-Lago, președintele Donald Trump a declarat că Arabia Saudită este foarte aproape de aderarea la Acordurile Abraham, la fel ca alte state, pe care nu le-a numit. Eisenkot nu a comentat direct afirmația. Agenția Anadolu, citată de RT Arabic, a relatat, pe baza unei surse saudite, că normalizarea cu Israelul nu face parte din acordul de cooperare nucleară dintre Riad și Washington. Postul public israelian Kan, preluat de Amad, a relatat că Riadul ar fi dispus să găzduiască negocieri între Eisenkot și Mahmoud Abbas (o singură sursă).",
+          "sources": [
+            {
+              "name": "RT Arabic",
+              "url": "https://rtarabic.com/world/1866683-/"
+            },
+            {
+              "name": "Vetogate",
+              "url": "https://www.vetogate.com/5797059"
+            },
+            {
+              "name": "Al-Watan (Golf)",
+              "url": "https://www.alwatanpress.com/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A3%D9%82%D8%B1%D8%A8-%D9%84%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9/"
+            },
+            {
+              "name": "Amad, via Ahdath Al-Youm",
+              "url": "https://ahdath-alyom.com/136913/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%85%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86-%D8%A3%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%B9%D8%A8%D8%A7%D8%B3"
+            }
+          ]
+        },
+        {
+          "title": "Maroc: scrisoare a regelui Mohammed al VI-lea către Eisenkot; prim-ministrul s-a întors din Florida fără escală",
+          "date": "21-22.12.2026",
+          "body": "La 21 decembrie, șeful biroului de legătură al Marocului în Israel, Abderrahim Bayoud, i-a înmânat lui Eisenkot o scrisoare personală a regelui Mohammed al VI-lea, care exprimă speranța unui nou capitol în relații, potrivit Biroului prim-ministrului, citat de Times of Israel. Eisenkot a anunțat că se întoarce în Israel în aceeași noapte după întâlnirea cu Trump, potrivit Times of Israel; Ynet relatase la 16 decembrie o posibilă escală în Maroc, negată atunci de biroul prim-ministrului.",
+          "sources": [
+            {
+              "name": "Times of Israel (21.12)",
+              "url": "https://www.timesofisrael.com/liveblog_entry/moroccos-king-mohammed-vi-writes-personal-letter-to-eisenkot-as-countries-upgrade-ties/"
+            },
+            {
+              "name": "Times of Israel (22.12)",
+              "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+            },
+            {
+              "name": "Ynet",
+              "url": "https://www.ynetnews.com/article/bjybd3kwxx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "title": "America Latină",
+      "items": []
+    },
+    {
+      "id": "grcyil",
+      "title": "Grecia-Cipru-Israel",
+      "items": []
+    },
+    {
+      "id": "economie",
+      "title": "Economie, finanțe și sectoare",
+      "items": [
+        {
+          "title": "Ministerul de Finanțe: creștere de 6% în 2026 și de 6,3% în 2027",
+          "date": "21.12.2026 (publicat 21-22.12)",
+          "body": "Divizia economistului-șef a Ministerului de Finanțe a ridicat prognoza de creștere a PIB la 6% pentru 2026 (de la 4% în prognoza din iunie; 3,1% fără producția externă a firmelor israeliene), la 6,3% pentru 2027 (de la 4,8%) și 4,9% pentru 2028, potrivit Reuters, preluat de Al Arabiya, și Times of Israel. Prognoza servește pregătirii bugetului pe doi ani 2027-2028. Reper: Banca Israelului prognoza în octombrie 5,6% pentru 2026 și 7,5% pentru 2027.",
+          "sources": [
+            {
+              "name": "Al Arabiya (Reuters)",
+              "url": "https://english.alarabiya.net/business/economy/2026/12/22/israel-s-economic-growth-to-exceed-6-percent-in-2027-finance-ministry-says"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog-december-21-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Trump: Israelul nu mai are nevoie de ajutorul militar american; memorandumul actual, 3,8 mld. USD pe an până în 2028",
+          "date": "22.12.2026 (ora Floridei); publicat 23.12",
+          "body": "Întrebat despre ajutorul de securitate, președintele Trump a declarat că Israelul nu mai are nevoie de acesta, fără să precizeze un termen. Memorandumul de înțelegere în vigoare prevede 3,8 mld. USD pe an și expiră în 2028, potrivit ice.co.il și Davar. Potrivit Davar, Eisenkot intenționează să se întâlnească cu fostul prim-ministru Benjamin Netanyahu pentru a clarifica angajamentele asumate de acesta.",
+          "sources": [
+            {
+              "name": "ice.co.il",
+              "url": "https://www.ice.co.il/global-news/news/article/1142421"
+            },
+            {
+              "name": "Davar",
+              "url": "https://www.davar1.co.il/714485/"
+            },
+            {
+              "name": "Israel National News (ebraică)",
+              "url": "https://www.inn.co.il/news/713875"
+            }
+          ]
+        },
+        {
+          "title": "Ministra finanțelor dispune verificarea cheltuielilor de apărare neautorizate din 2026",
+          "date": "21-22.12.2026",
+          "body": "Liran Avisar Ben-Horin a declarat în plenul Knessetului că a descoperit în bugetul apărării cheltuieli neautorizate de multe miliarde de shekeli și a stabilit ca verificarea execuției bugetului pe 2026 să fie prima sarcină a directorului general al ministerului, potrivit The Media Line.",
+          "sources": [
+            {
+              "name": "The Media Line",
+              "url": "https://themedialine.org/headlines/israels-finance-minister-orders-review-of-billions-in-allegedly-unauthorized-defense-spending/"
+            }
+          ]
+        },
+        {
+          "title": "Cursul de referință al Băncii Israelului: 3,333 NIS pentru un dolar și 3,5651 NIS pentru un euro",
+          "date": "22.12.2026",
+          "body": "Banca Israelului a stabilit cursul de referință al dolarului la 3,333 NIS (+0,18% față de ziua precedentă) și al euro la 3,5651 NIS (+0,1%). Reper: dolarul era la 3,19 NIS la 1 ianuarie 2026 și la 3,3982 NIS la 16 decembrie.",
+          "sources": [
+            {
+              "name": "TheMarker",
+              "url": "https://www.themarker.com/markets/2026-12-22/ty-article-live/000001a2-9cb0-d3ee-a9eb-bfb5ea140000"
+            },
+            {
+              "name": "Mivzak Live",
+              "url": "https://www.mivzaklive.co.il/archives/1023122"
+            }
+          ]
+        },
+        {
+          "title": "Calendarul bugetului 2027, stabilit de consiliera juridică a Knessetului: depunere până la 6 martie, adoptare până la 9 mai",
+          "date": "16.12.2026 (completare)",
+          "body": "Potrivit scrisorii consilierei juridice a Knessetului, relatate de Walla, proiectul de buget trebuie depus până la 6 martie 2027; termenul de adoptare (ziua a 145-a de la formarea guvernului, fără sărbătorile de Pesah) cade sâmbătă, 8 mai, și se mută pe 9 mai; ziua de referință pentru dizolvarea Knessetului, în lipsa bugetului, este 10 mai 2027. Comisia de finanțe a Knessetului este condusă de deputatul Yitzhak Pindrus.",
+          "sources": [
+            {
+              "name": "Walla",
+              "url": "https://finance.walla.co.il/item/3879691"
+            }
+          ]
+        },
+        {
+          "title": "Inovație: acord de 2,59 mld. NIS cu Nebius pentru putere de calcul în inteligența artificială",
+          "date": "22.12.2026",
+          "body": "Statul israelian a încheiat un acord multianual (șase ani) de circa 2,59 mld. NIS (778 mil. USD) cu Nebius, furnizor de infrastructură cloud pentru inteligență artificială, pentru acces la acceleratoare Nvidia pentru mediul academic, sectorul public și industrie începând din noiembrie 2027, potrivit unei declarații comune a Direcției naționale pentru inteligență artificială din Biroul prim-ministrului și a Ministerului de Finanțe, relatate de Times of Israel (o singură sursă). Nebius are sediul în Țările de Jos, potrivit Calcalist.",
+          "sources": [
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+            },
+            {
+              "name": "Calcalist (CTech)",
+              "url": "https://www.calcalistech.com/ctechnews/article/p4ds17rzm"
+            }
+          ]
+        },
+        {
+          "title": "Turism: ministra Merav Ben-Ari îngheață numirea noului director general al ministerului",
+          "date": "21-22.12.2026",
+          "body": "Ministra turismului a înghețat, după critici, numirea Netei Atias în funcția de director general, potrivit Canalului 13, preluat de Srugim; la preluarea mandatului, ministra îi ceruse directorului general Michael Itzhakov să rămână în funcție. Ministerul a lansat la 22 decembrie o campanie de 0,5 mil. NIS pentru turismul intern în perioada Crăciunului. În ianuarie-octombrie 2026 au intrat în Israel 941.000 de turiști, cu circa 11% mai puțini decât în aceeași perioadă din 2025, potrivit Calcalist.",
+          "sources": [
+            {
+              "name": "Srugim",
+              "url": "https://www.srugim.co.il/101019437-%D7%91%D7%A8%D7%92%D7%A2-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%94%D7%A9%D7%A8%D7%94-%D7%91%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%97%D7%95%D7%96%D7%A8%D7%AA-%D7%91%D7%94"
+            },
+            {
+              "name": "Israel Hayom",
+              "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22062882"
+            },
+            {
+              "name": "ice.co.il",
+              "url": "https://www.ice.co.il/tourism/news/article/1142294"
+            },
+            {
+              "name": "Calcalist",
+              "url": "https://www.calcalist.co.il/local_news/article/r1608ryzmx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "delta": [
+    "Întâlnirea Eisenkot-Trump a avut loc la Mar-a-Lago în noaptea de 22 spre 23 decembrie; Trump a declarat că nu există un plan imediat pentru un nou atac asupra Iranului și că Arabia Saudită este foarte aproape de Acordurile Abraham.",
+    "Eisenkot a anunțat o echipă strategică comună israeliano-americană pe Iran, condusă din partea israeliană de șeful Consiliului de Securitate Națională.",
+    "Prognoza oficială a Ministerului de Finanțe pentru 2027 este 6,3% (anterior 4,8%).",
+    "Lapid a renunțat la numirea lui Mickey Levy ca ambasador la Londra.",
+    "Dolarul a coborât la 3,333 NIS (de la 3,3982 NIS la 16 decembrie), iar euro la 3,5651 NIS."
+  ],
+  "calendar": [
+    {
+      "date": "23.12.2026",
+      "event": "Spania: ședința constitutivă a noilor Cortes Generales (10:00, ora Madridului)."
+    },
+    {
+      "date": "31.12.2026",
+      "event": "Termenul memorandumului pentru vânzarea de gaze din câmpul Tamar către Egipt (până la 80 mld. m³), pentru un acord obligatoriu."
+    },
+    {
+      "date": "01.01.2027",
+      "event": "Lituania preia președinția Consiliului UE; Israelul intră în regim de buget prelungit."
+    },
+    {
+      "date": "04.01.2027",
+      "event": "Decizia de politică monetară a Băncii Israelului; Arkia reia zborurile spre Marrakech."
+    },
+    {
+      "date": "după 06.01.2027",
+      "event": "Spania: dezbaterea de investitură a lui Alberto Núñez Feijóo (dată neanunțată)."
+    },
+    {
+      "date": "25.01.2027",
+      "event": "Ministrul israelian de externe, invitat la Bruxelles (Euronews indică reuniunea ministerială UE-vecinătatea sudică; format neconfirmat oficial)."
+    },
+    {
+      "date": "06.03.2027",
+      "event": "Termen de depunere a proiectului de buget la Knesset."
+    },
+    {
+      "date": "09.05.2027",
+      "event": "Termenul legal de adoptare a bugetului; 10.05.2027 este ziua de referință pentru dizolvarea Knessetului în lipsa bugetului."
+    }
+  ],
+  "sourceCount": 21
+};
+/* BRIEFING_DATA_END */
+render(DATA);
+</script>
+</body>
+</html>

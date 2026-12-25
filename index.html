@@ -219,82 +219,86 @@ function render(d){
 
 /* BRIEFING_DATA_START — rulările automate înlocuiesc blocul dintre marcaje */
 const DATA = {
-  "generatedAt": "2026-12-24T12:25:00+02:00",
-  "runType": "Raport de dimineata (joi, 24 decembrie, rulare intarziata ~12:25 IL). Niciun trigger nou de Nivel 2 in ultimele 12 ore. Dominanta: campania maritima din Golf s-a adancit - doua noi petroliere lovite in apele irakiene de la Basra si o a treia nava LNG qatareza ('Al Shamal') lovita de un proiectil neidentificat, Egiptul condamnand iar Iordania acuzand Iranul - in timp ce pretul titeiului s-a retras spre ~90 USD dupa ce presedintele Trump a exclus o lovitura imediata pe Iran (decizie amanata pentru termenul din ianuarie). Houthii revendica atacuri pe Riyadh si Yanbu; coalitia saudita a interceptat o racheta balistica. Un general israelian din Cisiordania a admis ca armata nu reuseste sa opreasca violenta colonistilor. Sekelul s-a intarit usor (3,3080 lei/dolar), iar TA-35 a revenit usor.",
-  "nextRun": "2026-12-25T07:32:00+02:00",
+  "generatedAt": "2026-12-25T07:32:00+02:00",
+  "runType": "Raport de dimineata (vineri, 25 decembrie, ~07:32 IL). NIVEL 2: lovitura cu drone asupra a doua vehicule Kataib Hezbollah la Jurf al-Nasr (al-Jurf), nordul provinciei Babil (Irak), cel putin cinci morti, in jurul orei 21:25 locale (24 decembrie) - al doilea atac in 48 de ore pe filiera iraniana in interiorul Irakului, atribuire neconfirmata. Dominanta zilei: conflictul se largeste dinspre maritim spre lovituri terestre in Irak si spre Golful Oman (petrolier lovit la Sohar, cu raniti), in timp ce SUA si Israel isi operationalizeaza alinierea - premierul Eisenkot pregateste o campanie militara de sprijin al blocadei navale americane si convine un grup strategic comun. Presedintele Macron condamna actele ostile iraniene impotriva Frantei. Pretul titeiului ramane in jur de 90 USD.",
+  "nextRun": "2026-12-26T07:32:00+02:00",
   "streaks": [
     {
       "label": "zile fara lovitura iraniana directa pe teritoriul israelian",
-      "value": 105,
-      "asOf": "24 dec (de la armistitiul din 8 apr 2026)"
+      "value": 106,
+      "asOf": "25 dec (de la armistitiul din 8 apr 2026)"
     },
     {
       "label": "zile fara o a doua lansare Hezbollah cu pagube in Israel",
-      "value": 89,
-      "asOf": "24 dec - axa ramane in escaladare dinspre loviturile israeliene"
+      "value": 90,
+      "asOf": "25 dec - axa ramane in escaladare dinspre loviturile israeliene, dar Hezbollah a suspendat protestele 24-25 dec"
     },
     {
       "label": "zi fara intrerupere formala a fluxului prin stramtoarea Hormuz",
       "value": 0,
-      "asOf": "24 dec - flux neintrerupt formal, dar campania pe petroliere s-a adancit in apele irakiene si a lovit o a treia nava LNG qatareza; trafic mult sub nivelul pre-conflict"
+      "asOf": "25 dec - flux neintrerupt formal, dar campania pe petroliere s-a extins in Golful Oman (Sohar, cu raniti) si pe uscat in Irak; trafic mult sub nivelul pre-conflict"
     }
   ],
-  "nivel2": [],
+  "nivel2": [
+    {
+      "title": "Lovitura cu drone asupra a doua vehicule Kataib Hezbollah la Jurf al-Nasr (Irak); cel putin cinci morti",
+      "date": "24 dec",
+      "body": "Doua camionete Hilux ale Fortelor de Mobilizare Populara (Brigada 72) au fost lovite la Jurf al-Nasr, in nordul provinciei Babil, in jurul orei 21:25 locale (24 decembrie). Surse de securitate citate de agentii vorbesc de drone si de cel putin cinci morti (Xinhua indica sase). Armata irakiana a confirmat explozia, dar a declarat ca 'motivele raman necunoscute'; nu exista nicio revendicare, iar media afiliata gruparilor pro-iraniene a acuzat 'agresiunea americana'. Evenimentul urmeaza unui atentat cu masina-capcana in provincia Dhi Qar, cu circa 48 de ore inainte, in care au fost ucisi trei iranieni si un comandant Kataib Hezbollah - al doilea atac in doua zile pe filiera iraniana in interiorul Irakului, o largire a teatrului dincolo de maritim. Atribuirea ramane neconfirmata.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261225/05d35185fe16441fa5143ce10f1994dd/c.html"
+        }
+      ]
+    }
+  ],
   "sections": [
     {
       "id": "iran-golf",
-      "title": "Iran - Golf - Marea Rosie: campania maritima se adanceste, titeiul se retrage",
+      "title": "Iran - Golf - maritim: campania se extinde in Golful Oman",
       "items": [
         {
-          "title": "Noi atacuri pe petroliere in apele irakiene (Basra); IRGC revendica trei petroliere lovite de mine in Hormuz",
-          "date": "23 dec",
-          "body": "Doua petroliere au fost lovite in apele teritoriale irakiene, la sud de portul Basra: 'Floria' (la 13:45 local, printr-o drona) si 'MT Wildebeest' (la 15:00), in mai putin de doua ore, cu avarii materiale limitate si fara victime raportate (Celula de Media de Securitate irakiana). Autoritatile nu au indicat autorul; Bagdadul a negat ca atacurile ar fi pornit de pe teritoriul sau. Separat, Gardienii Revolutiei (IRGC) au revendicat trei petroliere lovite de mine marine in stramtoarea Hormuz (noaptea de miercuri), pe 'rute false si ilegale'; CENTCOM si UKMTO nu confirmasera la ora publicarii. UKMTO a raportat 47 de atacuri in ultimele 30 de zile (+21%).",
-          "sources": [
-            {
-              "name": "Al Arabiya",
-              "url": "https://www.alarabiya.net/arab-and-world/2026/12/23/"
-            },
-            {
-              "name": "invezz",
-              "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
-            }
-          ]
-        },
-        {
-          "title": "Petrolier LNG qatarez 'Al Shamal' lovit de un proiectil neidentificat in Golf - a treia nava Nakilat in decembrie",
-          "date": "23 dec",
-          "body": "Nava de transport GNL qatareza 'Al Shamal', operata de Nakilat, a fost lovita de un proiectil neidentificat in Golf - a treia nava Nakilat lovita in luna decembrie, potrivit presei maritime; operatorul evalueaza avariile. Egiptul a condamnat atacul asupra transportatorului qatarez de GNL, iar Iordania a atribuit atacul Iranului - prima atribuire explicita a unui stat arab in actuala campanie maritima. Atribuirea tehnica a atacului ramane neconfirmata.",
-          "sources": [
-            {
-              "name": "Al-Bawaba",
-              "url": "https://www.albawaba.com/news/qatari-lng-tanker-al-shamal-hit-1643936"
-            },
-            {
-              "name": "Ahram Online",
-              "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586617"
-            },
-            {
-              "name": "Shipping Telegraph",
-              "url": "https://shippingtelegraph.com/lng-amp-amp-lpg-news/third-nakilat-lng-carrier-strike-by-unidentified-object-in-december/"
-            },
-            {
-              "name": "Euronews Arabic",
-              "url": "https://arabic.euronews.com/2026/12/24/houthis-claim-attacks-on-oil-and-power-facilities-in-saudi-arabia"
-            }
-          ]
-        },
-        {
-          "title": "Houthii revendica atacuri pe Riyadh si Yanbu; coalitia saudita intercepteaza o racheta balistica",
+          "title": "Petrolier lovit la ancora langa Sohar (Oman), cu raniti; Iranul revendica noi nave lovite de mine",
           "date": "24 dec",
-          "body": "Houthii au revendicat trei atacuri in Arabia Saudita - o centrala electrica la Riyadh si o rafinarie plus un turn de distilare la terminalul Yanbu (coasta vestica), afirmand ca turnul a fost lovit direct si a luat foc -, prezentandu-le drept represalii la loviturile saudite pe situri civile din Yemen. Coalitia condusa de Arabia Saudita a anuntat (joi, 24 decembrie) interceptarea unei rachete balistice lansate din Yemen spre Provincia de Est, fara victime. Fluxul de export de titei nu a fost afectat confirmat.",
+          "body": "UKMTO a raportat un petrolier aflat la ancora la circa 22 de mile marine nord de Sohar (Oman) lovit de un 'proiectil neidentificat' (07:00 GMT), cu 'mai multi' raniti (cifra necomunicata), plus un remorcher lovit langa Shinas. Iranul (IRNA/armata) a revendicat patru noi petroliere incendiate de mine in 'zona restrictionata' la est de Hormuz, ridicand totalul la 11 nave in doua zile; Gardienii Revolutiei (IRGC) au revendicat separat trei petroliere explodate. Expertii de securitate maritima si asociatiile armatorilor inclina spre drone sau rachete, nu mine. Nicio revendicare izolabila. Ruta ramane critica pentru comertul european (coridorul India - Orientul Mijlociu - Europa).",
+          "sources": [
+            {
+              "name": "Asharq Al-Awsat",
+              "url": "https://aawsat.com/%D8%B4%D8%A4%D9%88%D9%86-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9/5356341"
+            },
+            {
+              "name": "The New Arab",
+              "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza"
+            }
+          ]
+        },
+        {
+          "title": "IRGC revendica distrugerea unei nave-drona SUA si doborarea unei drone MQ-9; CENTCOM a dezactivat un petrolier",
+          "date": "24 dec",
+          "body": "Gardienii Revolutiei au revendicat distrugerea unei nave-drona americane (a patra) in stramtoarea Hormuz si doborarea unei drone MQ-9 deasupra portului Jask - revendicari neconfirmate independent. Anterior, CENTCOM anuntase (22 decembrie) ca aviatia americana a dezactivat petrolierul sub pavilion panamez 'Ken G' in Golful Oman, fara victime. Apararea aeriana a Kuweitului a interceptat atacuri cu drone.",
+          "sources": [
+            {
+              "name": "Asharq Al-Awsat",
+              "url": "https://aawsat.com/%D8%B4%D8%A4%D9%88%D9%86-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9/5356341"
+            },
+            {
+              "name": "Al Jazeera (arabic)",
+              "url": "https://www.aljazeera.net/news/liveblog/2026/12/24"
+            }
+          ]
+        },
+        {
+          "title": "Houthii revendica atacuri pe energia saudita (Shedgum, Riyadh, Yanbu); fara impact pe export",
+          "date": "24 dec",
+          "body": "Houthii au revendicat un atac asupra uzinei de gaz Shedgum (Provincia de Est a Arabiei Saudite), plus tinte energetice la Riyadh si la rafinaria de la Yanbu. Coalitia condusa de Arabia Saudita a raportat interceptarea unei rachete balistice spre est si doborarea mai multor drone, fara victime. Fluxul de export de titei nu a fost afectat confirmat.",
           "sources": [
             {
               "name": "Euronews Arabic",
               "url": "https://arabic.euronews.com/2026/12/24/houthis-claim-attacks-on-oil-and-power-facilities-in-saudi-arabia"
-            },
-            {
-              "name": "Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
             }
           ]
         }
@@ -302,20 +306,48 @@ const DATA = {
     },
     {
       "id": "sua-israel",
-      "title": "SUA - Israel - Iran: Trump exclude o lovitura imediata, pastreaza termenul din ianuarie",
+      "title": "SUA - Israel - Iran: alinierea se operationalizeaza",
       "items": [
         {
-          "title": "Trump: 'nu cautam nimic imediat' pe Iran; decizie la termenul din ianuarie",
-          "date": "23 dec",
-          "body": "Reiterand linia de la intalnirea cu premierul Eisenkot (Mar-a-Lago, 22 decembrie), presedintele Trump a spus ca nu are un plan imediat de lovire a Iranului ('nu cautam nimic imediat') si ca va decide la termenul anuntat pentru ianuarie daca Iranul nu va 'practic capitula'. Declaratiile au temperat prima de risc din piata petrolului.",
+          "title": "Eisenkot pregateste o campanie militara de sprijin al blocadei navale SUA; grup strategic comun si 'linii rosii'",
+          "date": "24 dec",
+          "body": "Potrivit Channel 12, premierul Eisenkot a comunicat cabinetului de securitate - dupa consultari la sediul Mossad in aceeasi zi - ca Israelul pregateste o campanie militara in sprijinul blocadei navale americane asupra Iranului. Eisenkot si Trump au convenit un grup de lucru strategic comun (consilierul pentru securitate nationala Nitzan Alon conduce partea israeliana). Se raporteaza si trei 'linii rosii' convenite pe Iran: dezvoltarea de arme chimice sau focoase si imbogatirea uraniului la 90%. Eisenkot a aratat ca presiunea economica singura nu opreste Iranul cat timp acesta pastreaza circa 440 kg de uraniu inalt imbogatit.",
           "sources": [
             {
-              "name": "invezz",
-              "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
+              "name": "Iran International",
+              "url": "https://www.iranintl.com/en/202612244290"
             },
             {
-              "name": "Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
+              "name": "Jerusalem Post",
+              "url": "http://www.jpost.com/israel-news/2026-12-25/live-updates-919344"
+            }
+          ]
+        },
+        {
+          "title": "Trump: SUA ar putea lua masuri militare suplimentare daca Iranul nu-si schimba comportamentul",
+          "date": "24 dec",
+          "body": "Presedintele Trump a avertizat ca SUA ar putea intreprinde actiuni militare suplimentare daca Iranul nu-si schimba comportamentul, spunand ca 'Iranul a ajuns la capatul drumului'. A afirmat si ca transporturile americane de petrol prin Hormuz depasesc nivelurile dinainte de razboi.",
+          "sources": [
+            {
+              "name": "Al Jazeera (arabic)",
+              "url": "https://www.aljazeera.net/news/liveblog/2026/12/24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa-iran",
+      "title": "Europa - Iran",
+      "items": [
+        {
+          "title": "Macron condamna actele ostile iraniene impotriva Frantei (convorbire cu Pezeshkian)",
+          "date": "24 dec",
+          "body": "Intr-o convorbire telefonica, presedintele Macron a reiterat condamnarea Frantei fata de 'acte ostile' comise de Iran impotriva Frantei, a cerut medierea regionala ca unica solutie si accesul inspectorilor AIEA in instalatiile iraniene. Presedintele Pezeshkian a sustinut ca razboiul este 'ilegal', dus de SUA si Israel, si ca nu poate exista dialog constructiv in logica 'nici razboi, nici pace'. Este primul semnal public al unui stat major al UE care leaga direct Iranul de acte ostile pe propriul teritoriu in actualul ciclu.",
+          "sources": [
+            {
+              "name": "Al Jazeera (arabic)",
+              "url": "https://www.aljazeera.net/news/liveblog/2026/12/24"
             }
           ]
         }
@@ -326,57 +358,34 @@ const DATA = {
       "title": "Gaza - Cisiordania",
       "items": [
         {
-          "title": "General israelian din Cisiordania admite ca armata nu reuseste sa opreasca atacurile colonistilor",
+          "title": "Lovitura israeliana peste noapte in sudul Gazei: doi morti; bilant cumulat de la instalarea guvernului",
           "date": "24 dec",
-          "body": "Un comandant militar israelian de rang inalt din Cisiordania a recunoscut ca armata nu reuseste sa opreasca atacurile colonistilor asupra palestinienilor (Times of Israel). Separat, ONU a raportat ca atacurile colonistilor in Cisiordania au atins un nivel record in 2026. Un adolescent de 16 ani a fost impuscat mortal de forte israeliene in Cisiordania.",
+          "body": "O lovitura israeliana peste noapte asupra unei case din sudul Fasiei a ucis un sot si o sotie si a ranit alte doua persoane (oficiali ai Spitalului Nasser); armata israeliana a declarat ca a lovit un membru Hamas, fara a confirma daca tinta a fost ucisa. Ministerul Sanatatii din Gaza raporteaza cel putin 60 de morti de la instalarea guvernului Eisenkot (10 decembrie) si cel putin 1.820 de la armistitiul din octombrie 2025. Se raporteaza o Forta Internationala de Stabilizare pregatita sa se desfasoare pana la finalul lunii februarie.",
           "sources": [
             {
-              "name": "Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
+              "name": "The New Arab",
+              "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza"
             },
             {
-              "name": "SANA",
-              "url": "https://sana.sy/en/middle-east/2371151/"
-            }
-          ]
-        },
-        {
-          "title": "Lovituri zilnice in Gaza sub armistitiu, bilant divergent",
-          "date": "23 dec",
-          "body": "Lovituri israeliene punctuale sub armistitiu de-a lungul 'Liniei Galbene'; bilantul zilei este divergent - de la trei-cinci morti (Washington Post, relatari de agentii) pana la cel putin 12 (surse palestiniene) -, in ceata informationala, de confirmat cu bilantul oficial.",
-          "sources": [
-            {
-              "name": "Washington Post",
-              "url": "https://washingtonpost.com/business/2026/12/23/mideast-lebanon-hezbollah-israel-23-december-2026/5129356c-feab-11f1-80de-af242cb53285_story.html"
-            },
-            {
-              "name": "IMEMC",
-              "url": "https://imemc.org/article/israeli-strikes-kill-at-least-12-palestinians-in-gaza/"
+              "name": "Asharq Al-Awsat (en)",
+              "url": "https://english.aawsat.com/arab-world/5356418-israeli-strike-kills-2-gaza"
             }
           ]
         }
       ]
     },
     {
-      "id": "liban-undof",
-      "title": "Israel - Liban - UNDOF: enforcement si tensiune cu ONU",
+      "id": "liban",
+      "title": "Israel - Liban",
       "items": [
         {
-          "title": "Israel semnaleaza schimbarea regulilor de angajament in Siria dupa uciderea a patru pacificatori nepalezi",
-          "date": "context 18-21 dec",
-          "body": "Dupa uciderea, saptamana trecuta, a patru pacificatori nepalezi ai fortei UNDOF printr-un obuz israelian ratacit, intr-o pozitie ONU din zona-tampon a Inaltimilor Golan, presedintele Herzog si-a asumat 'responsabilitatea deplina' (21 decembrie, intalnire cu ministrul de externe nepalez), evenimentul fiind in ancheta. In Liban, nu a fost izolabila o lovitura israeliana majora noua 23-24 decembrie; ministrul apararii Liberman a reiterat (21 decembrie) ca UNIFIL 'colaboreaza cu Hezbollah' si a exclus prelungirea mandatului (expira 31 decembrie, Rezolutia 2844).",
+          "title": "Hezbollah suspenda protestele 24-25 decembrie; fara lovitura israeliana noua majora",
+          "date": "24 dec",
+          "body": "Hezbollah a anuntat suspendarea protestelor pe 24 si 25 decembrie (incepute la 1 decembrie impotriva planului de dezarmare; miercuri blocasera artere majore din Beirut). Lucratorii municipali din Beirut au reconstruit pomul de Craciun incendiat in Piata Martirilor (Hezbollah neaga implicarea sustinatorilor). Nu a fost izolabila o lovitura israeliana majora noua pe 24 decembrie; lichidarea UNIFIL (Rezolutia 2844) curge spre expirarea mandatului la 31 decembrie.",
           "sources": [
             {
-              "name": "Times of Israel",
-              "url": "https://www.timesofisrael.com/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/"
-            },
-            {
-              "name": "JNS",
-              "url": "https://www.jns.org/news/israel-news/4-nepalese-peacekeepers-killed-by-errant-idf-shell-un-says"
-            },
-            {
-              "name": "UN Peacekeeping",
-              "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
+              "name": "The New Arab",
+              "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza"
             }
           ]
         }
@@ -387,25 +396,21 @@ const DATA = {
       "title": "Economic - piete",
       "items": [
         {
-          "title": "Titeiul se retrage spre ~90 USD; sekelul se intareste usor, TA-35 revine",
-          "date": "23-24 dec",
-          "body": "Brent s-a retras spre ~90 USD (90,34 USD, -0,3% la 24 decembrie dimineata; inchidere ~90,65 pe 23 decembrie, dupa un recul de peste 3%), de la varful de ~93,90 (decontare 22 decembrie), dupa ce Trump a exclus o lovitura imediata pe Iran; WTI ~81-82 USD. Cursul reprezentativ al Bancii Israelului a coborat la 3,3080 lei/dolar (23 decembrie), cu sekelul usor intarit fata de 3,333 (22 decembrie). Indicele TA-35 a inchis la 4.234,02 puncte (+0,14%), cu bancile in urcare (+1,7%); rata de politica monetara ramane 3,25% (urmatoarea decizie, 4 ianuarie). Sam Altman (OpenAI) este asteptat in vizita in Israel in ianuarie, pentru legaturi cu sectorul high-tech.",
+          "title": "Titeiul in jur de 90 USD; sekelul practic stabil; tehnologia in slabire la Tel Aviv",
+          "date": "24 dec",
+          "body": "Brent a ramas in jur de 90 USD (decontare de referinta ~89,70 USD; WTI ~82 USD), cu prima de risc Hormuz temperata de perspectiva unei supraoferte in 2027 si de linia presedintelui Trump. Cursurile reprezentative ale Bancii Israelului (24 decembrie): 3,3090 lei/dolar (sekel practic stabil) si 3,5368 lei/euro. Sedinta de la Bursa din Tel Aviv a fost mixta, cu indicii de tehnologie in slabire (reper: inchiderea de pe 23 decembrie in jurul a 4.234 puncte). Rata de politica monetara ramane 3,25% (urmatoarea decizie, 4 ianuarie). Sam Altman (OpenAI) este asteptat in vizita in Israel in ianuarie.",
           "sources": [
             {
-              "name": "Euronews Arabic",
-              "url": "https://arabic.euronews.com/2026/12/24/houthis-claim-attacks-on-oil-and-power-facilities-in-saudi-arabia"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://il.investing.com/news/stock-market-news/article-1065162"
+              "name": "newsquawk",
+              "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-028-lower-at-usd-8201bbl-brent-g7-settles-usd-105-lower-at-usd-8970bbl"
             },
             {
               "name": "mivzaklive",
-              "url": "https://www.mivzaklive.co.il/archives/1023564"
+              "url": "https://www.mivzaklive.co.il/archives/1024097"
             },
             {
-              "name": "TheMarker",
-              "url": "https://www.themarker.com/markets/2026-12-23/ty-article-live/000001a2-a1cc-dcd0-adbf-bddd96920000"
+              "name": "Investing.com",
+              "url": "https://il.investing.com/news/stock-market-news/article-1064477"
             }
           ]
         }
@@ -416,26 +421,27 @@ const DATA = {
       "title": "Politica interna Israel",
       "items": [
         {
-          "title": "Eisenkot: fara planuri imediate de a aduce Ra'am in coalitie, 'pentru a tempera tensiunile'",
-          "date": "24 dec",
-          "body": "Premierul Eisenkot ar fi spus in privat ca nu are planuri pe termen scurt de a aduce partidul Ra'am (Mansour Abbas) in coalitie, pentru a 'tempera tensiunile' create de proteste (Channel 13). Protestele de dreapta, pro-Netanyahu, continua nocturn de la investirea guvernului (10 decembrie), unele cu violente. Guvernul minoritar nu a pierdut inca un vot-test.",
+          "title": "Protestele continua; Eisenkot la Mossad; Shin Bet investigheaza o posibila implicare iraniana",
+          "date": "24-25 dec",
+          "body": "Protestele de dreapta, pro-Netanyahu, au continuat nocturn (politie desfasurata la 51 de locatii joi seara; 13 arestari la Ierusalim; un sofer din Rehovot a scos o arma la protestatari). Premierul Eisenkot a efectuat prima vizita la Mossad in calitate de premier. Ministrul apararii desemnat, Liberman, preseaza detentiile administrative ale extremistilor evrei, dar seful Shin Bet (Zini) tergiverseaza. Shin Bet investigheaza o posibila implicare iraniana in apeluri fabricate de protest la domiciliul deputatului Ahmad Tibi. 28 de organizatii israeliene pentru drepturi au cerut anchete penale pentru incitare anti-araba din partea politicienilor. Guvernul minoritar nu a pierdut inca un vot-test.",
           "sources": [
             {
-              "name": "Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
+              "name": "Jerusalem Post",
+              "url": "http://www.jpost.com/israel-news/2026-12-25/live-updates-919344"
             }
           ]
         }
       ]
     }
   ],
-  "vector": "SUA-Israel: aliniere confirmata, fara escaladare pe Iran; Trump amana decizia la termenul din ianuarie. Iran-Golf: escaladare pe intentie si geografie (noi petroliere lovite in apele irakiene, a treia nava LNG qatareza, revendicari houthi pe Riyadh/Yanbu), dar dezescaladare pe pret (Brent retras spre ~90 USD); fluxul de export neintrerupt. Israel-Liban: lichidare esalonata UNIFIL dupa Rezolutia 2844, cu enforcement israelian continuu si tensiune cu ONU dupa uciderea pacificatorilor UNDOF. Gaza: lovituri punctuale sub armistitiu; presiune pe violenta colonistilor in Cisiordania. Intern: tensiune politica ridicata pe fondul protestelor.",
+  "vector": "Iran-Golf: escaladare pe geografie (campania maritima s-a extins in Golful Oman, la Sohar, cu raniti, iar pe uscat au avut loc lovituri pe filiera iraniana in Irak - Jurf al-Nasr si Dhi Qar), dar dezescaladare pe pret (Brent in jur de 90 USD); fluxul de export neintrerupt formal. SUA-Israel: aliniere operationalizata - Eisenkot pregateste o campanie de sprijin al blocadei si convine un grup strategic comun. Europa-Iran: Franta condamna direct actele ostile iraniene. Israel-Liban: lichidare esalonata UNIFIL spre 31 decembrie, cu o pauza tactica a protestelor Hezbollah. Gaza: lovituri punctuale sub armistitiu. Intern: tensiune politica ridicata pe fondul protestelor.",
   "delta": [
-    "Iran-Golf: campania maritima s-a adancit - doua noi petroliere lovite in apele irakiene (Basra, 23 dec) si o a treia nava LNG qatareza ('Al Shamal') lovita de un proiectil neidentificat; Egiptul a condamnat, iar Iordania a atribuit atacul Iranului (prima atribuire explicita a unui stat arab).",
-    "Pret: Brent s-a retras de la varful de ~93,90 USD (22 dec) spre ~90 USD (24 dec), dupa ce Trump a exclus o lovitura imediata pe Iran si a amanat decizia pentru ianuarie.",
-    "Economic: cursul USD/ILS a coborat la 3,3080 (sekel usor intarit fata de 3,333), iar TA-35 a revenit la 4.234,02 (+0,14%).",
-    "UNDOF: dupa uciderea a patru pacificatori nepalezi in zona-tampon din Golan, presedintele Herzog si-a asumat 'responsabilitatea deplina' (21 dec); evenimentul este in ancheta.",
-    "Cisiordania: un general israelian a admis ca armata nu reuseste sa opreasca atacurile colonistilor; ONU raporteaza un nivel record in 2026."
+    "Teatru nou - Irak terestru: conflictul pe filiera iraniana a trecut de la maritim la lovituri terestre in Irak (Jurf al-Nasr, cel putin cinci morti, si Dhi Qar), al doilea atac in 48 de ore.",
+    "SUA-Israel - de la aliniere la operationalizare: Eisenkot anunta pregatirea unei campanii militare de sprijin al blocadei navale americane si convine un grup strategic comun; se raporteaza trei 'linii rosii' pe Iran.",
+    "Europa-Iran: presedintele Macron condamna direct actele ostile iraniene impotriva Frantei - prima intrare a unui stat major al UE in aceasta logica in actualul ciclu.",
+    "Oman: pentru prima data in campania maritima recenta, un petrolier la ancora a fost lovit langa Sohar cu raniti confirmati, nu doar avarii materiale.",
+    "Pret: Brent s-a stabilizat in jur de 90 USD (de la varful de ~93,90 din 22 decembrie), confirmand decuplarea pretului de escaladarea geografica.",
+    "Liban: Hezbollah a suspendat protestele pe 24-25 decembrie; fara lovitura israeliana noua majora."
   ],
   "calendar": [
     {
@@ -451,12 +457,12 @@ const DATA = {
       "event": "Decizia de politica monetara a Bancii Israelului (in prezent 3,25%)"
     },
     {
-      "date": "ianuarie 2027",
-      "event": "Termenul anuntat de Trump pe dosarul nuclear iranian; vizita asteptata a lui Sam Altman in Israel"
-    },
-    {
       "date": "~9 ian 2027",
       "event": "Reper: revizuirea activitatii colonistilor, la 30 de zile de la investirea guvernului Eisenkot"
+    },
+    {
+      "date": "ianuarie 2027",
+      "event": "Termenul anuntat de Trump pe dosarul nuclear iranian; vizita asteptata a lui Sam Altman in Israel"
     },
     {
       "date": "31 mar 2027",
@@ -464,7 +470,7 @@ const DATA = {
     }
   ],
   "demnitari": "Nicio schimbare de demnitar de stat confirmata in ultimele 24 de ore in statele monitorizate. (La ONU, Catherine Pollard preia interimatul la Secretariatul General de la 1 ianuarie pana la 28 februarie.)",
-  "sourceCount": 16
+  "sourceCount": 15
 };
 /* BRIEFING_DATA_END */
 render(DATA);

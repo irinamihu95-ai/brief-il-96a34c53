@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Israel în lume - relații externe și economie</title>
+<style>
+  :root{
+    --bg:#0f1420; --card:#171e2e; --card2:#1c2438; --text:#e8ecf4; --muted:#8fa0bd;
+    --accent:#4f8cff; --gold:#d4a94e; --red:#e05252; --green:#4ec98a; --border:#26314a;
+    --flag-bg:#3a2f1a; --flag-tx:#e3c37a;
+  }
+  @media (prefers-color-scheme: light){
+    :root{--bg:#f4f6fa; --card:#ffffff; --card2:#eef2f8; --text:#1a2233; --muted:#5c6b85;
+    --border:#dde4ef; --flag-bg:#fdf3dc; --flag-tx:#8a6d1f;}
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{background:var(--bg); color:var(--text); font-family:-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.55; padding-bottom:60px}
+  .wrap{max-width:860px; margin:0 auto; padding:0 18px}
+  header{padding:34px 0 18px; border-bottom:1px solid var(--border); margin-bottom:22px}
+  header h1{font-size:1.45rem; font-weight:700; letter-spacing:.2px}
+  header h1 span{color:var(--gold)}
+  .meta{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; font-size:.85rem; color:var(--muted)}
+  .badge{background:var(--card2); border:1px solid var(--border); border-radius:20px; padding:3px 12px}
+  .badge.run{color:var(--accent); border-color:var(--accent)}
+  #n2{margin-bottom:20px}
+  .n2-ok{background:var(--card); border:1px solid var(--green); border-left:4px solid var(--green); border-radius:10px; padding:12px 16px; font-size:.92rem}
+  .n2-alert{background:var(--card); border:1px solid var(--red); border-left:4px solid var(--red); border-radius:10px; padding:14px 16px; margin-bottom:10px}
+  .n2-alert h3{color:var(--red); font-size:1rem; margin-bottom:6px}
+  details{background:var(--card); border:1px solid var(--border); border-radius:12px; margin-bottom:12px; overflow:hidden}
+  summary{cursor:pointer; padding:15px 18px; font-weight:650; font-size:1.02rem; list-style:none; display:flex; justify-content:space-between; align-items:center; user-select:none}
+  summary::-webkit-details-marker{display:none}
+  summary .count{font-size:.78rem; color:var(--muted); background:var(--card2); border-radius:14px; padding:2px 10px}
+  summary::after{content:"▾"; color:var(--muted); margin-left:10px; transition:transform .2s}
+  details[open] summary::after{transform:rotate(180deg)}
+  .item{padding:14px 18px; border-top:1px solid var(--border)}
+  .item h4{font-size:.98rem; margin-bottom:5px}
+  .item .date{color:var(--gold); font-size:.8rem; font-weight:600; text-transform:uppercase; letter-spacing:.4px}
+  .flag{display:inline-block; background:var(--flag-bg); color:var(--flag-tx); font-size:.74rem; border-radius:5px; padding:1px 8px; margin-left:8px; vertical-align:middle}
+  .item p{font-size:.92rem; color:var(--text); opacity:.92; margin-top:6px}
+  .srcs{margin-top:8px; font-size:.82rem}
+  .srcs a{color:var(--accent); text-decoration:none; margin-right:12px}
+  .srcs a:hover{text-decoration:underline}
+  .block{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin-bottom:12px}
+  .block h3{font-size:.85rem; text-transform:uppercase; letter-spacing:.8px; color:var(--muted); margin-bottom:10px}
+  .delta li{margin:0 0 8px 18px; font-size:.92rem}
+  .delta li::marker{color:var(--accent)}
+  .cal{display:grid; gap:0}
+  .cal-row{display:flex; gap:14px; padding:8px 0; border-bottom:1px dashed var(--border); font-size:.9rem}
+  .cal-row:last-child{border-bottom:none}
+  .cal-date{min-width:105px; color:var(--gold); font-weight:650; font-size:.84rem}
+  footer{margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:.78rem; color:var(--muted)}
+  #err{display:none; background:var(--card); border:1px solid var(--red); border-radius:10px; padding:14px; margin:20px 0}
+  #map{height:500px; border-radius:10px; border:1px solid var(--border); background:var(--bg)}
+  .leaflet-container{font-family:inherit; background:var(--bg)}
+  .leaflet-popup-content-wrapper, .leaflet-popup-tip{background:var(--card2); color:var(--text); border:1px solid var(--border); box-shadow:0 6px 22px rgba(0,0,0,.45)}
+  .leaflet-popup-content{margin:12px 14px; font-size:.84rem; line-height:1.55}
+  .leaflet-popup-content a{color:var(--accent)}
+  .leaflet-popup-close-button{color:var(--muted) !important}
+  .leaflet-tooltip{background:var(--card2); color:var(--text); border:1px solid var(--border); box-shadow:none; font-size:.75rem; padding:2px 8px; border-radius:6px}
+  .leaflet-tooltip-top:before{border-top-color:var(--border)}
+  .leaflet-bar a{background:var(--card2); color:var(--text); border-color:var(--border)}
+  .leaflet-control-scale-line{background:rgba(23,30,46,.7); color:var(--text); border-color:var(--muted)}
+  .map-chip{background:var(--card); border:1px solid var(--border); border-radius:8px; padding:6px 10px; font-size:.7rem; line-height:1.45; color:var(--muted); box-shadow:0 2px 10px rgba(0,0,0,.3)}
+  .map-chip b{color:var(--text); font-size:.72rem; letter-spacing:.5px}
+  .map-chip .lrow{display:flex; align-items:center; gap:6px; margin-top:2px}
+  .map-chip .dot{width:9px; height:9px; border-radius:50%; border:1.5px solid #fff; flex:none}
+  .map-chip .ring{width:11px; height:11px; border-radius:50%; border:1.5px dashed var(--muted); flex:none}
+  .ev-glow{filter:drop-shadow(0 0 5px rgba(232,236,244,.55))}
+  .map-legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:10px; font-size:.8rem; color:var(--muted)}
+  .map-legend span::before{content:"●"; margin-right:5px}
+  .lg-sua::before{color:#4f8cff} .lg-iran::before{color:#e05252} .lg-disp::before{color:#d4a94e}
+  .map-note{margin-top:6px; font-size:.75rem; color:var(--muted)}
+  .map-ctrl{display:flex; align-items:center; gap:12px; margin-top:12px; flex-wrap:wrap}
+  .map-ctrl input[type=range]{flex:1; min-width:180px; accent-color:var(--accent)}
+  .map-ctrl button{background:var(--card2); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:4px 14px; cursor:pointer; font-size:.85rem}
+  .map-ctrl button:hover{border-color:var(--accent)}
+  #tl-label{font-size:.82rem; color:var(--gold); font-weight:600; min-width:150px}
+  .map-toggle{display:flex; align-items:center; gap:6px; font-size:.82rem; color:var(--muted); cursor:pointer; user-select:none}
+  .map-toggle input{accent-color:var(--green)}
+  .lg-en::before{color:#4ec98a; content:"◆"; margin-right:5px}
+  .en-ico{color:#4ec98a; font-size:15px; line-height:16px; text-align:center; text-shadow:0 0 3px rgba(0,0,0,.5)}
+  .map-filters{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+  .map-filters label{display:flex; align-items:center; gap:5px; font-size:.8rem; color:var(--text); background:var(--card2); border:1px solid var(--border); border-radius:16px; padding:3px 12px; cursor:pointer; user-select:none}
+  .map-filters label:has(input:not(:checked)){opacity:.45}
+  .map-filters input{accent-color:var(--accent)}
+  .cat-chip{display:inline-block; background:var(--card2); border:1px solid var(--border); border-radius:4px; padding:0 6px; font-size:.7rem; margin-right:4px; color:var(--muted)}
+  #intensity{display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:12px; padding:0 2px}
+  #intensity .ibar{flex:1; display:flex; flex-direction:column-reverse; min-height:2px; cursor:pointer; opacity:.95; position:relative; border-radius:2px 2px 0 0; overflow:visible}
+  #intensity .ibar .iseg{width:100%; flex:none}
+  #intensity .ibar .iseg:last-child{border-radius:2px 2px 0 0}
+  #intensity .ibar.future{opacity:.18}
+  #intensity .ibar.today{outline:2px solid var(--gold); outline-offset:1px}
+  #intensity .ibar:hover::after{content:attr(data-tip); position:absolute; bottom:calc(100% + 4px); left:50%; transform:translateX(-50%); background:var(--card2); border:1px solid var(--border); border-radius:6px; padding:2px 8px; font-size:.7rem; white-space:nowrap; z-index:1000; color:var(--text)}
+  .ind-row{display:flex; gap:14px; padding:6px 0; border-bottom:1px dashed var(--border); font-size:.88rem; align-items:baseline}
+  .ind-row:last-child{border-bottom:none}
+  .ind-name{min-width:150px; color:var(--muted); font-size:.82rem}
+  .ind-val{font-weight:650; color:var(--gold)}
+  .ind-delta{font-size:.78rem; color:var(--muted)}
+  .spark{margin-left:auto}
+  .streaks{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px}
+  .streak{background:var(--card); border:1px solid var(--border); border-left:3px solid var(--gold); border-radius:10px; padding:8px 14px; min-width:120px}
+  .streak b{display:block; font-size:1.5rem; font-weight:700; color:var(--gold); line-height:1}
+  .streak span{font-size:.76rem; color:var(--muted); display:block; margin-top:3px}
+  .streak .asof{color:var(--accent); opacity:.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Israel în lume <span>relații externe și economie</span></h1>
+    <div class="meta">
+      <span class="badge run" id="m-run">…</span>
+      <span class="badge" id="m-time">…</span>
+      <span class="badge" id="m-src">…</span>
+      <span class="badge" id="m-next">…</span>
+    </div>
+  </header>
+
+  <div style="background:var(--card2);border:1px solid var(--gold);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.85rem">Snapshot de arhivă - starea paginii la 2026-12-28T10:30:00+02:00. <a href="../" style="color:var(--accent)">Versiunea curentă</a> · <a href="./" style="color:var(--accent)">Toată arhiva</a></div>
+  <div id="err">Datele nu au putut fi încărcate. Reîncearcă mai târziu.</div>
+  <div class="block"><h3>Pe scurt</h3><p id="summary" style="font-size:.93rem"></p></div>
+  <div id="sections"></div>
+
+  <div class="block"><h3>Ce s-a schimbat față de ziua anterioară</h3><ul class="delta" id="delta"></ul></div>
+  <div class="block"><h3>Calendar - următoarele termene</h3><div class="cal" id="calendar"></div></div>
+
+  <div class="block">
+    <h3>Metodologie și limite</h3>
+    <div style="font-size:.85rem; color:var(--muted); line-height:1.6">
+      <p style="margin-bottom:8px"><b style="color:var(--text)">Ce este.</b> Monitorizare compilată exclusiv din surse deschise despre relațiile externe ale Israelului (Uniunea Europeană și statele membre, Europa din afara UE, Iordania, Egipt și procesul de normalizare, America Latină, formatul Grecia-Cipru-Israel) și despre economia israeliană și proiectele economice regionale. Nu conține informații nepublice și nu reprezintă poziția vreunei instituții.</p>
+      <p style="margin-bottom:8px"><b style="color:var(--text)">Cum se verifică.</b> Fiecare item are sursa cu link. Cifrele importante cer două surse independente sau marcajul „o singură sursă”. Declarațiile oficiale sunt redate ca poziții ale celor care le fac.</p>
+      <p><b style="color:var(--text)">Ritm și limite.</b> O actualizare pe zi, dimineața (ora Israelului). Antetul arată momentul generării. Compilația este generată automat și poate conține erori; pentru decizii, consultați sursele din linkuri. Arhiva păstrează un snapshot pe zi.</p>
+    </div>
+  </div>
+
+  <footer>
+    Compilat exclusiv din surse publice. Nu reprezintă o poziție oficială a vreunei instituții. Actualizat zilnic.
+    · <a href="arhiva/" style="color:var(--accent); text-decoration:none">Arhivă zilnică</a>
+  </footer>
+</div>
+
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(d){
+  try{
+  const fmt = new Intl.DateTimeFormat('ro-RO',{dateStyle:'long',timeStyle:'short',timeZone:'Asia/Jerusalem'});
+  document.getElementById('m-run').textContent = 'Actualizare zilnică';
+  document.getElementById('m-time').textContent = 'Generat: ' + fmt.format(new Date(d.generatedAt));
+  document.getElementById('m-src').textContent = 'Surse: ' + (d.sourceCount ?? '-');
+  document.getElementById('m-next').textContent = d.nextRun ? 'Următoarea actualizare: ' + fmt.format(new Date(d.nextRun)) : '';
+  document.getElementById('summary').textContent = d.runType || '-';
+  document.getElementById('sections').innerHTML = (d.sections||[]).map((sec,i) =>
+    `<details ${i<3?'open':''}><summary>${esc(sec.title)}<span class="count">${(sec.items||[]).length}</span></summary>
+     ${(sec.items||[]).map(it => `
+       <div class="item">
+         <span class="date">${esc(it.date)}</span>${it.flag?`<span class="flag">${esc(it.flag)}</span>`:''}
+         <h4>${esc(it.title)}</h4>
+         <p>${esc(it.body)}</p>
+         <div class="srcs">${(it.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</div>
+       </div>`).join('') || '<div class="item"><p>Fără evoluții noi.</p></div>'}
+    </details>`).join('');
+  document.getElementById('delta').innerHTML = (d.delta||[]).map(x=>`<li>${esc(x)}</li>`).join('') || '<li>Fără schimbări semnificative.</li>';
+  document.getElementById('calendar').innerHTML = (d.calendar||[]).map(c=>
+    `<div class="cal-row"><span class="cal-date">${esc(c.date)}</span><span>${esc(c.event)}</span></div>`).join('') || '<div class="cal-row">-</div>';
+  }catch(e){ document.getElementById('err').style.display='block'; }
+}
+/* BRIEFING_DATA_START - rulările automate înlocuiesc blocul dintre marcaje */
+const DATA = {
+  "generatedAt": "2026-12-28T10:30:00+02:00",
+  "runType": "Guvernatorul Băncii Israelului, Amir Yaron, și-a anunțat la 27 decembrie plecarea din funcție; rămâne cel mult până la sfârșitul lui martie 2027, iar următoarea decizie de dobândă este programată la 4 ianuarie. Pe relațiile externe, ultimele 24 de ore nu au adus contacte oficiale noi cu statele urmărite; în Spania au început consultările pentru investitura noului guvern. Termenele de la 31 decembrie (zborurile companiilor marocane, acordul de gaze Tamar-Egipt) nu au primit confirmări publice.",
+  "nextRun": "2026-12-29T08:44:00+02:00",
+  "sections": [
+    {
+      "id": "ue",
+      "title": "Uniunea Europeană și statele membre",
+      "items": [
+        {
+          "title": "Spania: au început consultările pentru investitura noului guvern",
+          "date": "28.12.2026",
+          "body": "Regele Felipe al VI-lea primește la 28 și 29 decembrie reprezentanții grupurilor parlamentare; liderul PP, Alberto Núñez Feijóo, închide runda marți, 29 decembrie, la ora 12:00. Ședința de investitură este vizată pentru săptămâna care începe la 11 ianuarie, înaintea Consiliului European din 21 ianuarie. Revenirea șefului misiunii israeliene la Madrid, anunțată la 13 decembrie, nu are încă dată.",
+          "sources": [
+            {
+              "name": "ESdiario",
+              "url": "https://www.esdiario.com/nacional/261223/206479/rey-activa-cuenta-atras-investidura-feijoo-hay-fecha-ronda-consultas.html"
+            },
+            {
+              "name": "Vozpópuli",
+              "url": "https://www.vozpopuli.com/espana/politica/felipe-vi-convoca-a-los-partidos-politicos-a-la-ronda-de-consultas-para-la-investidura-el-28-y-29-de-diciembre-en-zarzuela.html"
+            },
+            {
+              "name": "Moncloa.com",
+              "url": "https://www.moncloa.com/2026/12/24/investidura-feijoo-consultas-felipe-vi-3493072/"
+            }
+          ]
+        },
+        {
+          "title": "Lituania preia la 1 ianuarie președinția Consiliului UE",
+          "date": "01.01.2027 (program anunțat la 10.12.2026)",
+          "body": "Lituania preia președinția de la Irlanda pentru perioada ianuarie-iunie 2027, urmată de Grecia. Prioritățile anunțate sunt extinderea UE, apărarea, competitivitatea și următorul cadru financiar multianual; Orientul Mijlociu nu figurează printre prioritățile declarate.",
+          "sources": [
+            {
+              "name": "LRT",
+              "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+            },
+            {
+              "name": "Evropeiska Pravda",
+              "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251867/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "title": "Europa din afara UE",
+      "items": [
+        {
+          "title": "Elveția: ambasadorul în Israel devine secretar de stat la Departamentul Federal al Afacerilor Externe",
+          "date": "18.12.2026",
+          "body": "Consiliul Federal l-a numit pe Simon Geissbühler, ambasadorul Elveției în Israel din august 2024, secretar de stat; el îi va succeda lui Alexandre Fasel înainte de vara anului 2027.",
+          "sources": [
+            {
+              "name": "Le Temps",
+              "url": "https://www.letemps.ch/en/switzerland/swiss-ambassador-in-tel-aviv-simon-geissbuhler-becomes-state-secretary-for-foreign-affairs"
+            },
+            {
+              "name": "blue News/Keystone-SDA",
+              "url": "https://www.bluewin.ch/en/news/simon-geissbuhler-to-become-new-state-secretary-at-the-department-of-foreign-affairs-li.3719284"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "normalizare",
+      "title": "Iordania, Egipt și normalizarea",
+      "items": [
+        {
+          "title": "Israel-Maroc: termenul de sfârșit de an pentru zboruri, fără anunț de la Royal Air Maroc",
+          "date": "28.12.2026",
+          "body": "El Al operează zboruri spre Marrakech din 21 decembrie, iar Arkia le reia la 4 ianuarie. Royal Air Maroc nu a anunțat data revenirii pe ruta Casablanca-Tel Aviv; la 21 decembrie, un reprezentant al sectorului citat de presă spunea că revenirea este așteptată în lunile următoare. Până la 28 decembrie nu a fost anunțată public semnarea acordurilor de protecție a investițiilor și de evitare a dublei impuneri.",
+          "sources": [
+            {
+              "name": "Le360",
+              "url": "https://en.le360.ma/economy/direct-flights-between-morocco-and-israel-to-resume-december-21_VIWGWCS7EZFVJBUBQTTE3YB6PU/"
+            },
+            {
+              "name": "World Israel News",
+              "url": "https://worldisraelnews.com/el-al-resumes-flights-to-morocco/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "title": "America Latină",
+      "items": [
+        {
+          "title": "Brazilia: decizia privind invitarea Israelului la învestirea din 5 ianuarie, încă neanunțată",
+          "date": "20.12.2026 (ultima relatare)",
+          "body": "Ceremonia de învestire a președintelui Lula are loc la 5 ianuarie 2027, la Brasília. Presa braziliană relata la 20 decembrie că invitația pentru Israel rămâne în analiză; relatările anterioare despre acceptarea unei invitații sunt contradictorii.",
+          "sources": [
+            {
+              "name": "TV Sim Brasil",
+              "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/12/20/por-que-posse-lula-2027-rompe-tradicao-1-de-janeiro"
+            }
+          ]
+        },
+        {
+          "title": "Argentina: importuri de carne kosher suspendate după o anchetă de certificare",
+          "date": "27.12.2026",
+          "body": "Decesul unui rabin în Argentina a declanșat o anchetă privind certificarea kosher, iar importuri de carne în valoare de milioane au fost suspendate (o singură sursă).",
+          "sources": [
+            {
+              "name": "The Jerusalem Post (liveblog)",
+              "url": "https://www.jpost.com/israel-news/2026-12-27/live-updates-919429"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grcyil",
+      "title": "Trilaterala Grecia-Cipru-Israel",
+      "items": []
+    },
+    {
+      "id": "economie",
+      "title": "Economic și financiar",
+      "items": [
+        {
+          "title": "Guvernatorul Băncii Israelului, Amir Yaron, își anunță plecarea",
+          "date": "27.12.2026",
+          "body": "Amir Yaron, guvernator din decembrie 2018, l-a informat pe premierul Gadi Eisenkot că își încheie mandatul, cu circa doi ani înainte de termen, și că rămâne în funcție, dacă este nevoie, până la sfârșitul lui martie 2027. În scrisoare, el estimează costul războiului la aproape 500 de miliarde de shekeli, recomandă ajustări fiscale de cel puțin 1,75% din PIB, inclusiv majorări de taxe, crearea unui consiliu fiscal și lărgirea bazei de impozitare, și descrie independența băncii centrale drept interes național. Biroul premierului i-a mulțumit pentru apărarea independenței instituției. Presa israeliană vehiculează mai mulți posibili succesori.",
+          "sources": [
+            {
+              "name": "Reuters/U.S. News",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-27/israels-bank-governor-amir-yaron-resigns-statement"
+            },
+            {
+              "name": "Ynet",
+              "url": "https://www.ynet.co.il/economy/article/s1dptfczxl"
+            },
+            {
+              "name": "Mako/N12",
+              "url": "https://www.mako.co.il/news-money/2026_q4/Article-bd8bfed3b87b2a1033.htm"
+            },
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/israel-news/article-919494"
+            }
+          ]
+        },
+        {
+          "title": "Shekelul se depreciază ușor după anunț",
+          "date": "28.12.2026",
+          "body": "La deschiderea pieței valutare, dolarul a urcat cu circa 0,5% față de cursul de referință stabilit joi (3,309 shekeli), la aproximativ 3,325 shekeli; vineri, dolarul se tranzacționa la 3,27 shekeli.",
+          "sources": [
+            {
+              "name": "TheMarker",
+              "url": "https://www.themarker.com/markets/2026-12-28/ty-article-live/000001a2-bb07-da91-afeb-fb9fb17e0000"
+            }
+          ]
+        },
+        {
+          "title": "Banca Israelului: decizia de dobândă din 4 ianuarie, cu prognoză și conferință de presă",
+          "date": "04.01.2027",
+          "body": "Potrivit calendarului oficial, decizia de dobândă se publică la 4 ianuarie, la ora 16:00, împreună cu prognoza macroeconomică a Diviziei de cercetare și o conferință de presă. Dobânda de politică monetară este de 3,25%, după cinci reduceri începând din noiembrie 2025. Reprezentanți ai sectoarelor economice i-au cerut guvernatorului o reducere la această ședință.",
+          "sources": [
+            {
+              "name": "Banca Israelului",
+              "url": "https://boi.org.il/bank-of-israel/2027-2028-interest-rate-dates/"
+            },
+            {
+              "name": "Ynet",
+              "url": "https://www.ynet.co.il/economy/article/ryuosqawql"
+            },
+            {
+              "name": "Channel 14",
+              "url": "https://www.c14.co.il/article/2003440"
+            }
+          ]
+        },
+        {
+          "title": "Comisia de finanțe a Knessetului: noi transferuri de sfârșit de an și dispută cu Departamentul Buget",
+          "date": "27.12.2026",
+          "body": "Comisia, condusă de deputatul Yitzhak Pindrus (Iudaismul Torei Unit), a aprobat circa 2,87 miliarde de shekeli pentru Ministerul Apărării, circa 300 de milioane pentru administrațiile de reconstrucție și 197 de milioane pentru fondul de compensare a impozitului local. În aceeași ședință, președintele comisiei a atacat dur Departamentul Buget al Ministerului Finanțelor pentru poziția acestuia față de proiectul privind recrutarea. Separat, guvernul a prelungit ordinele de mobilizare pentru 152.000 de rezerviști până la 8 februarie 2027.",
+          "sources": [
+            {
+              "name": "Shakuf",
+              "url": "https://shakuf.co.il/66670"
+            },
+            {
+              "name": "Globes",
+              "url": "https://www.globes.co.il/news/article.aspx?did=1001569079"
+            },
+            {
+              "name": "Srugim",
+              "url": "https://www.srugim.co.il/101020156-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%A4%D7%A2%D7%9D-%D7%90%D7%97%D7%A8%D7%95%D7%A0%D7%94-%D7%A9%D7%90%D7%A0%D7%99-%D7%9E%D7%90%D7%A9%D7%A8-%D7%A6%D7%95%D7%95%D7%99%D7%9D"
+            }
+          ]
+        },
+        {
+          "title": "Gaze: termenul din 31 decembrie pentru acordul obligatoriu Tamar-Egipt",
+          "date": "28.12.2026",
+          "body": "Memorandumul neobligatoriu pentru vânzarea a până la 80 de miliarde de metri cubi de gaze din zăcământul Tamar către Egipt, în perioada 2031-2038, a fost prelungit până la 31 decembrie pentru încheierea unui acord obligatoriu. Până la 28 decembrie nu a fost anunțată public semnarea.",
+          "sources": [
+            {
+              "name": "MEES",
+              "url": "https://www.mees.com/2026/11/20/news-in-brief/tamar-egypt-gas-deal-deadline-extended/9567acf0-e4ed-11f1-b2d3-a7a851f1cd37"
+            },
+            {
+              "name": "EnterpriseAM",
+              "url": "https://enterpriseam.com/egypt/2026/07/27/two-tamar-partners-sign-non-binding-mou-for-up-to-usd-20-bn-to-send-egypt-more-gas-from-2031/"
+            }
+          ]
+        },
+        {
+          "title": "Agricultură: noua conducere a ministerului",
+          "date": "15.12.2026 (preluare); 14.12.2026 (numire DG)",
+          "body": "Elazar Stern (Yashar) este ministrul Agriculturii și Securității Alimentare din 10 decembrie și a preluat oficial portofoliul la 15 decembrie. El a desemnat-o pe Efrat Tuvli (Aviani), fostă consilieră juridică a ministerului, în funcția de director general, numire supusă aprobării comisiei pentru numiri în funcții superioare și a guvernului.",
+          "sources": [
+            {
+              "name": "Agronet",
+              "url": "https://www.agronet.co.il/"
+            },
+            {
+              "name": "Mivzak Live",
+              "url": "https://www.mivzaklive.co.il/archives/1020549"
+            },
+            {
+              "name": "TheMarker",
+              "url": "https://www.themarker.com/news/politics/2026-12-14/ty-article/000001a2-74b0-de8a-abe2-7cb007130000"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "delta": [
+    "Guvernatorul Băncii Israelului și-a anunțat plecarea (27.12); rămâne cel mult până la sfârșitul lui martie 2027.",
+    "Dolarul a urcat cu circa 0,5% față de shekel la deschiderea din 28.12, la aproximativ 3,325 shekeli.",
+    "Comisia de finanțe a aprobat noi transferuri de sfârșit de an, inclusiv circa 2,87 miliarde de shekeli pentru apărare (27.12).",
+    "Ordinele de mobilizare pentru 152.000 de rezerviști au fost prelungite până la 08.02.2027.",
+    "Spania: au început consultările Regelui pentru investitura noului guvern (28-29.12)."
+  ],
+  "calendar": [
+    {
+      "date": "28-29.12.2026",
+      "event": "Spania: consultările Regelui pentru investitură; Feijóo închide runda la 29.12, ora 12:00."
+    },
+    {
+      "date": "31.12.2026",
+      "event": "Închiderea anului bugetar 2026 în Israel; termenul pentru acordul obligatoriu de gaze Tamar-Egipt; termenul de sfârșit de an al angajamentelor Israel-Maroc (zboruri, acorduri economice)."
+    },
+    {
+      "date": "01.01.2027",
+      "event": "Lituania preia președinția Consiliului UE; Israelul intră în regim de buget prelungit."
+    },
+    {
+      "date": "04.01.2027",
+      "event": "Banca Israelului: decizia de dobândă (16:00), prognoza Diviziei de cercetare și conferință de presă; Arkia reia zborurile spre Marrakech."
+    },
+    {
+      "date": "05.01.2027",
+      "event": "Brazilia: învestirea președintelui Lula, la Brasília."
+    },
+    {
+      "date": "săptămâna 11.01.2027",
+      "event": "Spania: ședința de investitură vizată pentru Feijóo."
+    },
+    {
+      "date": "21.01.2027",
+      "event": "Consiliul European."
+    },
+    {
+      "date": "08.02.2027",
+      "event": "Expiră ordinele de mobilizare prelungite pentru 152.000 de rezerviști."
+    },
+    {
+      "date": "06.03.2027",
+      "event": "Termenul de depunere a proiectului de buget la Knesset."
+    },
+    {
+      "date": "sfârșitul lui martie 2027",
+      "event": "Termenul-limită până la care guvernatorul Băncii Israelului rămâne în funcție."
+    },
+    {
+      "date": "09.05.2027",
+      "event": "Termenul legal de adoptare a bugetului; 10.05.2027 este ziua de referință pentru dizolvarea Knessetului în lipsa bugetului."
+    },
+    {
+      "date": "august 2027",
+      "event": "Deschiderea anunțată a ambasadei Israelului la Rabat și a consulatului de la Dakhla."
+    }
+  ],
+  "sourceCount": 24
+};
+/* BRIEFING_DATA_END */
+render(DATA);
+</script>
+</body>
+</html>

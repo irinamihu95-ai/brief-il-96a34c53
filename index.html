@@ -219,49 +219,46 @@ function render(d){
 
 /* BRIEFING_DATA_START — rulările automate înlocuiesc blocul dintre marcaje */
 const DATA = {
-  "generatedAt": "2026-12-31T07:32:00+02:00",
-  "runType": "Raport de dimineata (joi, 31 decembrie, ~07:32 IL). NIVEL 2: niciun trigger nou confirmat in ultimele 12 ore. Ziua este dominata de axa Iran - SUA: presa americana relateaza ca presedintele Trump cantareste o noua runda de lovituri majore asupra Iranului, Israelul este in alerta maxima, iar Iranul a atribuit oficial Israelului asasinarea a doi oameni de stiinta la vest de Teheran (eveniment din 20 decembrie, cu funeralii in 31 decembrie). In paralel, mandatul UNIFIL expira astazi si incepe retragerea din Liban.",
-  "nextRun": "2027-01-01T07:32:00+02:00",
+  "generatedAt": "2027-01-01T07:32:00+02:00",
+  "runType": "Raport de dimineata (vineri, 1 ianuarie 2027, ~07:32 IL). NIVEL 2: niciun trigger nou confirmat in ultimele 12 ore. Ziua ramane dominata de axa Iran - SUA, dar cu o temperare a retoricii americane: presedintele Trump afirma ca nu este planuit 'nimic iminent' impotriva Iranului, pastrand insa optiunea deschisa, in timp ce Teheranul ameninta cu un 'raspuns decisiv'. Mandatul UNIFIL a expirat, iar retragerea din sudul Libanului a inceput. Pietele sunt inchise (vineri in Israel si Anul Nou in Occident).",
+  "nextRun": "2027-01-02T07:32:00+02:00",
   "streaks": [
-    {
-      "label": "zile fara lovitura iraniana directa pe teritoriul israelian",
-      "value": 112,
-      "asOf": "31 dec (de la armistitiul din 8 apr 2026)"
-    },
-    {
-      "label": "zile fara o lansare Hezbollah cu pagube in Israel",
-      "value": 96,
-      "asOf": "31 dec - fara riposta Hezbollah la lovitura din 26 dec; IDF ramane in alerta"
-    },
-    {
-      "label": "zi fara intrerupere formala a fluxului prin stramtoarea Hormuz",
-      "value": 0,
-      "asOf": "31 dec - flux neintrerupt formal; atacuri continue pe petroliere, trafic mult sub nivelul pre-conflict"
-    }
+    { "label": "zile fara lovitura iraniana directa pe teritoriul israelian", "value": 113, "asOf": "1 ian (de la armistitiul din 8 apr 2026)" },
+    { "label": "zile fara o lansare Hezbollah cu pagube in Israel", "value": 97, "asOf": "1 ian - fara riposta Hezbollah; IDF ramane in alerta in contextul retragerii UNIFIL" },
+    { "label": "zi fara intrerupere formala a fluxului prin stramtoarea Hormuz", "value": 0, "asOf": "1 ian - flux neintrerupt formal; atacuri continue pe petroliere, trafic cu ~80% sub nivelul pre-conflict" }
   ],
   "nivel2": [],
   "sections": [
     {
       "id": "iran-sua",
-      "title": "Iran - SUA - escaladare",
+      "title": "Iran - SUA - temperare retorica",
       "items": [
         {
-          "title": "Presa americana: Trump cantareste o noua runda de lovituri majore asupra Iranului; Israel in alerta maxima",
-          "date": "30-31 dec",
-          "body": "Potrivit relatarilor New York Times si Bloomberg, presedintele Trump cantareste o noua runda de lovituri majore asupra Iranului, pe fondul unor consilieri divizati; un oficial american precizeaza ca nu a fost luata nicio decizie. Israelul a ridicat nivelul de alerta. Un apropiat al premierului Eisenkot urmeaza sa informeze cabinetul de securitate despre intalnirea cu vicepresedintele Vance (Ohio, 29 decembrie). Evolutia apropie posibil 'linia ianuarie' anuntata de Trump pe dosarul nuclear iranian.",
+          "title": "Trump: 'nimic iminent' impotriva Iranului, desi Teheranul 'se comporta rau'; optiunea ramane deschisa",
+          "date": "1 ian",
+          "body": "Presedintele Trump a declarat ca nu este planuit 'nimic iminent' impotriva Iranului, adaugand ca Teheranul 'se comporta rau' si ca optiunea unor lovituri ramane deschisa - o temperare a tonului fata de relatarile din 30-31 decembrie privind cantarirea unei noi runde de lovituri majore. Remarca a venit dupa ce ministrul iranian de externe Araghchi a folosit formula 'locked and loaded'. Iranul afirma ca este pregatit pentru un nou razboi si ameninta cu un 'raspuns decisiv' la orice atac.",
           "sources": [
-            { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says" },
-            { "name": "Times of Israel (live)", "url": "https://www.timesofisrael.com/liveblog-december-31-2026/" }
+            { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east" },
+            { "name": "Times of Israel (live)", "url": "https://www.timesofisrael.com/liveblog-january-1-2027/" },
+            { "name": "Business Standard", "url": "https://www.business-standard.com/world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes-127010100115_1.html" }
           ]
         },
         {
-          "title": "Iran atribuie oficial Israelului asasinarea a doi oameni de stiinta la vest de Teheran; funeralii in 31 dec - 1 ian",
-          "date": "reactivare (eveniment 20 dec; atribuire 30-31 dec)",
-          "body": "Media de stat iraniana (IRIB, Tasnim) a atribuit Israelului explozia unui vehicul la Safadasht (comitatul Malard, vest de Teheran) din 20 decembrie, in care au fost ucisi doi barbati: Reza Shahrabi-Farahani, 27 de ani, inginer prezentat de Axios (trei surse) drept conducator al presupusului program iranian de arme chimice (Teheran neaga ca ar avea un astfel de program), si Ali Asghar Abhari, 67 de ani, inginer chimist si membru Basij. Israelul nu a revendicat. Funeraliile au loc joi la Teheran si vineri la Tabriz; secretarul Consiliului Suprem de Securitate Nationala, Mohsen Rezaei, a avertizat cu o 'razbunare dureroasa'.",
+          "title": "Avioane americane de realimentare la Tel Aviv; explozii raportate in sudul Iranului, dar SUA neaga lovituri",
+          "date": "noaptea 31 dec - 1 ian",
+          "body": "Presa a relatat aterizarea mai multor avioane americane de realimentare in aer la Tel Aviv (relatare pe X a unui corespondent Fox News, preluata de liveblogul Times of Israel) - mijloace necesare de regula pentru o lovitura americana. In paralel au fost raportate explozii in sudul Iranului, inclusiv la Bandar Abbas; un oficial american a calificat relatarile despre lovituri drept 'stiri false', iar presa israeliana in ebraica noteaza ca siturile vizate peste noapte fusesera lovite in mod repetat in lunile anterioare, ceea ce sugereaza ca nu a fost marea ofensiva asteptata. Atribuire neconfirmata.",
+          "sources": [
+            { "name": "Times of Israel (live)", "url": "https://www.timesofisrael.com/liveblog-january-1-2027/" },
+            { "name": "Iran International (live)", "url": "https://www.iranintl.com/en/liveblog/202612267802" }
+          ]
+        },
+        {
+          "title": "Funeralii pentru cei doi oameni de stiinta pe care Iranul ii spune asasinati de Israel; amenintari cu represalii",
+          "date": "reactivare (eveniment 20 dec; funeralii 31 dec - 1 ian)",
+          "body": "Iranul a organizat funeraliile celor doi barbati ucisi in explozia unui vehicul la Safadasht (vest de Teheran, 20 decembrie) - atribuita de media de stat iraniana Israelului (care nu a revendicat) - joi la Teheran si vineri la Tabriz. Secretarul Consiliului Suprem de Securitate Nationala, Mohsen Rezaei, a avertizat cu o 'razbunare dureroasa'. Separat, purtatorul de cuvant al MAE iranian, Baghaei, a respins drept 'minciuna absoluta' afirmatiile privind furnizarea de drone iraniene catre Cuba. Nicio represalie iraniana la ora raportului.",
           "sources": [
             { "name": "The National", "url": "https://www.thenationalnews.com/news/gulf/2026/12/31/iran-holds-funerals-for-two-scientists-it-claims-israel-assassinated/" },
-            { "name": "Asharq Al-Awsat", "url": "https://english.aawsat.com/world/5358576-israel-behind-assassination-scientist-near-tehran-says-iran-state-media" },
-            { "name": "Al Jazeera (in araba)", "url": "https://www.aljazeera.net/news/2026/12/30/" }
+            { "name": "Asharq Al-Awsat", "url": "https://english.aawsat.com/world/5358576-israel-behind-assassination-scientist-near-tehran-says-iran-state-media" }
           ]
         }
       ]
@@ -271,23 +268,14 @@ const DATA = {
       "title": "Israel - Liban - UNIFIL",
       "items": [
         {
-          "title": "Mandatul UNIFIL expira astazi; incepe retragerea din Liban (Rezolutia 2844)",
-          "date": "31 dec",
-          "body": "Mandatul Fortei Interimare a ONU in Liban (UNIFIL) expira joi, 31 decembrie, iar misiunea incepe o retragere esalonata pe parcursul unui an, conform Rezolutiei 2844 (2026). Secretarul general Guterres a elogiat misiunea de aproape cinci decenii si a cerut incetarea deplina a ostilitatilor; autoritatile libaneze au avertizat asupra riscului unui vid de securitate in sud. Romania nu este stat contribuitor de trupe la UNIFIL.",
+          "title": "Mandatul UNIFIL a expirat; incepe retragerea din sudul Libanului, iar IDF se pregateste impotriva reconstituirii Hezbollah",
+          "date": "31 dec - 1 ian",
+          "body": "Mandatul Fortei Interimare a ONU in Liban (UNIFIL) a expirat la 31 decembrie, iar misiunea a inceput o retragere esalonata pe parcursul unui an (Rezolutia 2844). Presa militara israeliana relateaza ca armata se pregateste pentru vidul de securitate lasat de plecarea contingentului international si pentru a impiedica reconstituirea fortelor Hezbollah in sud. La ora raportului nu este izolabila o noua lovitura israeliana majora sau un incident de securitate in sudul Libanului. Romania nu este stat contribuitor de trupe la UNIFIL.",
           "sources": [
-            { "name": "Times of Israel", "url": "https://www.timesofisrael.com/unifil-confirms-it-will-start-leaving-south-lebanon-when-mandate-ends-on-dec-31/" },
-            { "name": "UN News", "url": "https://news.un.org/en/story/2026/12/1169041" },
+            { "name": "Times of Israel", "url": "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/" },
+            { "name": "Maariv (in ebraica)", "url": "https://www.maariv.co.il/news/military/article-1404229" },
+            { "name": "Walla (in ebraica)", "url": "https://www.walla.co.il/news/military/383968787" },
             { "name": "Anadolu", "url": "https://aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330" }
-          ]
-        },
-        {
-          "title": "Lovitura israeliana rara in nordul Libanului (Tripoli); armata libaneza contesta prezenta de armament",
-          "date": "30 dec",
-          "body": "Aviatia israeliana a lovit un autobuz inmatriculat in Siria pe autostrada Beddawi, la Tripoli (nordul Libanului). Armata israeliana a descris tinta drept un transport de armament pentru Hezbollah provenit din Siria. Nu au fost raportate victime (proiectilele nu au lovit direct autobuzul). Armata libaneza a declarat ca o inspectie initiala nu a gasit 'arme sau munitie' si a retinut doi sirieni care fugisera din vehicul, iar Hezbollah a negat. Este prima lovitura israeliana in nordul Libanului de la armistitiul mediat de SUA din iunie.",
-          "sources": [
-            { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june" },
-            { "name": "Jerusalem Post", "url": "https://www.jpost.com/israel-news/defense-news/article-919837" },
-            { "name": "Haaretz", "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-30/ty-article/.premium/idf-says-it-struck-bus-carrying-hezbollah-weapons-in-north-lebanons-tripoli/000001a2-c76d-daf2-affe-d7ed7ba30000" }
           ]
         }
       ]
@@ -297,12 +285,12 @@ const DATA = {
       "title": "Iran - Golf - securitate maritima",
       "items": [
         {
-          "title": "Hormuz: Iranul revendica patru petroliere lovite de mine peste noapte, Garzii revendica inca doua",
-          "date": "30 dec",
-          "body": "Marina iraniana a anuntat ca patru petroliere au fost lovite de mine in stramtoarea Hormuz peste noapte, iar Garda Revolutionara a revendicat inca doua (relatari arabe vorbesc despre sase nave in flacari); atribuirea apartine partii iraniene si nu este confirmata independent. UKMTO a reiterat avertismentul privind riscurile crescute pentru navigatie in Golf. Nu exista un impact confirmat pe exportul de titei.",
+          "title": "Explozie pe un petrolier langa Sohar (Oman); Iranul revendica 13 nave lovite de mine in doua nopti langa Hormuz",
+          "date": "31 dec",
+          "body": "Un petrolier a raportat o explozie la circa noua mile marine nord de Sohar (Oman) pe 31 decembrie (ora 22:56 UTC), cu avertisment UKMTO (283-26); nu au fost raportate victime, iar identitatea navei si originea proiectilului nu au fost dezvaluite. Armata iraniana afirma ca 13 nave au fost lovite de mine intr-o zona la est de stramtoarea Hormuz in doua nopti, dintre care sapte intre noaptea de miercuri si dimineata de joi, unele luand foc; Reuters nu a verificat aceste afirmatii. Traficul prin stramtoare ramane cu circa 80% sub nivelul pre-conflict, iar CENTCOM afirma ca aviatia americana a contribuit la protejarea a peste 4.500 de nave comerciale in tranzit.",
           "sources": [
-            { "name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/" },
-            { "name": "Gulf News", "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033" }
+            { "name": "Gulf News", "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207" },
+            { "name": "Al Jazeera (in araba)", "url": "https://www.aljazeera.net/news/2026/12/31/" }
           ]
         }
       ]
@@ -312,13 +300,12 @@ const DATA = {
       "title": "Marea Rosie - Arabia Saudita",
       "items": [
         {
-          "title": "Explozie la Riyadh dupa o amenintare houthi; apelul de evacuare a sapte porturi saudite continua",
-          "date": "30-31 dec",
-          "body": "O explozie a fost auzita la Riyadh dupa ce houthii au amenintat turnul Majdoul si au cerut evacuarea zonei (raportare AFP). Apelul houthi de evacuare a celor sapte porturi saudite de la Marea Rosie (Jeddah, King Abdullah Port, Yanbu comercial, King Fahd industrial Yanbu, Rabigh, Jizan, Neom), lansat dupa lovitura de la Mocha, ramane in vigoare; houthii au revendicat si un atac pe un petrolier la rafinaria Jazan. Nu exista un impact confirmat pe fluxul de export.",
+          "title": "Coalitia saudita intercepteaza o racheta de croaziera, doua drone si o ambarcatiune-capcana; 26 de mine in deriva retrase din Marea Rosie",
+          "date": "1 ian",
+          "body": "Coalitia condusa de Arabia Saudita a anuntat (purtatorul de cuvant Turki al-Maliki, pe X, vineri dimineata) interceptarea unei rachete de croaziera houthi, a doua drone si a unei ambarcatiuni incarcate cu explozibili; o drona viza vestul Arabiei Saudite, iar ambarcatiunea a fost distrusa in sudul Marii Rosii. Coalitia a mai anuntat retragerea a 26 de mine navale in deriva in sudul Marii Rosii, atribuite houthilor, iar marina guvernului yemenit a gasit patru mine esuate langa portul Midi. Apelul houthi de evacuare a sapte porturi saudite ramane in vigoare; nu exista un impact confirmat pe fluxul de export.",
           "sources": [
-            { "name": "Times of Israel (live)", "url": "https://www.timesofisrael.com/liveblog-december-31-2026/" },
-            { "name": "Splash247", "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/" },
-            { "name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/houthis-warn-7-saudi-ports-evacuate-putting-oil-exports-risk" }
+            { "name": "Gulf News", "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130" },
+            { "name": "The Hawk", "url": "https://www.thehawk.in/news/world/middle-east/saudi-led-coalition-says-houthi-missile-drones-intercepted" }
           ]
         }
       ]
@@ -328,10 +315,11 @@ const DATA = {
       "title": "Irak",
       "items": [
         {
-          "title": "Kataib Hezbollah nu se angajeaza la dezarmare; Teheran intensifica livrarile, guvernul irakian vizeaza trei brigazi",
-          "date": "29-30 dec",
-          "body": "Militia Kataib Hezbollah a declarat ca sustine acordul din septembrie cu Bagdadul, dar nu s-a angajat la dezarmare. Reuters relateaza ca Teheranul si-a intensificat livrarile de arme si fonduri catre militie. Guvernul irakian ar fi dispus dizolvarea a trei brigazi afiliate, pe fondul unei alerte de securitate la nivel national. Nu a fost confirmata o a treia lovitura pe filiera iraniana in Irak.",
+          "title": "Kataib Hezbollah ameninta bazele SUA daca Washingtonul loveste Iranul; niciun angajament de dezarmare",
+          "date": "31 dec - 1 ian",
+          "body": "Militia Kataib Hezbollah a amenintat ca va lovi bazele americane din regiune daca Washingtonul ataca Iranul, mentinand totodata ca nu se angajeaza la dezarmare, desi sustine acordul din septembrie cu Bagdadul. Reuters a relatat ca Teheranul si-a intensificat livrarile de arme si fonduri catre militie, iar guvernul irakian ar fi dispus dizolvarea a trei brigazi afiliate. Nu a fost confirmata o a treia lovitura pe filiera iraniana in Irak.",
           "sources": [
+            { "name": "Shafaq", "url": "https://www.shafaq.com/en/Iraq/EXCLUSIVE-Kataib-Hezbollah-threatens-US-bases-if-Washington-strikes-Iran" },
             { "name": "Iran International", "url": "https://www.iranintl.com/en/202612307931" },
             { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah" }
           ]
@@ -343,9 +331,9 @@ const DATA = {
       "title": "Gaza",
       "items": [
         {
-          "title": "Lovituri sub armistitiu; bilantul cumulat anuntat de autoritatile din Gaza atinge 75.000",
-          "date": "30 dec",
-          "body": "O lovitura israeliana (elicopter) asupra unei case din centrul Fasiei Gaza a ucis doua persoane si a ranit noua (30 decembrie), sub armistitiu. Ministerul sanatatii din Gaza a anuntat ca bilantul cumulat de la inceputul razboiului a atins 75.000 (cifra neverificata independent), iar bilantul de la intrarea in vigoare a armistitiului este de aproximativ 1.853.",
+          "title": "Continua loviturile punctuale sub armistitiu; bilantul cumulat anuntat de autoritatile din Gaza ramane la 75.000",
+          "date": "context (30 dec)",
+          "body": "Armistitiul (Linia Galbena) se mentine de peste un an, cu lovituri israeliene punctuale recurente. Ultima izolabila - o lovitura de elicopter asupra unei case din centrul Fasiei Gaza, cu doi morti si noua raniti (30 decembrie) - se apropie de limita ferestrei de 24 de ore si este pastrata ca element de context. Ministerul sanatatii din Gaza a anuntat un bilant cumulat de 75.000 (cifra neverificata independent). Fara o noua lovitura izolabila datata 31 dec - 1 ian la ora raportului.",
           "sources": [
             { "name": "Antiwar.com", "url": "https://news.antiwar.com/2026/12/30/israeli-helicopter-strike-on-home-in-central-gaza-kills-two-wounds-nine/" },
             { "name": "Manila Times", "url": "https://www.manilatimes.net/2026/12/30/world/asia-oceania/gaza-death-toll-hits-75000-health-ministry/2498596" }
@@ -358,38 +346,53 @@ const DATA = {
       "title": "Economic - energie",
       "items": [
         {
-          "title": "Bursa din Tel Aviv incheie usor pozitiv; Brent se retrage spre 88 USD pe cresterea stocurilor americane",
-          "date": "30 dec",
-          "body": "Bursa din Tel Aviv a incheiat sedinta de 30 decembrie in usoara crestere: TA-35 +0,14% la 4.231,07 puncte, TA-125 +0,01% la 4.119,76. Cursul reprezentativ al dolarului a fost 3,319 shekeli (-0,06%), iar al euro 3,520 shekeli (Banca Israelului, 30/12). Pe piata petrolului, Brent a scazut spre 88,35 USD (WTI ~78 USD), cresterea stocurilor americane de titei depasind amenintarea houthi; Brent ramane in crestere cu aproape 50% de la inceputul anului. Decizia de dobanda a Bancii Israelului (3,25%) este programata pentru 4 ianuarie, sub un guvernator demisionar.",
+          "title": "Piete inchise (vineri si Anul Nou); Brent incheie 2026 in jurul a 89 USD, cu un castig anual de circa 45%",
+          "date": "31 dec - 1 ian",
+          "body": "Bursele sunt inchise in Israel (vineri) si in Occident (Anul Nou), astfel incat nu exista cotatii noi pentru 1 ianuarie. In ultima sedinta a anului (31 decembrie), Brent a incheiat 2026 in jurul a 89 USD pe baril, dupa un castig anual de circa 45% - cel mai puternic avans anual din ultimii cinci ani (Trading Economics). Ultima sedinta izolabila a Bursei din Tel Aviv a fost 30 decembrie (TA-35 ~4.231 puncte, variatie zilnica usor pozitiva); cursul reprezentativ al dolarului se situa in jurul a 3,32 shekeli (reper 29-30 decembrie), shekelul incheind anul usor intarit. Decizia de politica monetara a Bancii Israelului (in prezent 3,25%) este programata pentru 4 ianuarie, sub un guvernator demisionar.",
           "sources": [
-            { "name": "Mivzak Live", "url": "https://www.mivzaklive.co.il/archives/3000280" },
-            { "name": "Eastern Herald", "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/" }
+            { "name": "Trading Economics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/514043" },
+            { "name": "ICE (in ebraica)", "url": "https://www.ice.co.il/finance/news/article/1143102" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multilateral",
+      "title": "Multilateral",
+      "items": [
+        {
+          "title": "Catherine Pollard preia astazi interimatul la Secretariatul General al ONU",
+          "date": "1 ian",
+          "body": "Diplomata guyaneza Catherine Pollard preia la 1 ianuarie interimatul la Secretariatul General al ONU (pana la 28 februarie), dupa plecarea lui Antonio Guterres la 31 decembrie si dupa unsprezece tururi de scrutin esuate din iulie. Este prima femeie care conduce, fie si interimar, Secretariatul. Preluarea are loc in fereastra imediat urmatoare expirarii mandatului UNIFIL.",
+          "sources": [
+            { "name": "UN News", "url": "https://news.un.org/en/story/2026/12/1169041" },
+            { "name": "Times of Israel (live)", "url": "https://www.timesofisrael.com/liveblog-january-1-2027/" }
           ]
         }
       ]
     }
   ],
-  "vector": "Axa dominanta este Iran - SUA: pe fondul relatarilor privind o posibila noua runda de lovituri americane majore asupra Iranului, Israelul se afla in alerta maxima, iar Iranul a atribuit oficial Israelului asasinarea a doi oameni de stiinta la vest de Teheran, cu amenintari de represalii. Pe axa Israel - Liban, escaladare punctuala (prima lovitura in nordul Libanului de la armistitiul din iunie), chiar in ziua in care mandatul UNIFIL expira si incepe retragerea. Campania maritima din Hormuz continua, fara intrerupere formala a fluxului si fara impact confirmat pe export; la Marea Rosie, presiunea houthi pe porturile saudite ramane pe intentie. Intern, bursa este stabila, iar coalitia minoritara ramane expusa.",
+  "vector": "Axa dominanta ramane Iran - SUA, dar cu o temperare a retoricii americane: Trump afirma ca nu este planuit 'nimic iminent', pastrand optiunea deschisa, in timp ce Teheranul ameninta cu un 'raspuns decisiv' si organizeaza funeraliile celor doi oameni de stiinta pe care ii spune asasinati de Israel. Pe axa Israel - Liban, mandatul UNIFIL a expirat si retragerea a inceput, fara o noua lovitura sau incident izolabil, dar cu un vid de securitate in formare in sud. Campania maritima din Hormuz continua, fara intrerupere formala a fluxului si fara impact confirmat pe export; la Marea Rosie, presiunea houthi pe porturile saudite ramane pe intentie, interceptarile continua. Pietele sunt inchise; Brent incheie 2026 in crestere puternica.",
   "delta": [
-    "Axa Iran - SUA trece de la impas la deliberare activa: presa americana relateaza ca Trump cantareste o noua runda de lovituri majore asupra Iranului, iar Israelul este in alerta maxima.",
-    "Iranul atribuie oficial Israelului asasinarea a doi oameni de stiinta la Safadasht/Malard (eveniment din 20 decembrie), cu identificarea celei de-a doua victime, funeralii in 31 dec - 1 ian si avertismente de 'razbunare dureroasa'.",
-    "Prima lovitura israeliana in nordul Libanului de la armistitiul din iunie (autobuz la Tripoli); armata libaneza contesta prezenta de armament.",
-    "Mandatul UNIFIL expira astazi si incepe retragerea esalonata din Liban (Rezolutia 2844).",
-    "Hormuz: Iranul revendica patru petroliere lovite de mine peste noapte, Garzii revendica inca doua; atribuire iraniana neconfirmata.",
-    "Economic: cursul reprezentativ al dolarului la 3,319 shekeli (30 dec, usor intarit), bursa din Tel Aviv in usoara crestere; Brent se retrage spre 88 USD pe cresterea stocurilor americane.",
-    "Irak: Kataib Hezbollah nu se angajeaza la dezarmare, iar Teheranul intensifica livrarile de arme si fonduri (Reuters)."
+    "Axa Iran - SUA trece de la deliberare activa la temperare retorica: Trump afirma ca nu este planuit 'nimic iminent', pastrand insa optiunea deschisa; Iranul ameninta cu un 'raspuns decisiv'.",
+    "Iranul a organizat funeraliile celor doi oameni de stiinta ucisi la Safadasht (eveniment din 20 decembrie) la Teheran si Tabriz, cu avertismente de represalii; nicio represalie la ora raportului. MAE iranian respinge drept 'minciuna absoluta' afirmatiile privind drone iraniene spre Cuba.",
+    "Mandatul UNIFIL a expirat (31 decembrie) si a inceput retragerea esalonata din sudul Libanului; IDF se pregateste impotriva reconstituirii Hezbollah.",
+    "Hormuz: explozie pe un petrolier langa Sohar (UKMTO 283-26, fara victime); Iranul revendica 13 nave lovite de mine in doua nopti, afirmatii neverificate de Reuters.",
+    "Marea Rosie: coalitia saudita a interceptat o racheta de croaziera, doua drone si o ambarcatiune-capcana si a retras 26 de mine in deriva; apelul de evacuare a sapte porturi saudite persista.",
+    "Irak: Kataib Hezbollah ameninta bazele SUA daca Washingtonul loveste Iranul; niciun angajament de dezarmare; Teheranul intensifica livrarile (Reuters).",
+    "Contact diplomatic EAU - Iran (bin Zayed - Araghchi, felicitari de Anul Nou); Pezeshkian: perturbarea stramtorii Hormuz 'nu serveste nimanui'.",
+    "Economic: pietele inchise (vineri si Anul Nou); Brent incheie 2026 la ~89 USD (+~45% anual); decizia Bancii Israelului la 4 ianuarie."
   ],
   "calendar": [
-    { "date": "31 dec", "event": "Expirarea mandatului UNIFIL si inceputul retragerii esalonate (Rezolutia 2844); reper: zboruri directe Israel-Maroc (angajament final 2026); funeraliile unuia dintre oamenii de stiinta la Teheran" },
-    { "date": "1 ian 2027", "event": "Catherine Pollard preia interimatul la Secretariatul General al ONU (pana la 28 februarie)" },
+    { "date": "1 ian 2027", "event": "Catherine Pollard preia interimatul la Secretariatul General al ONU (pana la 28 februarie); funeraliile celui de-al doilea om de stiinta la Tabriz" },
     { "date": "4 ian 2027", "event": "Decizia de politica monetara a Bancii Israelului (in prezent 3,25%), sub un guvernator demisionar" },
     { "date": "~9 ian 2027", "event": "Reper: revizuirea activitatii colonistilor, la 30 de zile de la investirea guvernului Eisenkot" },
     { "date": "~10 ian 2027", "event": "Termenul la care Netanyahu ar urma sa paraseasca resedinta de premier (amanat pentru masuri de securitate)" },
     { "date": "ianuarie 2027", "event": "Termenul anuntat de Trump pe dosarul nuclear iranian; vizita asteptata a lui Sam Altman in Israel" },
-    { "date": "31 mar 2027", "event": "Termen de decizie al CSONU privind sprijinul multilateral viitor pentru Liban; plecarea guvernatorului Yaron (tranzitie la Banca Israelului)" }
+    { "date": "31 mar 2027", "event": "Termen de decizie al CSONU privind sprijinul multilateral viitor pentru Liban; plecarea guvernatorului Yaron de la Banca Israelului" }
   ],
-  "demnitari": "Nicio schimbare noua de demnitar politic (sef de stat sau ministru) confirmata in ultimele 24 de ore in statele monitorizate. Ramane consemnata demisia anuntata (27 decembrie) a guvernatorului Bancii Israelului, prof. Amir Yaron, care ramane in functie pana la aproximativ 31 martie 2027; noul guvern va trebui sa numeasca un succesor. La ONU, Catherine Pollard preia interimatul la Secretariatul General la 1 ianuarie.",
-  "sourceCount": 22
+  "demnitari": "Nicio schimbare noua de demnitar politic (sef de stat sau ministru) confirmata in ultimele 24 de ore in statele monitorizate. La ONU, Catherine Pollard preia la 1 ianuarie interimatul la Secretariatul General (dupa plecarea lui Antonio Guterres la 31 decembrie). Ramane consemnata demisia anuntata (27 decembrie) a guvernatorului Bancii Israelului, prof. Amir Yaron, care ramane in functie pana la aproximativ 31 martie 2027; noul guvern va trebui sa numeasca un succesor.",
+  "sourceCount": 18
 };
 /* BRIEFING_DATA_END */
 render(DATA);

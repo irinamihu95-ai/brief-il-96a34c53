@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Israel în lume - relații externe și economie</title>
+<style>
+  :root{
+    --bg:#0f1420; --card:#171e2e; --card2:#1c2438; --text:#e8ecf4; --muted:#8fa0bd;
+    --accent:#4f8cff; --gold:#d4a94e; --red:#e05252; --green:#4ec98a; --border:#26314a;
+    --flag-bg:#3a2f1a; --flag-tx:#e3c37a;
+  }
+  @media (prefers-color-scheme: light){
+    :root{--bg:#f4f6fa; --card:#ffffff; --card2:#eef2f8; --text:#1a2233; --muted:#5c6b85;
+    --border:#dde4ef; --flag-bg:#fdf3dc; --flag-tx:#8a6d1f;}
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{background:var(--bg); color:var(--text); font-family:-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.55; padding-bottom:60px}
+  .wrap{max-width:860px; margin:0 auto; padding:0 18px}
+  header{padding:34px 0 18px; border-bottom:1px solid var(--border); margin-bottom:22px}
+  header h1{font-size:1.45rem; font-weight:700; letter-spacing:.2px}
+  header h1 span{color:var(--gold)}
+  .meta{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; font-size:.85rem; color:var(--muted)}
+  .badge{background:var(--card2); border:1px solid var(--border); border-radius:20px; padding:3px 12px}
+  .badge.run{color:var(--accent); border-color:var(--accent)}
+  #n2{margin-bottom:20px}
+  .n2-ok{background:var(--card); border:1px solid var(--green); border-left:4px solid var(--green); border-radius:10px; padding:12px 16px; font-size:.92rem}
+  .n2-alert{background:var(--card); border:1px solid var(--red); border-left:4px solid var(--red); border-radius:10px; padding:14px 16px; margin-bottom:10px}
+  .n2-alert h3{color:var(--red); font-size:1rem; margin-bottom:6px}
+  details{background:var(--card); border:1px solid var(--border); border-radius:12px; margin-bottom:12px; overflow:hidden}
+  summary{cursor:pointer; padding:15px 18px; font-weight:650; font-size:1.02rem; list-style:none; display:flex; justify-content:space-between; align-items:center; user-select:none}
+  summary::-webkit-details-marker{display:none}
+  summary .count{font-size:.78rem; color:var(--muted); background:var(--card2); border-radius:14px; padding:2px 10px}
+  summary::after{content:"▾"; color:var(--muted); margin-left:10px; transition:transform .2s}
+  details[open] summary::after{transform:rotate(180deg)}
+  .item{padding:14px 18px; border-top:1px solid var(--border)}
+  .item h4{font-size:.98rem; margin-bottom:5px}
+  .item .date{color:var(--gold); font-size:.8rem; font-weight:600; text-transform:uppercase; letter-spacing:.4px}
+  .flag{display:inline-block; background:var(--flag-bg); color:var(--flag-tx); font-size:.74rem; border-radius:5px; padding:1px 8px; margin-left:8px; vertical-align:middle}
+  .item p{font-size:.92rem; color:var(--text); opacity:.92; margin-top:6px}
+  .srcs{margin-top:8px; font-size:.82rem}
+  .srcs a{color:var(--accent); text-decoration:none; margin-right:12px}
+  .srcs a:hover{text-decoration:underline}
+  .block{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin-bottom:12px}
+  .block h3{font-size:.85rem; text-transform:uppercase; letter-spacing:.8px; color:var(--muted); margin-bottom:10px}
+  .delta li{margin:0 0 8px 18px; font-size:.92rem}
+  .delta li::marker{color:var(--accent)}
+  .cal{display:grid; gap:0}
+  .cal-row{display:flex; gap:14px; padding:8px 0; border-bottom:1px dashed var(--border); font-size:.9rem}
+  .cal-row:last-child{border-bottom:none}
+  .cal-date{min-width:105px; color:var(--gold); font-weight:650; font-size:.84rem}
+  footer{margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:.78rem; color:var(--muted)}
+  #err{display:none; background:var(--card); border:1px solid var(--red); border-radius:10px; padding:14px; margin:20px 0}
+  #map{height:500px; border-radius:10px; border:1px solid var(--border); background:var(--bg)}
+  .leaflet-container{font-family:inherit; background:var(--bg)}
+  .leaflet-popup-content-wrapper, .leaflet-popup-tip{background:var(--card2); color:var(--text); border:1px solid var(--border); box-shadow:0 6px 22px rgba(0,0,0,.45)}
+  .leaflet-popup-content{margin:12px 14px; font-size:.84rem; line-height:1.55}
+  .leaflet-popup-content a{color:var(--accent)}
+  .leaflet-popup-close-button{color:var(--muted) !important}
+  .leaflet-tooltip{background:var(--card2); color:var(--text); border:1px solid var(--border); box-shadow:none; font-size:.75rem; padding:2px 8px; border-radius:6px}
+  .leaflet-tooltip-top:before{border-top-color:var(--border)}
+  .leaflet-bar a{background:var(--card2); color:var(--text); border-color:var(--border)}
+  .leaflet-control-scale-line{background:rgba(23,30,46,.7); color:var(--text); border-color:var(--muted)}
+  .map-chip{background:var(--card); border:1px solid var(--border); border-radius:8px; padding:6px 10px; font-size:.7rem; line-height:1.45; color:var(--muted); box-shadow:0 2px 10px rgba(0,0,0,.3)}
+  .map-chip b{color:var(--text); font-size:.72rem; letter-spacing:.5px}
+  .map-chip .lrow{display:flex; align-items:center; gap:6px; margin-top:2px}
+  .map-chip .dot{width:9px; height:9px; border-radius:50%; border:1.5px solid #fff; flex:none}
+  .map-chip .ring{width:11px; height:11px; border-radius:50%; border:1.5px dashed var(--muted); flex:none}
+  .ev-glow{filter:drop-shadow(0 0 5px rgba(232,236,244,.55))}
+  .map-legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:10px; font-size:.8rem; color:var(--muted)}
+  .map-legend span::before{content:"●"; margin-right:5px}
+  .lg-sua::before{color:#4f8cff} .lg-iran::before{color:#e05252} .lg-disp::before{color:#d4a94e}
+  .map-note{margin-top:6px; font-size:.75rem; color:var(--muted)}
+  .map-ctrl{display:flex; align-items:center; gap:12px; margin-top:12px; flex-wrap:wrap}
+  .map-ctrl input[type=range]{flex:1; min-width:180px; accent-color:var(--accent)}
+  .map-ctrl button{background:var(--card2); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:4px 14px; cursor:pointer; font-size:.85rem}
+  .map-ctrl button:hover{border-color:var(--accent)}
+  #tl-label{font-size:.82rem; color:var(--gold); font-weight:600; min-width:150px}
+  .map-toggle{display:flex; align-items:center; gap:6px; font-size:.82rem; color:var(--muted); cursor:pointer; user-select:none}
+  .map-toggle input{accent-color:var(--green)}
+  .lg-en::before{color:#4ec98a; content:"◆"; margin-right:5px}
+  .en-ico{color:#4ec98a; font-size:15px; line-height:16px; text-align:center; text-shadow:0 0 3px rgba(0,0,0,.5)}
+  .map-filters{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+  .map-filters label{display:flex; align-items:center; gap:5px; font-size:.8rem; color:var(--text); background:var(--card2); border:1px solid var(--border); border-radius:16px; padding:3px 12px; cursor:pointer; user-select:none}
+  .map-filters label:has(input:not(:checked)){opacity:.45}
+  .map-filters input{accent-color:var(--accent)}
+  .cat-chip{display:inline-block; background:var(--card2); border:1px solid var(--border); border-radius:4px; padding:0 6px; font-size:.7rem; margin-right:4px; color:var(--muted)}
+  #intensity{display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:12px; padding:0 2px}
+  #intensity .ibar{flex:1; display:flex; flex-direction:column-reverse; min-height:2px; cursor:pointer; opacity:.95; position:relative; border-radius:2px 2px 0 0; overflow:visible}
+  #intensity .ibar .iseg{width:100%; flex:none}
+  #intensity .ibar .iseg:last-child{border-radius:2px 2px 0 0}
+  #intensity .ibar.future{opacity:.18}
+  #intensity .ibar.today{outline:2px solid var(--gold); outline-offset:1px}
+  #intensity .ibar:hover::after{content:attr(data-tip); position:absolute; bottom:calc(100% + 4px); left:50%; transform:translateX(-50%); background:var(--card2); border:1px solid var(--border); border-radius:6px; padding:2px 8px; font-size:.7rem; white-space:nowrap; z-index:1000; color:var(--text)}
+  .ind-row{display:flex; gap:14px; padding:6px 0; border-bottom:1px dashed var(--border); font-size:.88rem; align-items:baseline}
+  .ind-row:last-child{border-bottom:none}
+  .ind-name{min-width:150px; color:var(--muted); font-size:.82rem}
+  .ind-val{font-weight:650; color:var(--gold)}
+  .ind-delta{font-size:.78rem; color:var(--muted)}
+  .spark{margin-left:auto}
+  .streaks{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px}
+  .streak{background:var(--card); border:1px solid var(--border); border-left:3px solid var(--gold); border-radius:10px; padding:8px 14px; min-width:120px}
+  .streak b{display:block; font-size:1.5rem; font-weight:700; color:var(--gold); line-height:1}
+  .streak span{font-size:.76rem; color:var(--muted); display:block; margin-top:3px}
+  .streak .asof{color:var(--accent); opacity:.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Israel în lume <span>relații externe și economie</span></h1>
+    <div class="meta">
+      <span class="badge run" id="m-run">…</span>
+      <span class="badge" id="m-time">…</span>
+      <span class="badge" id="m-src">…</span>
+      <span class="badge" id="m-next">…</span>
+    </div>
+  </header>
+
+  <div style="background:var(--card2);border:1px solid var(--gold);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.85rem">Snapshot de arhivă - starea paginii la 2027-01-02T14:40:00+02:00. <a href="../" style="color:var(--accent)">Versiunea curentă</a> · <a href="./" style="color:var(--accent)">Toată arhiva</a></div>
+  <div id="err">Datele nu au putut fi încărcate. Reîncearcă mai târziu.</div>
+  <div class="block"><h3>Pe scurt</h3><p id="summary" style="font-size:.93rem"></p></div>
+  <div id="sections"></div>
+
+  <div class="block"><h3>Ce s-a schimbat față de ziua anterioară</h3><ul class="delta" id="delta"></ul></div>
+  <div class="block"><h3>Calendar - următoarele termene</h3><div class="cal" id="calendar"></div></div>
+
+  <div class="block">
+    <h3>Metodologie și limite</h3>
+    <div style="font-size:.85rem; color:var(--muted); line-height:1.6">
+      <p style="margin-bottom:8px"><b style="color:var(--text)">Ce este.</b> Monitorizare compilată exclusiv din surse deschise despre relațiile externe ale Israelului (Uniunea Europeană și statele membre, Europa din afara UE, Iordania, Egipt și procesul de normalizare, America Latină, formatul Grecia-Cipru-Israel) și despre economia israeliană și proiectele economice regionale. Nu conține informații nepublice și nu reprezintă poziția vreunei instituții.</p>
+      <p style="margin-bottom:8px"><b style="color:var(--text)">Cum se verifică.</b> Fiecare item are sursa cu link. Cifrele importante cer două surse independente sau marcajul „o singură sursă”. Declarațiile oficiale sunt redate ca poziții ale celor care le fac.</p>
+      <p><b style="color:var(--text)">Ritm și limite.</b> O actualizare pe zi, dimineața (ora Israelului). Antetul arată momentul generării. Compilația este generată automat și poate conține erori; pentru decizii, consultați sursele din linkuri. Arhiva păstrează un snapshot pe zi.</p>
+    </div>
+  </div>
+
+  <footer>
+    Compilat exclusiv din surse publice. Nu reprezintă o poziție oficială a vreunei instituții. Actualizat zilnic.
+    · <a href="arhiva/" style="color:var(--accent); text-decoration:none">Arhivă zilnică</a>
+  </footer>
+</div>
+
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(d){
+  try{
+  const fmt = new Intl.DateTimeFormat('ro-RO',{dateStyle:'long',timeStyle:'short',timeZone:'Asia/Jerusalem'});
+  document.getElementById('m-run').textContent = 'Actualizare zilnică';
+  document.getElementById('m-time').textContent = 'Generat: ' + fmt.format(new Date(d.generatedAt));
+  document.getElementById('m-src').textContent = 'Surse: ' + (d.sourceCount ?? '-');
+  document.getElementById('m-next').textContent = d.nextRun ? 'Următoarea actualizare: ' + fmt.format(new Date(d.nextRun)) : '';
+  document.getElementById('summary').textContent = d.runType || '-';
+  document.getElementById('sections').innerHTML = (d.sections||[]).map((sec,i) =>
+    `<details ${i<3?'open':''}><summary>${esc(sec.title)}<span class="count">${(sec.items||[]).length}</span></summary>
+     ${(sec.items||[]).map(it => `
+       <div class="item">
+         <span class="date">${esc(it.date)}</span>${it.flag?`<span class="flag">${esc(it.flag)}</span>`:''}
+         <h4>${esc(it.title)}</h4>
+         <p>${esc(it.body)}</p>
+         <div class="srcs">${(it.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</div>
+       </div>`).join('') || '<div class="item"><p>Fără evoluții noi.</p></div>'}
+    </details>`).join('');
+  document.getElementById('delta').innerHTML = (d.delta||[]).map(x=>`<li>${esc(x)}</li>`).join('') || '<li>Fără schimbări semnificative.</li>';
+  document.getElementById('calendar').innerHTML = (d.calendar||[]).map(c=>
+    `<div class="cal-row"><span class="cal-date">${esc(c.date)}</span><span>${esc(c.event)}</span></div>`).join('') || '<div class="cal-row">-</div>';
+  }catch(e){ document.getElementById('err').style.display='block'; }
+}
+/* BRIEFING_DATA_START - rulările automate înlocuiesc blocul dintre marcaje */
+const DATA = {
+  "generatedAt": "2027-01-02T14:40:00+02:00",
+  "runType": "În noaptea de 1 spre 2 ianuarie, SUA și Israelul au reluat atacurile asupra Iranului, iar Iranul a lansat rachete spre Israel, Iordania, șase state din Golf și în direcția Ciprului. Spațiul aerian al Israelului este închis până la noi ordine, iar menținerea vizitelor miniștrilor de externe ai Austriei și Germaniei și a votului guvernului pentru comitetul IMEC nu a fost confirmată public. UE cere reținere maximă; statele arabe vizate condamnă atacurile iraniene.",
+  "nextRun": "2027-01-03T08:44:00+02:00",
+  "sections": [
+    {
+      "id": "ue",
+      "title": "Uniunea Europeană și statele membre",
+      "items": [
+        {
+          "title": "UE cere „reținere maximă” după reluarea atacurilor asupra Iranului",
+          "date": "02.01.2027",
+          "body": "Într-o declarație comună, președinta Comisiei Europene, Ursula von der Leyen, și președintele Consiliului European, António Costa, au cerut tuturor părților reținere maximă, ruperea spiralei violenței și revenirea la negocieri privind programele nuclear și balistic ale Iranului. Bruxelles-ul avertizează asupra consecințelor pentru securitatea energetică și industria europeană. Mai multe companii aeriene europene și-au suspendat zborurile în Orientul Mijlociu.",
+          "sources": [
+            {
+              "name": "Euronews (via Yahoo)",
+              "url": "https://ca.news.yahoo.com/european-leaders-call-maximum-restraint-112141682.html"
+            },
+            {
+              "name": "APA",
+              "url": "https://en.apa.az/europe/eu-says-escalating-tensions-in-middle-east-pose-threat-to-global-peace-545832"
+            }
+          ]
+        },
+        {
+          "title": "Vizitele miniștrilor de externe ai Austriei și Germaniei, fără confirmare după reluarea războiului",
+          "date": "02.01.2027",
+          "body": "MAE israelian anunțase la 30 decembrie vizitele ministrei austriece Beate Meinl-Reisinger (5 ianuarie) și ale ministrului german Johann Wadephul (6 ianuarie), ambii invitați ai ministrului Yair Lapid. Presa austriacă (oe24, 1 ianuarie) plasa vizita ministrei austriece luni, 4 ianuarie. Până la prânzul zilei de 2 ianuarie nu a apărut nicio confirmare publică a menținerii vizitelor; spațiul aerian al Israelului este închis până la noi ordine.",
+          "sources": [
+            {
+              "name": "Ynetnews",
+              "url": "https://www.ynetnews.com/article/s15mdkgmqg"
+            },
+            {
+              "name": "oe24",
+              "url": "https://www.oe24.at/a/nach-regierungswechsel-meinl-reisinger-reist-zu-krisengespraechen-900145842"
+            },
+            {
+              "name": "Ynetnews",
+              "url": "https://www.ynetnews.com/article/s1aeynsfmg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "title": "Europa din afara UE",
+      "items": [
+        {
+          "title": "Regatul Unit și-a retras temporar personalul ambasadei de la Teheran",
+          "date": "01.01.2027",
+          "body": "Foreign Office a anunțat la 1 ianuarie retragerea temporară a personalului britanic din Iran, ca măsură de precauție; ambasada funcționează de la distanță. Premierul Andy Burnham a avut o reuniune neprogramată cu miniștri și înalți funcționari și a cerut reținere tuturor părților.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+            },
+            {
+              "name": "Iran International",
+              "url": "https://www.iranintl.com/en/202701018553"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "normalizare",
+      "title": "Iordania, Egipt și normalizarea",
+      "items": [
+        {
+          "title": "Iranul a lansat rachete spre Iordania și șase state din Golf",
+          "date": "02.01.2027",
+          "body": "După atacurile SUA-Israel, Iranul a lansat rachete și drone spre Israel și spre Iordania, Arabia Saudită, Emiratele Arabe Unite, Qatar, Bahrain, Kuweit și Oman, declarând că vizează instalații militare americane. Armata iordaniană a anunțat doborârea a șapte rachete balistice; Arabia Saudită a raportat interceptări deasupra guvernoratului Al-Kharj și a Riadului. Kuweitul a anunțat trei morți, cetățeni egipteni (o singură sursă).",
+          "sources": [
+            {
+              "name": "Stars and Stripes",
+              "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+            },
+            {
+              "name": "Arab News",
+              "url": "https://arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543"
+            },
+            {
+              "name": "APA",
+              "url": "https://en.apa.az/asia/three-egyptian-nationals-killed-three-injured-in-iranian-attacks-on-kuwait-545833"
+            }
+          ]
+        },
+        {
+          "title": "Statele arabe vizate condamnă atacurile iraniene",
+          "date": "02.01.2027",
+          "body": "Qatarul a condamnat atacurile iraniene asupra teritoriului său și asupra Iordaniei, EAU, Bahrainului, Arabiei Saudite, Omanului și Kuweitului. MAE al EAU a condamnat „agresiunea iraniană” ca „încălcare flagrantă a suveranității” și și-a rezervat dreptul de a răspunde. Iordania a condamnat atacurile asupra teritoriului său și asupra statelor Consiliului de Cooperare al Golfului. Arabia Saudită a cerut oprirea escaladării.",
+          "sources": [
+            {
+              "name": "Al Jazeera (via Yahoo)",
+              "url": "https://www.yahoo.com/news/world/articles/alerts-issued-iran-attacks-gulf-084248259.html"
+            },
+            {
+              "name": "CNN",
+              "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+            }
+          ]
+        },
+        {
+          "title": "Egipt: ministrul de externe era așteptat la Teheran în ziua atacurilor",
+          "date": "02.01.2027",
+          "body": "Potrivit MAE iranian, ministrul egiptean de externe Badr Abdelatty urma să sosească sâmbătă la Teheran și să participe duminică la o reuniune a miniștrilor de externe din Iran și din alte state ale regiunii, între care Egipt, Arabia Saudită, Turcia și Qatar. Până sâmbătă dimineață nu exista o informație publică privind menținerea vizitei sau a reuniunii.",
+          "sources": [
+            {
+              "name": "Egyptian Streets",
+              "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/"
+            },
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "title": "America Latină",
+      "items": [
+        {
+          "title": "Argentina și Columbia recomandă evitarea călătoriilor în Orientul Mijlociu",
+          "date": "02.01.2027",
+          "body": "Cancelaria argentiniană a emis un aviz preventiv prin care recomandă cetățenilor să evite orice călătorie în Orientul Mijlociu și a stabilit reguli de protecție pentru cei aflați deja în regiune. MAE al Columbiei a recomandat amânarea călătoriilor până la existența unor garanții de securitate.",
+          "sources": [
+            {
+              "name": "Mendoza Today",
+              "url": "https://mendozatoday.com.ar/nacionales/cancilleria-pidio-a-los-argentinos-evitar-viajes-a-medio-oriente-ante-la-escalada-belica/"
+            },
+            {
+              "name": "Semana",
+              "url": "https://www.semana.com/politica/articulo/cancilleria-de-colombia-recomienda-evitar-viajes-a-medio-oriente-ante-escalada-militar/202741/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grcyil",
+      "title": "Grecia-Cipru-Israel",
+      "items": [
+        {
+          "title": "Cipru: alertă după trei rachete iraniene; Grecia trimite fregata Nearchos",
+          "date": "02.01.2027",
+          "body": "Sistemul național de avertizare al Ciprului a fost activat sâmbătă dimineață, după ce radarele au detectat trei rachete iraniene îndreptate spre Mediterana de Est; locuitorii din Limassol și baza britanică de la Akrotiri au primit avertizări. Potrivit surselor cipriote, două rachete au căzut în mare, iar a treia a fost doborâtă; nu există indicii că Ciprul sau bazele britanice ar fi fost ținta. După o convorbire cu președintele Nikos Christodoulides, premierul grec Kyriakos Mitsotakis a anunțat trimiterea fregatei Nearchos în Cipru.",
+          "sources": [
+            {
+              "name": "Protothema",
+              "url": "https://en.protothema.gr/2027/01/02/cyprus-on-alert-over-three-iranian-missiles-emergency-warnings-sent-to-limassol-residents-mitsotakis-we-are-sending-the-frigate-nearchos/"
+            },
+            {
+              "name": "PiQ",
+              "url": "https://piqmarkets.com/story/cyprus-triggers-air-alert-over-three-iranian-missiles-greece-sends-frigate"
+            }
+          ]
+        },
+        {
+          "title": "SUA: legea Eastern Mediterranean Gateway Act, semnată",
+          "date": "28.12.2026",
+          "body": "Președintele Donald Trump a semnat la 28 decembrie legea Eastern Mediterranean Gateway Act (H.R. 3307), anunțată de Casa Albă la 30 decembrie. Legea face din Mediterana de Est o prioritate a politicii externe americane, cu accent pe securitatea energetică și cooperarea în apărare cu Grecia, Ciprul, Israelul și Egiptul, și autorizează Departamentul de Stat să înființeze sau să extindă dialoguri strategice multilaterale cu statele participante la coridorul IMEC.",
+          "sources": [
+            {
+              "name": "Anadolu",
+              "url": "https://aa.com.tr/en/americas/trump-signs-eastern-mediterranean-gateway-act-into-law/4177310"
+            },
+            {
+              "name": "The National",
+              "url": "https://thenationalnews.com/news/us/2026/12/31/us-eastern-med-gateway-israel"
+            },
+            {
+              "name": "Skai",
+              "url": "https://www.skai.gr/news/world/o-tramp-ypegrapse-ton-nomo-gia-tin-anatoliki-mesogeio-ti-simainei-gia-ellada-kai-kypro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economie",
+      "title": "Economie, finanțe, energie și sectoare",
+      "items": [
+        {
+          "title": "Aeroportul Ben Gurion, închis până la noi ordine",
+          "date": "02.01.2027",
+          "body": "Israelul și-a închis spațiul aerian și a suspendat toate zborurile de pasageri spre și dinspre țară; ministra transporturilor Keren Terner-Eyal a anunțat excepții doar pentru echipajele străine și aeronavele care pleacă fără pasageri. Redeschiderea va fi anunțată după o evaluare de securitate, cu 24 de ore de preaviz. Experți din aviație estimează că aeroportul rămâne închis cel puțin până la mijlocul săptămânii. Ministerul Transporturilor recomandă israelienilor să evite escalele în EAU.",
+          "sources": [
+            {
+              "name": "Ynetnews",
+              "url": "https://www.ynetnews.com/article/s1aeynsfmg"
+            },
+            {
+              "name": "Haaretz",
+              "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/.premium/ben-gurion-airport-shuts-down-as-israels-airspace-closes-amid-iran-strikes/000001a2-d5a3-da05-adbb-fdff0e670000"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/latest/"
+            }
+          ]
+        },
+        {
+          "title": "Economia, pe regim de activitate esențială până duminică seara",
+          "date": "02.01.2027",
+          "body": "Comandamentul Frontului Intern a trecut toate regiunile țării la activitate esențială, de sâmbătă, ora 01:00, până cel puțin duminică, 3 ianuarie, ora 20:00: fără activități educaționale, fără adunări, iar locurile de muncă și comerțul sunt închise, cu excepția sectoarelor esențiale. Transportul public funcționează în regim redus.",
+          "sources": [
+            {
+              "name": "Maariv",
+              "url": "https://www.maariv.co.il/breaking-news/article-1404756"
+            },
+            {
+              "name": "Israel Hayom",
+              "url": "https://www.israelhayom.co.il/news/local/article/22193403"
+            }
+          ]
+        },
+        {
+          "title": "Petrolul: Brent a închis 2026 la 90,33 dolari; analiștii anticipează o creștere la redeschiderea piețelor",
+          "date": "02.01.2027",
+          "body": "Brentul a închis la 90,33 dolari pe baril în ultima zi de tranzacționare din 2026 (+7,1% într-o zi, după informațiile despre noi atacuri americane; +48% în 2026). După atacurile din noaptea de 1 spre 2 ianuarie, analiști citați de Reuters și CNBC nu exclud un nivel de 100 de dolari la redeschiderea piețelor, luni.",
+          "sources": [
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+            },
+            {
+              "name": "Reuters (via TimesLIVE)",
+              "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+            }
+          ]
+        },
+        {
+          "title": "IMEC: votul guvernului pentru comitetul ministerial era programat duminică",
+          "date": "31.12.2026",
+          "body": "Miniștrii Yair Lapid (externe) și Shaul Meridor (economie) au anunțat la 31 decembrie că supun votului guvernului, duminică 3 ianuarie, înființarea unui comitet ministerial pentru integrarea Israelului în coridorul IMEC, pe care îl vor co-prezida. Comitetul se reunește în 30 de zile de la aprobare și prezintă un plan de lucru în 120 de zile. Menținerea votului după reluarea războiului nu a fost confirmată public până la prânzul zilei de 2 ianuarie.",
+          "sources": [
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/world/middle-east/corridor-of-economic-opportunities-israel-moves-to-advance-imec-foreign-minister-lapid-announces-vote-on-ministerial-committee20270101013948/"
+            },
+            {
+              "name": "Jewish Insider",
+              "url": "https://jewishinsider.com/2026/12/india-middle-east-economic-corridor-us-trump/"
+            },
+            {
+              "name": "The Media Line",
+              "url": "https://themedialine.org/headlines/israeli-cabinet-to-vote-on-plan-to-integrate-israel-into-india-europe-trade-corridor/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "delta": [
+    "În noaptea de 1 spre 2 ianuarie, SUA și Israelul au reluat atacurile asupra Iranului; Iranul a lansat rachete spre Israel, Iordania, șase state din Golf și în direcția Ciprului.",
+    "Spațiul aerian al Israelului și aeroportul Ben Gurion sunt închise până la noi ordine; activitatea economică este limitată la sectoarele esențiale până duminică, 3 ianuarie, ora 20:00.",
+    "UE cere reținere maximă; Qatarul, EAU, Iordania și Arabia Saudită condamnă atacurile iraniene.",
+    "Menținerea vizitelor miniștrilor de externe ai Austriei și Germaniei (5-6 ianuarie) și a votului guvernului pentru comitetul IMEC (3 ianuarie) nu a fost confirmată public.",
+    "Adăugat: legea americană Eastern Mediterranean Gateway Act, semnată la 28 decembrie."
+  ],
+  "calendar": [
+    {
+      "date": "03.01.2027",
+      "event": "Restricțiile Frontului Intern (activitate esențială) se aplică până la ora 20:00; votul guvernului pentru comitetul IMEC (programat, neconfirmat)"
+    },
+    {
+      "date": "04.01.2027",
+      "event": "Banca Israelului: decizie de dobândă și prognoză macroeconomică (ora 16:00); prima zi de tranzacționare după reluarea atacurilor"
+    },
+    {
+      "date": "05.01.2027",
+      "event": "Vizita ministrei austriece de externe (programată, neconfirmată); învestirea președintelui Braziliei"
+    },
+    {
+      "date": "06.01.2027",
+      "event": "Vizita ministrului german de externe (programată, neconfirmată)"
+    },
+    {
+      "date": "07.01.2027",
+      "event": "Vilnius: ceremonia de deschidere a președinției lituaniene a Consiliului UE; intră în vigoare dobânda decisă pe 4 ianuarie"
+    },
+    {
+      "date": "12-13.01.2027",
+      "event": "Spania: dezbaterea de învestitură a lui Alberto Núñez Feijóo"
+    },
+    {
+      "date": "20.01.2027",
+      "event": "EIC Accelerator: termen pentru propunerile complete"
+    },
+    {
+      "date": "21.01.2027",
+      "event": "Consiliul European"
+    },
+    {
+      "date": "31.01.2027",
+      "event": "Noul termen al memorandumului Tamar-Egipt"
+    },
+    {
+      "date": "februarie 2027",
+      "event": "Vizita președintelui Herzog în Paraguay"
+    },
+    {
+      "date": "22.02.2027",
+      "event": "Banca Israelului: decizie de dobândă"
+    },
+    {
+      "date": "06.03.2027",
+      "event": "Termenul de depunere a proiectului de buget la Knesset"
+    },
+    {
+      "date": "09.05.2027",
+      "event": "Termenul de adoptare a bugetului"
+    }
+  ],
+  "sourceCount": 28
+};
+/* BRIEFING_DATA_END */
+render(DATA);
+</script>
+</body>
+</html>
